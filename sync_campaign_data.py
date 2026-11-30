@@ -31,13 +31,14 @@ DEFAULT_EXCEL_PATH = r"C:\Users\india\OneDrive - ANIMIKA STUDIOS PRIVATE LIMITED
 DOWNLOADS_EXCEL_PATH = r"C:\Users\india\Downloads\MEFL_Analysis.xlsx"
 
 
+import glob
+
 def get_best_excel_path():
-    candidate_paths = [
-        r"C:\Users\india\Downloads\MEFL_Analysis.xlsx",
-        r"C:\Users\india\Downloads\MEFL_Analysis (1).xlsx",
-        r"C:\Users\india\Downloads\MEFL_Analysis (2).xlsx",
-        DEFAULT_EXCEL_PATH,
+    downloads_candidates = [
+        f for f in glob.glob(r"C:\Users\india\Downloads\MEFL_Analysis*.xlsx")
+        if not os.path.basename(f).startswith("~$")
     ]
+    candidate_paths = sorted(downloads_candidates, key=os.path.getmtime, reverse=True) + [DEFAULT_EXCEL_PATH]
     best_path = None
     best_mtime = -1
     for p in candidate_paths:
