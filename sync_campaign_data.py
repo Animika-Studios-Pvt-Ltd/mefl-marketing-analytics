@@ -146,6 +146,43 @@ INTEGER_COLUMNS = {
 }
 DATE_COLUMNS = {"start_date", "end_date"}
 
+COLUMN_ALIASES = {
+    "final status(active lead/inactive lead)": "final_status",
+    "final status": "final_status",
+}
+
+
+def normalize_col_name(header):
+    """Normalizes any CSV/Excel column header into a safe lowercase PostgreSQL identifier."""
+    if header is None:
+        return ""
+    raw = str(header).strip()
+    if not raw:
+        return ""
+    alias = COLUMN_ALIASES.get(raw.lower())
+    if alias:
+        return alias
+    return re.sub(r"[^a-zA-Z0-9]+", "_", raw).strip("_").lower()
+
+
+def ensure_table_columns(cur, target_table, required_cols, dry_run=False):
+    """Ensures all required columns exist in public.<target_table>, adding missing ones as TEXT."""
+    cur.execute(
+        "SELECT column_name FROM information_schema.columns "
+        "WHERE table_schema = 'public' AND table_name = %s;",
+        (target_table,),
+    )
+    existing_cols = {r[0] for r in cur.fetchall()}
+    for col in required_cols:
+        if col not in existing_cols:
+            if dry_run:
+                logger.info(f'[DRY-RUN] Would ADD COLUMN "{col}" TEXT to public.{target_table}')
+            else:
+                logger.info(f'[SCHEMA] Adding new column "{col}" TEXT to public.{target_table}')
+                cur.execute(f'ALTER TABLE public.{target_table} ADD COLUMN "{col}" TEXT;')
+                existing_cols.add(col)
+    return existing_cols
+
 
 def backup_existing_csv(csv_path):
     """Creates a timestamped backup of the current CSV before modifying it."""
@@ -191,6 +228,14 @@ def extract_excel_to_csv(excel_path, target_csv_path, dry_run=False):
         )
 
     col_indices = {col: header_row.index(col) for col in CSV_HEADERS}
+    extra_headers = [
+        str(h).strip()
+        for h in header_row
+        if h is not None and str(h).strip() and str(h).strip() not in CSV_HEADERS
+    ]
+    for eh in extra_headers:
+        col_indices[eh] = header_row.index(eh)
+    all_csv_headers = CSV_HEADERS + extra_headers
 
     extracted_records = []
     seen_keys = set()
@@ -202,8 +247,9 @@ def extract_excel_to_csv(excel_path, target_csv_path, dry_run=False):
             continue
 
         rec = {}
-        for col_name in CSV_HEADERS:
-            val = r[col_indices[col_name]]
+        for col_name in all_csv_headers:
+            idx = col_indices[col_name]
+            val = r[idx] if idx < len(r) else None
             if col_name in ("Start Date", "End Date"):
                 c_no_hint = str(r[col_indices["Campaign No."]] or "").strip()
                 cg_hint = str(r[col_indices["Campaign_group"]] or "").strip()
@@ -319,7 +365,7 @@ def extract_excel_to_csv(excel_path, target_csv_path, dry_run=False):
 
         # 2. Write updated records directly to target CSV
         with open(target_csv_path, mode="w", newline="", encoding="utf-8-sig") as f:
-            writer = csv.DictWriter(f, fieldnames=CSV_HEADERS)
+            writer = csv.DictWriter(f, fieldnames=all_csv_headers)
             writer.writeheader()
             writer.writerows(extracted_records)
 
@@ -442,6 +488,14 @@ def clean_csv_row(raw_row):
                 cleaned_str = "video"
             record[db_col] = cleaned_str if cleaned_str != "" else None
 
+    for raw_k, raw_val in raw_row.items():
+        if not raw_k or raw_k in COLUMN_MAPPING:
+            continue
+        db_col = normalize_col_name(raw_k)
+        if db_col and db_col not in record:
+            cleaned_str = str(raw_val).strip() if raw_val is not None else ""
+            record[db_col] = cleaned_str if cleaned_str != "" else None
+
     for k in KEY_COLUMNS:
         if k != "campaign_name" and record[k] is None:
             raise ValueError(
@@ -531,15 +585,18 @@ def get_db_connection(target=None):
     )
 
 
-def fetch_existing_records(cur, target_table="campaign_data_ready"):
-    all_cols = list(KEY_COLUMNS) + list(UPDATE_COLUMNS)
-    cols_sql = ", ".join(f'"{c}"' for c in all_cols)
+def fetch_existing_records(cur, target_table="campaign_data_ready", all_cols=None, existing_cols=None):
+    if all_cols is None:
+        all_cols = list(KEY_COLUMNS) + list(UPDATE_COLUMNS)
+    select_cols = [c for c in all_cols if existing_cols is None or c in existing_cols]
+    cols_sql = ", ".join(f'"{c}"' for c in select_cols)
     cur.execute(f"SELECT {cols_sql} FROM public.{target_table};")
     rows = cur.fetchall()
 
     existing_map = {}
     for r in rows:
-        rec = dict(zip(all_cols, r))
+        rec = {c: None for c in all_cols}
+        rec.update(dict(zip(select_cols, r)))
         key = tuple(rec[k] for k in KEY_COLUMNS)
         existing_map[key] = rec
     return existing_map
@@ -592,13 +649,16 @@ def sync(csv_path, dry_run=False, excel_path=None, target_db=None):
         conn.autocommit = False
         cur = conn.cursor()
 
-        existing_map = fetch_existing_records(cur)
+        all_cols = list(records[0].keys()) if records else (list(KEY_COLUMNS) + list(UPDATE_COLUMNS))
+        existing_cols = ensure_table_columns(cur, "campaign_data_ready", all_cols, dry_run=dry_run)
+        existing_map = fetch_existing_records(cur, all_cols=all_cols, existing_cols=existing_cols)
         logger.info(
             f"Current records in public.campaign_data_ready: {len(existing_map)}"
         )
 
         inserts_to_execute = []
         updates_to_execute = []
+        update_cols = [c for c in all_cols if c not in KEY_COLUMNS]
 
         for rec in records:
             key = tuple(rec[k] for k in KEY_COLUMNS)
@@ -607,9 +667,9 @@ def sync(csv_path, dry_run=False, excel_path=None, target_db=None):
             else:
                 existing_rec = existing_map[key]
                 changes = {}
-                for col in UPDATE_COLUMNS:
-                    csv_v = rec[col]
-                    db_v = existing_rec[col]
+                for col in update_cols:
+                    csv_v = rec.get(col)
+                    db_v = existing_rec.get(col)
                     if values_differ(csv_v, db_v):
                         changes[col] = {"from": db_v, "to": csv_v}
 
@@ -768,46 +828,29 @@ def sync_mefl_leads(csv_path, target_table, dry_run=False, target_db=None):
         logger.warning(f"Source CSV not found for {target_table} at {csv_path}. Skipping.")
         return {"inserted": 0, "updated": 0, "unchanged": 0}
 
-    if target_table in ("mefl_results", "mefl_voice"):
-        lead_columns = [
-            "sl_no",
-            "lead",
-            "created_date",
-            "subject",
-            "customer_name",
-            "user",
-            "status",
-            "channel",
-            "sub_channel",
-            "last_note",
-            "class",
-            "next_step",
-        ]
-    else:
-        lead_columns = [
-            "sl_no",
-            "lead",
-            "created_date",
-            "subject",
-            "customer_name",
-            "user",
-            "status",
-            "channel",
-            "sub_channel",
-            "last_note",
-            "class",
-            "next_step",
-        ]
-    non_key_cols = [c for c in lead_columns if c != "lead"]
-
     records = []
     seen_leads = set()
+    lead_columns = []
+    header_map = {}
+
     with open(csv_path, mode="r", encoding="utf-8-sig") as f:
         reader = csv.DictReader(f)
+        for raw_h in (reader.fieldnames or []):
+            db_col = normalize_col_name(raw_h)
+            if db_col and db_col not in header_map.values():
+                header_map[raw_h] = db_col
+                lead_columns.append(db_col)
+        if "lead" not in lead_columns:
+            raise ValueError(f"Missing 'lead' column in {csv_path}. Found: {reader.fieldnames}")
+
         for row_idx, r in enumerate(reader, start=2):
             if not any(v.strip() for v in r.values() if v):
                 continue
-            raw_lead = r.get("lead", "").strip()
+            raw_lead = ""
+            for raw_h, db_col in header_map.items():
+                if db_col == "lead":
+                    raw_lead = (r.get(raw_h) or "").strip()
+                    break
             if not raw_lead:
                 raise ValueError(f"Missing 'lead' key in {csv_path} row {row_idx}: {r}")
             lead_val = int(raw_lead)
@@ -816,44 +859,31 @@ def sync_mefl_leads(csv_path, target_table, dry_run=False, target_db=None):
             seen_leads.add(lead_val)
 
             rec = {"lead": lead_val}
-            # sl_no
-            sl_val = r.get("sl_no", "").strip()
-            rec["sl_no"] = int(sl_val) if sl_val else None
-
-            # created_date
-            dt_val = r.get("created_date", "").strip()
-            if dt_val:
-                dt_obj = None
-                for fmt in ("%Y-%m-%d %H:%M:%S", "%Y-%m-%d %H:%M", "%Y-%m-%d", "%d-%m-%Y %H:%M:%S", "%d/%m/%Y %H:%M:%S"):
-                    try:
-                        dt_obj = datetime.datetime.strptime(dt_val, fmt)
-                        break
-                    except ValueError:
-                        pass
-                rec["created_date"] = dt_obj if dt_obj else dt_val
-            else:
-                rec["created_date"] = None
-
-            # text fields
-            text_candidates = (
-                "subject",
-                "customer_name",
-                "user",
-                "status",
-                "channel",
-                "sub_channel",
-                "last_note",
-                "class",
-                "status2",
-                "next_step",
-            )
-            for col in text_candidates:
-                if col in lead_columns:
-                    val = r.get(col, "")
-                    rec[col] = val.strip() if val is not None and val.strip() != "" else None
+            for raw_h, db_col in header_map.items():
+                if db_col == "lead":
+                    continue
+                val = r.get(raw_h, "")
+                val_s = val.strip() if val is not None else ""
+                if db_col == "sl_no":
+                    rec["sl_no"] = int(val_s) if val_s else None
+                elif db_col == "created_date":
+                    if val_s:
+                        dt_obj = None
+                        for fmt in ("%Y-%m-%d %H:%M:%S", "%Y-%m-%d %H:%M", "%Y-%m-%d", "%d-%m-%Y %H:%M:%S", "%d/%m/%Y %H:%M:%S"):
+                            try:
+                                dt_obj = datetime.datetime.strptime(val_s, fmt)
+                                break
+                            except ValueError:
+                                pass
+                        rec["created_date"] = dt_obj if dt_obj else val_s
+                    else:
+                        rec["created_date"] = None
+                else:
+                    rec[db_col] = val_s if val_s != "" else None
 
             records.append(rec)
 
+    non_key_cols = [c for c in lead_columns if c != "lead"]
     logger.info(f"Loaded {len(records)} records from {csv_path}. Target: [{target_db}].public.{target_table}")
 
     conn = None
@@ -866,13 +896,16 @@ def sync_mefl_leads(csv_path, target_table, dry_run=False, target_db=None):
         conn.autocommit = False
         cur = conn.cursor()
 
-        cols_sql = ", ".join(f'"{c}"' for c in lead_columns)
+        existing_cols = ensure_table_columns(cur, target_table, lead_columns, dry_run=dry_run)
+        select_cols = [c for c in lead_columns if c in existing_cols]
+        cols_sql = ", ".join(f'"{c}"' for c in select_cols)
         cur.execute(f"SELECT {cols_sql} FROM public.{target_table};")
         db_rows = cur.fetchall()
 
         existing_map = {}
         for row in db_rows:
-            db_rec = dict(zip(lead_columns, row))
+            db_rec = {c: None for c in lead_columns}
+            db_rec.update(dict(zip(select_cols, row)))
             existing_map[db_rec["lead"]] = db_rec
 
         logger.info(f"Current records in public.{target_table}: {len(existing_map)}")
@@ -998,18 +1031,28 @@ def sync_website_leads(csv_path, dry_run=False, target_db=None):
         logger.warning(f"Source CSV not found for website_leads at {csv_path}. Skipping.")
         return {"inserted": 0, "unchanged": 0}
 
-    # Read and parse CSV records
+    # Read and parse CSV records dynamically (supports future added columns)
     csv_records = []
+    web_columns = []
+    header_map = {}
     with open(csv_path, mode="r", encoding="utf-8-sig") as f:
         reader = csv.DictReader(f)
+        for raw_h in (reader.fieldnames or []):
+            db_col = normalize_col_name(raw_h)
+            if db_col and db_col not in header_map.values():
+                header_map[raw_h] = db_col
+                web_columns.append(db_col)
         for r in reader:
             if not any(v.strip() for v in r.values() if v):
                 continue
-            dt = parse_date(r.get("created_date", ""))
-            src = r.get("source", "").strip() or None
-            proj = r.get("project_interest", "").strip() or None
-            st = r.get("status", "").strip() or None
-            csv_records.append((dt, src, proj, st))
+            row_vals = []
+            for raw_h, db_col in header_map.items():
+                val = r.get(raw_h, "")
+                if db_col == "created_date":
+                    row_vals.append(parse_date(val))
+                else:
+                    row_vals.append(val.strip() if val is not None and val.strip() != "" else None)
+            csv_records.append(tuple(row_vals))
 
     logger.info(f"Loaded {len(csv_records)} rows from {csv_path}.")
 
@@ -1022,8 +1065,18 @@ def sync_website_leads(csv_path, dry_run=False, target_db=None):
         conn.autocommit = False
         cur = conn.cursor()
 
-        cur.execute('SELECT "created_date", "source", "project_interest", "status" FROM public.website_leads;')
-        db_rows = cur.fetchall()
+        existing_cols = ensure_table_columns(cur, "website_leads", web_columns, dry_run=dry_run)
+        select_cols = [c for c in web_columns if c in existing_cols]
+        cols_sql = ", ".join(f'"{c}"' for c in select_cols)
+        cur.execute(f"SELECT {cols_sql} FROM public.website_leads;")
+        raw_db_rows = cur.fetchall()
+        if len(select_cols) == len(web_columns):
+            db_rows = raw_db_rows
+        else:
+            db_rows = []
+            for r in raw_db_rows:
+                rec_map = dict(zip(select_cols, r))
+                db_rows.append(tuple(rec_map.get(c) for c in web_columns))
         logger.info(f"Current records in public.website_leads: {len(db_rows)}")
 
         csv_counter = Counter(csv_records)
@@ -1039,14 +1092,14 @@ def sync_website_leads(csv_path, dry_run=False, target_db=None):
 
         if total_new_to_insert > 0:
             logger.info(f"\n--- Proposed INSERTs for website_leads ({total_new_to_insert}) ---")
+            insert_cols_sql = ", ".join(f'"{c}"' for c in web_columns)
+            placeholders = ", ".join(["%s"] * len(web_columns))
+            insert_sql = f"INSERT INTO public.website_leads ({insert_cols_sql}) VALUES ({placeholders});"
             for row_tuple, count in to_insert_counter.items():
-                logger.info(f"INSERT ({count}x) -> date: {row_tuple[0]}, source: {row_tuple[1]}, project: {row_tuple[2]}, status: {row_tuple[3]}")
+                logger.info(f"INSERT ({count}x) -> {dict(zip(web_columns, row_tuple))}")
                 if not dry_run:
                     for _ in range(count):
-                        cur.execute(
-                            'INSERT INTO public.website_leads ("created_date", "source", "project_interest", "status") VALUES (%s, %s, %s, %s);',
-                            row_tuple,
-                        )
+                        cur.execute(insert_sql, row_tuple)
             inserted_count = total_new_to_insert
         else:
             logger.info("No new records to insert into website_leads (all source rows already present).")
