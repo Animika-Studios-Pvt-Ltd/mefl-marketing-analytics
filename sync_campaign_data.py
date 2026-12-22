@@ -231,7 +231,10 @@ def extract_excel_to_csv(excel_path, target_csv_path, dry_run=False):
     extra_headers = [
         str(h).strip()
         for h in header_row
-        if h is not None and str(h).strip() and str(h).strip() not in CSV_HEADERS
+        if h is not None
+        and str(h).strip()
+        and str(h).strip() not in CSV_HEADERS
+        and not re.match(r"^Column\d+$", str(h).strip(), re.IGNORECASE)
     ]
     for eh in extra_headers:
         col_indices[eh] = header_row.index(eh)
@@ -322,6 +325,11 @@ def extract_excel_to_csv(excel_path, target_csv_path, dry_run=False):
         e_dt = rec.get("End Date", "")
         plat = rec.get("Platform", "")
 
+        # Skip placeholder rows with no dates and no metrics/amount
+        if not s_dt and not e_dt and not rec.get("Amount") and not rec.get("Leads"):
+            logger.info(f"Skipping empty placeholder row {row_idx} ({c_no}).")
+            continue
+
         if not plat:
             # Authorized specific exception for VE_C03 row 44 (2026-10-19 to 2026-10-25)
             if (
@@ -398,6 +406,13 @@ def smart_parse_date(val_str, is_start_date=True, campaign_group=None, campaign_
             or cno.startswith(("VE-C11", "VE-C12", "VE_C13", "IN-C16", "FB-C16"))
         ):
             return datetime.date(2026, 11, d.month)
+        # Fix Excel auto-parsing D/12/2026 as Month D, Day 12 instead of Day D, Month 12 (Dec 2026)
+        if d.year == 2026 and d.day == 12 and (
+            d.month < 7
+            or cg in ("C20", "C21")
+            or cno.startswith(("GO_C10", "VE_V19", "VE_C20", "IN_C20", "FB_C20", "IN_C21", "FB_C21"))
+        ):
+            return datetime.date(2026, 12, d.month)
         return d
 
     s = str(val_str).strip()
@@ -409,8 +424,8 @@ def smart_parse_date(val_str, is_start_date=True, campaign_group=None, campaign_
         else:
             return datetime.date(2026, 11, 4)
 
-    # For day-first formats with slash or hyphen (DD/MM/YYYY or DD-MM-YYYY)
-    m = re.match(r"^(\d{1,2})[-/](\d{1,2})[-/](\d{4})$", s)
+    # For day-first formats with slash or hyphen (also handles missing separator before year like 30-112026)
+    m = re.match(r"^(\d{1,2})[-/](\d{1,2})[-/]?(\d{4})$", s)
     if m:
         p1, p2, yr = int(m.group(1)), int(m.group(2)), int(m.group(3))
         if p1 > 12:  # unambiguously DD-MM-YYYY
