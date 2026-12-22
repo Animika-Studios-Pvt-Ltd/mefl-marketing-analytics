@@ -27,7 +27,7 @@ os.makedirs(BACKUPS_DIR, exist_ok=True)
 LOG_FILE = os.path.join(LOGS_DIR, "sync.log")
 
 # Default source paths
-DEFAULT_EXCEL_PATH = r"C:\Users\india\OneDrive - ANIMIKA STUDIOS PRIVATE LIMITED\MEFL_Analysis folder\MEFL_Analysis.xlsx"
+DEFAULT_EXCEL_PATH = r"C:\Users\india\OneDrive - ANIMIKA STUDIOS PRIVATE LIMITED\Kusuma\Excel files\mother earth excel files\MEFL_Analysis.xlsx"
 DOWNLOADS_EXCEL_PATH = r"C:\Users\india\Downloads\MEFL_Analysis.xlsx"
 
 
@@ -409,8 +409,8 @@ def smart_parse_date(val_str, is_start_date=True, campaign_group=None, campaign_
         # Fix Excel auto-parsing D/12/2026 as Month D, Day 12 instead of Day D, Month 12 (Dec 2026)
         if d.year == 2026 and d.day == 12 and (
             d.month < 7
-            or cg in ("C20", "C21")
-            or cno.startswith(("GO_C10", "VE_V19", "VE_C20", "IN_C20", "FB_C20", "IN_C21", "FB_C21"))
+            or cg in ("C20", "C21", "C22", "C23", "C24", "C25")
+            or cno.startswith(("GO_C10", "GO_C11", "VE_V19", "VE_C20", "VE_C21", "VE_C22", "VE_C23", "IN_C20", "FB_C20", "IN_C21", "FB_C21", "IN_C22", "FB_C22"))
         ):
             return datetime.date(2026, 12, d.month)
         return d

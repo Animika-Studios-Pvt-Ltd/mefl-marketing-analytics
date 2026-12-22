@@ -14,7 +14,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 13,27861,2026-07-18 18:56:00,Enquiry from Telephone,,Admin,RNR,Voice,IVR_Sandalwood,dailled but no answer,COLD,Retry call (different time) + WhatsApp message,
 14,27862,2026-07-18 20:04:00,Enquiry from Telephone,,Chaithra V,In Process,Voice,IVR_Sandalwood,client name uthkarsh,WARM,Retry call (different time) + WhatsApp message,Active
 15,27872,2026-07-20 09:06:00,Enquiry from Telephone,,virat kohli,Cancelled,Voice,IVR_Sandalwood,swith off  not reachable,LOST,No follow-up (closed),Inactive
-16,27876,2026-07-21 19:06:00,Enquiry from Telephone,dileep  raj,virat kohli,Cancelled,Voice,IVR_Sandalwood,planned to purchase individual land,LOST,No follow-up (closed),Inactive
+16,27876,2026-07-21 19:06:00,Enquiry from Telephone,,virat kohli,Cancelled,Voice,IVR_Sandalwood,planned to purchase individual land,LOST,No follow-up (closed),Inactive
 17,27881,2026-07-23 11:08:00,Enquiry from Telephone,,virat kohli,Cancelled,Voice,IVR_Sandalwood,Customer is asking weather you will take land to do marketing hence closing the lead,LOST,No follow-up (closed),Inactive
 18,27887,2026-07-24 10:28:00,Enquiry from Telephone,,Chaithra V,In Process,Voice,IVR_Sandalwood,Details has been shared in whatsup,WARM,Call back as per note,Active
 19,27888,2026-07-24 11:26:00,Enquiry from Telephone,,virat kohli,Cancelled,Voice,IVR_Sandalwood,Digital marketing company lead hence closing the ticket,LOST,No follow-up (closed),Inactive
@@ -26,7 +26,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 25,27911,2026-07-28 17:14:00,Enquiry from Telephone,,Chaithra V,In Process,Voice,IVR_Sandalwood,Details has been shared in whatsup,WARM,Call back as per note,Active
 26,27914,2026-07-29 16:10:00,Enquiry from Telephone,,Chaithra V,In Process,Voice,IVR_Sandalwood,BUDGET TO COSTLY,WARM,Retry call (different time) + WhatsApp message,Active
 27,27921,2026-07-30 13:13:00,Enquiry from Telephone,,virat kohli,Cancelled,Voice,IVR_Sandalwood,Dialed number is invalid hence closing the ticket,LOST,No follow-up (closed),Inactive
-28,27927,2026-07-31 13:06:00,Enquiry from Telephone,kadambari,virat kohli,Site Visit Done,Voice,IVR_Sandalwood,,HOT,Call now - confirm visit / closing,Active
+28,27927,2026-07-31 13:06:00,Enquiry from Telephone,kadambari,virat kohli,Cancelled,Voice,IVR_Sandalwood,,HOT,Call now - confirm visit / closing,Active
 29,27932,2026-08-01 09:58:00,Enquiry from Telephone,,Chaithra V,In Process,Voice,IVR_Sandalwood,Details has been shared in whatsup and customer informed i will only contact you back,WARM,Call back as per note,Active
 30,28031,2026-08-16 11:26:00,Enquiry from Telephone,,virat kohli,Cancelled,Voice,IVR_Sandalwood,incoming calls not availalble,LOST,No follow-up (closed),Inactive
 31,28043,2026-08-17 16:51:00,Enquiry from Telephone,Asha,virat kohli,Cancelled,Voice,IVR_Sandalwood,"Dialed, but not answered",LOST,No follow-up (closed),Inactive
@@ -49,12 +49,12 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 48,28244,2026-09-02 18:05:00,Enquiry from Telephone,anand c,Harish patil,Cancelled,Voice,IVR_Sandalwood,not interested,LOST,No follow-up (closed),Inactive
 49,28248,2026-09-03 13:30:00,Enquiry from Telephone,,Harish patil,Cancelled,Voice,IVR_Sandalwood,TEST CALL OFFICE,LOST,No follow-up (closed),Inactive
 50,28249,2026-09-03 13:33:00,Enquiry from Telephone,,Chaithra V,Cancelled,Voice,IVR_Sandalwood,,LOST,No follow-up (closed),Inactive
-51,28250,2026-09-03 13:34:00,Enquiry from Telephone,santhosh,Harish patil,Verified,Voice,IVR_Sandalwood,"Dialed, but not answered",HOT,Retry call (different time) + WhatsApp message,Active
+51,28250,2026-09-03 13:34:00,Enquiry from Telephone,santhosh,Harish patil,Cancelled,Voice,IVR_Sandalwood,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
 52,28251,2026-09-03 17:10:00,Enquiry from Telephone,,Harish patil,Cancelled,Voice,IVR_Sandalwood,TEST CALL FROM PARAMANTRA TEAM,LOST,No follow-up (closed),Inactive
 53,28252,2026-09-03 17:22:00,Enquiry from Telephone,,Chaithra V,Cancelled,Voice,IVR_Sandalwood,IVR TESTING CALLS,LOST,No follow-up (closed),Inactive
 54,28280,2026-09-07 14:35:00,Enquiry from Telephone,Vinay,srinivas,In Process,Voice,IVR_Sandalwood,His grand mother was passed away so need 1 month time,WARM,Call now (month passed),Active
 55,28285,2026-09-08 16:02:00,inquiry telephone,Hanumanth Reddy,srinivas,Cancelled,Voice,,No incoming call since 1 week,LOST,No follow-up (closed),Inactive
-56,28291,2026-09-09 11:29:00,Enquiry from Telephone,vinay,Harish patil,RNR,Voice,IVR_Sandalwood,dailed via alternate number no response,COLD,Retry call (different time) + WhatsApp message,
+56,28291,2026-09-09 11:29:00,Enquiry from Telephone,vinay,Harish patil,Cancelled,Voice,IVR_Sandalwood,dailed via alternate number no response,LOST,Retry call (different time) + WhatsApp message,Inactive
 57,28310,2026-09-09 14:56:00,Enquiry from Telephone,,Harish patil,Cancelled,Voice,IVR_Sandalwood,by mistake made an inquiry not looking into managed farmlands,LOST,No follow-up (closed),Inactive
 58,28311,2026-09-09 17:05:00,Enquiry from Telephone,,Chaithra V,Cancelled,Voice,IVR_Sandalwood,,LOST,No follow-up (closed),Inactive
 59,28317,2026-09-10 15:07:00,Enquiry from Telephone,Arjun Mark,Chaithra V,Booked,Voice,IVR_Sandalwood,"Dialed, but not answered",HOT,Retry call (different time) + WhatsApp message,Active
@@ -69,86 +69,86 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 68,28337,2026-09-14 11:19:00,Enquiry from Telephone,,Tanveer,In Process,Voice,IVR_Sandalwood,Client told me to call after 6pm due to he was busy,WARM,Call - stale,Active
 69,28349,2026-09-15 13:58:00,Enquiry from Telephone,Deepali,Harish patil,Cancelled,Voice,IVR_Sandalwood,promotionss,LOST,No follow-up (closed),Inactive
 70,28350,2026-09-15 14:41:00,Enquiry from Telephone,akshaya sharma,Tanveer,In Process,Voice,IVR_Sandalwood,,WARM,"Call - no note logged, qualify lead",Active
-71,28351,2026-09-15 20:17:00,Enquiry from Telephone,nagesh,Harish patil,Site Visit Done,Voice,IVR_Sandalwood,not interested,HOT,Closed - said not interested,Active
+71,28351,2026-09-15 20:17:00,Enquiry from Telephone,nagesh,Harish patil,Cancelled,Voice,IVR_Sandalwood,not interested,LOST,Closed - said not interested,Inactive
 72,28376,2026-09-19 10:52:00,Enquiry from Telephone,Renuka,srinivas,Cancelled,Voice,IVR_Sandalwood,She is purposely disconnecting the calls,LOST,No follow-up (closed),Inactive
 73,28378,2026-09-19 13:27:00,Enquiry from Telephone,sharath,Harish patil,Cancelled,Voice,IVR_Sandalwood,looking in mysore hell update basically looking for lifestyle project not intersted in sws hell update,LOST,No follow-up (closed),Inactive
 74,28399,2026-09-20 12:16:00,Enquiry from Telephone,,Harish patil,Cancelled,Voice,IVR_Sandalwood,incorrect number recoerded,LOST,No follow-up (closed),Inactive
-75,28409,2026-09-21 18:53:00,Enquiry from Telephone,,Harish patil,RNR,Voice,IVR_Sandalwood,"Dialed, but not answered",COLD,Retry call (different time) + WhatsApp message,
+75,28409,2026-09-21 18:53:00,Enquiry from Telephone,,Harish patil,Cancelled,Voice,IVR_Sandalwood,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
 76,29312,2026-09-23 09:15:00,Enquiry from Telephone,Aishor,srinivas,Cancelled,Voice,IVR_Sandalwood,Not Interested,LOST,No follow-up (closed),Inactive
-77,29315,2026-09-23 19:28:00,Enquiry from Telephone,karthik,Harish patil,RNR,Voice,IVR_Sandalwood,"Dialed, but not answered",COLD,Retry call (different time) + WhatsApp message,
+77,29315,2026-09-23 19:28:00,Enquiry from Telephone,karthik,Harish patil,Cancelled,Voice,IVR_Sandalwood,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
 78,29321,2026-09-24 09:41:00,Enquiry from Telephone,Karthik,srinivas,Cancelled,Voice,IVR_Sandalwood,Already taken a land in mysore,LOST,No follow-up (closed),Inactive
 79,29477,2026-09-26 10:45:00,Enquiry from Telephone,surya,Lohith N,Cancelled,Voice,IVR_Sandalwood,he is not answering may be marketing person,LOST,No follow-up (closed),Inactive
 80,29480,2026-09-26 14:28:00,Enquiry from Telephone,,Harish patil,Cancelled,Voice,IVR_Sandalwood,its an enquiry for digital marketing from 3rd party,LOST,No follow-up (closed),Inactive
-81,29486,2026-09-27 10:20:00,Enquiry from Telephone,kautilya rajput,Lohith N,Site Visit Done,Voice,IVR_Sandalwood,"Dialed, but not answered",HOT,Closing call - price / booking,Active
+81,29486,2026-09-27 10:20:00,Enquiry from Telephone,kautilya rajput,Lohith N,Cancelled,Voice,IVR_Sandalwood,"Dialed, but not answered",LOST,Closing call - price / booking,Inactive
 82,29587,2026-09-28 11:57:00,Enquiry from Telephone,raga nambar,Harish patil,Cancelled,Voice,IVR_Sandalwood,already purchased,LOST,No follow-up (closed),Inactive
-83,29915,2026-09-29 09:20:00,Enquiry from Telephone,Vishnu  Srivatsa,Harish patil,Site Visit Done,Voice,IVR_Sandalwood,spoke over whatsapp call,HOT,Closing call - price / booking,Active
+83,29915,2026-09-29 09:20:00,Enquiry from Telephone,Vishnu  Srivatsa,Harish patil,Cancelled,Voice,IVR_Sandalwood,spoke over whatsapp call,LOST,Closing call - price / booking,Inactive
 84,29926,2026-09-30 12:06:00,Enquiry from Telephone,,Lohith N,Cancelled,Voice,IVR_Sandalwood,he just enquiried the location  after he not answering,LOST,No follow-up (closed),Inactive
-85,29948,2026-10-02 17:02:00,Enquiry from Telephone,Mohammed Km Khan,Tejendra M,Verified,Voice,IVR_Sandalwood,This month he was busy and committed to some meeting and he is interested in our project and i suggested him Channapattana project  he will visit in next month and he asked office location when come to his framhouse in Kumbalgodu he come to office,HOT,Call early Nov,Active
+85,29948,2026-10-02 17:02:00,Enquiry from Telephone,Mohammed Km Khan,Tejendra M,Site Visit Planned,Voice,IVR_Sandalwood,This month he was busy and committed to some meeting and he is interested in our project and i suggested him Channapattana project  he will visit in next month and he asked office location when come to his framhouse in Kumbalgodu he come to office,HOT,Call early Nov,Active
 86,29949,2026-10-02 18:10:00,Enquiry from Telephone,Pallavi kashi venkatesh,srinivas,In Process,Voice,IVR_Sandalwood,Due to far away location she will visit the project in november,WARM,Call early Nov,Active
 87,29951,2026-10-03 11:57:00,Enquiry from Telephone,,Lohith N,Cancelled,Voice,IVR_Sandalwood,he wants to sell his own property in Tiptur,LOST,No follow-up (closed),Inactive
-88,29966,2026-10-04 11:58:00,Enquiry from Telephone,LOKESH,srinivas,Verified,Voice,IVR_Sandalwood,His friend in out of country so they will come by November after 2nd,HOT,Call after 2 Nov,Active
-89,29977,2026-10-05 13:11:00,Enquiry from Telephone,hitha,Harish patil,Site Visit Done,Voice,IVR_Sandalwood,,HOT,Closing call - price / booking,Active
+88,29966,2026-10-04 11:58:00,Enquiry from Telephone,LOKESH,srinivas,Cancelled,Voice,IVR_Sandalwood,His friend in out of country so they will come by November after 2nd,LOST,Call after 2 Nov,Inactive
+89,29977,2026-10-05 13:11:00,Enquiry from Telephone,hitha,Harish patil,Cancelled,Voice,IVR_Sandalwood,,LOST,Closing call - price / booking,Inactive
 90,29994,2026-10-07 08:42:00,Enquiry from Telephone,,Tejendra M,Cancelled,Voice,IVR_Sandalwood,Asking vacancy for accounts not lead,LOST,No follow-up (closed),Inactive
 91,30003,2026-10-08 10:45:00,Enquiry from Telephone,Chidambara Rao,srinivas,Cancelled,Voice,IVR_Sandalwood,Too Far so not interested,LOST,No follow-up (closed),Inactive
-92,30021,2026-10-09 10:35:00,Enquiry from Telephone,Chandrakant,Harish patil,In Process,Voice,IVR_Sandalwood,,WARM,"Call - no note logged, qualify lead",Active
-93,30022,2026-10-09 15:43:00,Enquiry from Telephone,,Tejendra M,In Process,Voice,IVR_Sandalwood,Looking for srirangapatna made enquiry,WARM,Different location (Srirangapatna) - low priority,Active
-94,30023,2026-10-09 15:50:00,Enquiry from Telephone,Neha,Lohith N,In Process,Voice,IVR_Sandalwood,"Dialed, but not answered",WARM,Retry call (different time) + WhatsApp message,Active
+92,30021,2026-10-09 10:35:00,Enquiry from Telephone,Chandrakant,Harish patil,Cancelled,Voice,IVR_Sandalwood,,LOST,"Call - no note logged, qualify lead",Inactive
+93,30022,2026-10-09 15:43:00,Enquiry from Telephone,,Tejendra M,RNR,Voice,IVR_Sandalwood,Looking for srirangapatna made enquiry,WARM,Different location (Srirangapatna) - low priority,Active
+94,30023,2026-10-09 15:50:00,Enquiry from Telephone,Neha,Lohith N,Cancelled,Voice,IVR_Sandalwood,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
 95,30034,2026-10-11 11:50:00,Enquiry from Telephone,kiran sudarshan silks,Harish patil,Cancelled,Voice,IVR_Sandalwood,spot presentation has been asked will be going on wednesday,LOST,Verify status,Inactive
 96,30035,2026-10-11 12:17:00,Enquiry from Telephone,ashwini sudarshan silks,Harish patil,Cancelled,Voice,IVR_Sandalwood,"Dialed, but not answered",LOST,No follow-up (closed),Inactive
 97,30036,2026-10-11 12:45:00,Enquiry from Telephone,Raghavendra sudharshan store,Lohith N,Cancelled,Voice,IVR_Sandalwood,client handeled by kumar,LOST,No follow-up (closed),Inactive
-98,30044,2026-10-12 13:02:00,Enquiry from Telephone,Sushruthaa,Harish patil,Verified,Voice,IVR_Sandalwood,"Dialed, but not answered",HOT,Retry call (different time) + WhatsApp message,Active
-99,30049,2026-10-12 17:19:00,Enquiry from Telephone,chirag,Lohith N,Verified,Voice,IVR_Sandalwood,"Dialed, but not answered",HOT,Retry call (different time) + WhatsApp message,Active
+98,30044,2026-10-12 13:02:00,Enquiry from Telephone,Sushruthaa,Harish patil,Cancelled,Voice,IVR_Sandalwood,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
+99,30049,2026-10-12 17:19:00,Enquiry from Telephone,chirag,Lohith N,Cancelled,Voice,IVR_Sandalwood,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
 100,30133,2026-10-15 13:15:00,Enquiry from Telephone,Garima,Tejendra M,Cancelled,Voice,IVR_Sandalwood,call for vacancy want  to contact hr,LOST,No follow-up (closed),Inactive
-101,30140,2026-10-16 09:31:00,Enquiry from Telephone,Amit,srinivas,Site Visit Done,Voice,IVR_Sandalwood,n,HOT,Closing call - price / booking,Active
-102,30141,2026-10-16 09:51:00,Enquiry from Telephone,sunil deekshith,Harish patil,Verified,Voice,IVR_Sandalwood,"Dialed, but not answered",HOT,Retry call (different time) + WhatsApp message,Active
-103,30142,2026-10-16 09:55:00,Enquiry from Telephone,Asha,Tejendra M,RNR,Voice,IVR_Sandalwood,"Dialed, but not answered",COLD,Retry call (different time) + WhatsApp message,
-104,30143,2026-10-16 10:13:00,Enquiry from Telephone,Shankar,Lohith N,In Process,Voice,IVR_Sandalwood,"Dialed, but not answered",WARM,Retry call (different time) + WhatsApp message,Active
-105,30144,2026-10-16 10:17:00,Enquiry from Telephone,Ganesh Iyer,srinivas,In Process,Voice,IVR_Sandalwood,"Dialed, but not answered",WARM,Retry call (different time) + WhatsApp message,Active
+101,30140,2026-10-16 09:31:00,Enquiry from Telephone,Amit,srinivas,Cancelled,Voice,IVR_Sandalwood,n,LOST,Closing call - price / booking,Inactive
+102,30141,2026-10-16 09:51:00,Enquiry from Telephone,sunil deekshith,Harish patil,Cancelled,Voice,IVR_Sandalwood,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
+103,30142,2026-10-16 09:55:00,Enquiry from Telephone,Asha,Tejendra M,Cancelled,Voice,IVR_Sandalwood,"Dialed, but not answered",COLD,Retry call (different time) + WhatsApp message,
+104,30143,2026-10-16 10:13:00,Enquiry from Telephone,Shankar,Lohith N,Cancelled,Voice,IVR_Sandalwood,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
+105,30144,2026-10-16 10:17:00,Enquiry from Telephone,Ganesh Iyer,srinivas,Cancelled,Voice,IVR_Sandalwood,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
 106,30148,2026-10-16 13:15:00,Enquiry from Telephone,loresta,Lohith N,Cancelled,Voice,IVR_Sandalwood,said cancelled,LOST,No follow-up (closed),Inactive
-107,30157,2026-10-17 12:52:00,Enquiry from Telephone,Ganesh,srinivas,In Process,Voice,IVR_Sandalwood,"Dialed, but not answered",WARM,Retry call (different time) + WhatsApp message,Active
-108,30166,2026-10-18 12:23:00,Enquiry from Telephone,Chandrakanth N,Tejendra M,In Process,Voice,IVR_Sandalwood,He told he will come visit site on nov 7 because he going to male mahadeshwara beta in that time he will viist,WARM,Reminder before 7 Nov,Active
-109,30170,2026-10-19 08:17:00,Enquiry from Telephone,gupta,Lohith N,In Process,Voice,IVR_Sandalwood,saturday remind him,WARM,Call now,Active
+107,30157,2026-10-17 12:52:00,Enquiry from Telephone,Ganesh,srinivas,Site Visit Planned,Voice,IVR_Sandalwood,"Dialed, but not answered",WARM,Retry call (different time) + WhatsApp message,Active
+108,30166,2026-10-18 12:23:00,Enquiry from Telephone,Chandrakanth N,Tejendra M,RNR,Voice,IVR_Sandalwood,He told he will come visit site on nov 7 because he going to male mahadeshwara beta in that time he will viist,WARM,Reminder before 7 Nov,Active
+109,30170,2026-10-19 08:17:00,Enquiry from Telephone,gupta,Lohith N,Cancelled,Voice,IVR_Sandalwood,saturday remind him,LOST,Call now,Inactive
 110,30178,2026-10-19 13:35:00,Enquiry from Telephone,Pushpak,srinivas,Site Visit Planned,Voice,IVR_Sandalwood,He will try to visit by 31st october,HOT,Confirm 31 Oct visit,Active
 111,30179,2026-10-19 14:25:00,Enquiry from Telephone,,Lohith N,Cancelled,Voice,IVR_Sandalwood,checking purpose only  call from company side only,LOST,No follow-up (closed),Inactive
-112,30180,2026-10-19 14:47:00,Enquiry from Telephone,Vijay,srinivas,Verified,Voice,IVR_Sandalwood,He is from brigade panorama apartment   taken all the details   taken some time to take decision,HOT,Call now,Active
-113,30191,2026-10-20 11:09:00,Enquiry from Telephone,syed,Harish patil,Site Visit Planned,Voice,IVR_Sandalwood,,HOT,Call - confirm visit,Active
+112,30180,2026-10-19 14:47:00,Enquiry from Telephone,Vijay,srinivas,Cancelled,Voice,IVR_Sandalwood,He is from brigade panorama apartment   taken all the details   taken some time to take decision,LOST,Call now,Inactive
+113,30191,2026-10-20 11:09:00,Enquiry from Telephone,syed,Harish patil,Cancelled,Voice,IVR_Sandalwood,,LOST,Call - confirm visit,Inactive
 114,30230,2026-10-23 13:41:00,Enquiry from Telephone,Yash,Tejendra M,In Process,Voice,IVR_Sandalwood,He looking for 6000 sqft i suggested him for quatre acres this week he exploring other project next week he will going to visit,WARM,Confirm visit date,Active
-115,30242,2026-10-24 15:31:00,Enquiry from Telephone,,srinivas,Verified,Voice,IVR_Sandalwood,He will call us next week,HOT,Call back as per note,Active
-116,30248,2026-10-25 10:47:00,Enquiry from Telephone,harish deshpande,virat kohli,Site Visit Planned,Voice,IVR_Sandalwood,"Dialed, but not answered",HOT,Call back as per note,Active
-117,30255,2026-10-25 14:48:00,Enquiry from Telephone,,srinivas,Verified,Voice,IVR_Sandalwood,Client has taken all the details   told he will get back to us soon,HOT,Call back as per note,Active
+115,30242,2026-10-24 15:31:00,Enquiry from Telephone,,srinivas,Cancelled,Voice,IVR_Sandalwood,He will call us next week,LOST,Call back as per note,Inactive
+116,30248,2026-10-25 10:47:00,Enquiry from Telephone,harish deshpande,virat kohli,Booked,Voice,IVR_Sandalwood,"Dialed, but not answered",HOT,Call back as per note,Active
+117,30255,2026-10-25 14:48:00,Enquiry from Telephone,,srinivas,Cancelled,Voice,IVR_Sandalwood,Client has taken all the details   told he will get back to us soon,LOST,Call back as per note,Inactive
 118,30256,2026-10-25 15:16:00,Enquiry from Telephone,vishwanath,Lohith N,Cancelled,Voice,IVR_Sandalwood,he has a budget of 30laks although he looking within 60km,LOST,No follow-up (closed),Inactive
-119,30257,2026-10-25 15:29:00,Enquiry from Telephone,Pavan Raj,virat kohli,In Process,Voice,IVR_Sandalwood,"Dialed, but not answered",WARM,Retry call (different time) + WhatsApp message,Active
+119,30257,2026-10-25 15:29:00,Enquiry from Telephone,Pavan Raj,virat kohli,Cancelled,Voice,IVR_Sandalwood,"Dialed, but not answered",WARM,Retry call (different time) + WhatsApp message,Active
 120,30258,2026-10-25 16:41:00,Enquiry from Telephone,,Tejendra M,In Process,Voice,IVR_Sandalwood,"Dialed, but not answered",WARM,Retry call (different time) + WhatsApp message,Active
 121,30264,2026-10-26 10:19:00,Enquiry from Telephone,,Lohith N,Cancelled,Voice,IVR_Sandalwood,he is a sandalwood care company person,LOST,No follow-up (closed),Inactive
-122,30285,2026-10-28 12:27:00,Enquiry from Telephone,,virat kohli,RNR,Voice,IVR_Sandalwood,"Dialed, but not answered",COLD,,
-123,30287,2026-10-28 16:22:00,Enquiry from Telephone,Indrajith,Tejendra M,In Process,Voice,IVR_Sandalwood,He asked me share details in wats app out of station once he come back he will contact me,WARM,,Active
-124,30301,2026-10-29 11:27:00,Enquiry from Telephone,Ramesh,srinivas,Verified,Voice,IVR_Sandalwood,Got a IVR call   shared the details so he will try to visit the project asap,HOT,,Active
-125,30303,2026-10-29 11:53:00,Enquiry from Telephone,Vijay Bhupathi,Lohith N,In Process,Voice,IVR_Sandalwood,spoken details shared said let you know about site visit,WARM,,Active
+122,30285,2026-10-28 12:27:00,Enquiry from Telephone,,virat kohli,Cancelled,Voice,IVR_Sandalwood,"Dialed, but not answered",COLD,,
+123,30287,2026-10-28 16:22:00,Enquiry from Telephone,Indrajith,Tejendra M,RNR,Voice,IVR_Sandalwood,He asked me share details in wats app out of station once he come back he will contact me,WARM,,Active
+124,30301,2026-10-29 11:27:00,Enquiry from Telephone,Ramesh,srinivas,Cancelled,Voice,IVR_Sandalwood,Got a IVR call   shared the details so he will try to visit the project asap,LOST,,Inactive
+125,30303,2026-10-29 11:53:00,Enquiry from Telephone,Vijay Bhupathi,Lohith N,RNR,Voice,IVR_Sandalwood,spoken details shared said let you know about site visit,COLD,,
 126,30304,2026-10-29 12:19:00,Enquiry from Telephone,mohan p,virat kohli,In Process,Voice,IVR_Sandalwood,,WARM,,Active
-127,30318,2026-10-30 14:14:00,Enquiry from Telephone,Pankaj Seth,Tejendra M,Verified,Voice,IVR_Sandalwood,Spoken in wats app call he asked me location but due to travel distance he plan for next week,HOT,,Active
-128,30324,2026-10-30 16:02:00,Enquiry from Telephone,Akash solanki,srinivas,Verified,Voice,IVR_Sandalwood,He is from Dehradun so  made IVR call   he taken all the details   he will get back to us asap,HOT,,Active
-129,30338,2026-10-31 16:02:00,Enquiry from Telephone,Venkatesh,Tejendra M,Verified,Voice,IVR_Sandalwood,Enquired from google he asked me share details in wats app and he mention he will discuss with his parents and he will visit site tomorrow morning he will update me in night,HOT,,Active
+127,30318,2026-10-30 14:14:00,Enquiry from Telephone,Pankaj Seth,Tejendra M,RNR,Voice,IVR_Sandalwood,Spoken in wats app call he asked me location but due to travel distance he plan for next week,HOT,,Active
+128,30324,2026-10-30 16:02:00,Enquiry from Telephone,Akash solanki,srinivas,Cancelled,Voice,IVR_Sandalwood,He is from Dehradun so  made IVR call   he taken all the details   he will get back to us asap,LOST,,Inactive
+129,30338,2026-10-31 16:02:00,Enquiry from Telephone,Venkatesh,Tejendra M,Cancelled,Voice,IVR_Sandalwood,Enquired from google he asked me share details in wats app and he mention he will discuss with his parents and he will visit site tomorrow morning he will update me in night,HOT,,Active
 130,30376,2026-11-03 12:11:00,Enquiry from Telephone,,Lohith N,Cancelled,Voice,IVR_Sandalwood,"119 customer ,regarding enquirey",LOST,,Inactive
-131,30389,2026-11-04 07:47:00,Enquiry from Telephone,,srinivas,Verified,Voice,IVR_Sandalwood,"Dialed, but not answered",HOT,,Active
-132,30392,2026-11-04 08:15:00,Enquiry from Telephone,Ankur Shrivastava,virat kohli,In Process,Voice,IVR_Sandalwood,,WARM,,Active
-133,30459,2026-11-07 10:10:00,Enquiry from Telephone,,virat kohli,RNR,Voice,IVR_Sandalwood,,COLD,,
-134,30475,2026-11-08 09:53:00,Enquiry from Telephone,Punith,srinivas,Verified,Voice,IVR_Sandalwood,Got a IVR call so he want to see all our projects so sent both the details he will try to visit today itself,HOT,,
-134,30483,2026-11-08 14:36:00,Enquiry from Telephone,,virat kohli,Site Visit Done,Voice,IVR_Sandalwood,,HOT,,
-136,30486,2026-11-08 16:24:00,Enquiry from Telephone,Shivakumar,srinivas,Initial,Voice,IVR_Sandalwood,He made enquiry and he mentioned he will visit project in week end still not confirm date,,,
-137,30524,2026-11-10 12:13:00,Enquiry from Telephone,Ramanathan,Tejendra M,In Process,Voice,IVR_Sandalwood,He asked me to share details on wats app and he was provide me Singapore he mentioned if he like project he will book and visit he asked me contact on wats app,,,
-138,30528,2026-11-10 15:36:00,Enquiry from Telephone,,srinivas,Initial,Voice,IVR_Sandalwood,,,,
+131,30389,2026-11-04 07:47:00,Enquiry from Telephone,,srinivas,Cancelled,Voice,IVR_Sandalwood,"Dialed, but not answered",LOST,,Inactive
+132,30392,2026-11-04 08:15:00,Enquiry from Telephone,Ankur Shrivastava,virat kohli,Cancelled,Voice,IVR_Sandalwood,,WARM,,Active
+133,30459,2026-11-07 10:10:00,Enquiry from Telephone,,virat kohli,Cancelled,Voice,IVR_Sandalwood,,LOST,,Inactive
+134,30475,2026-11-08 09:53:00,Enquiry from Telephone,Punith,srinivas,Site Visit Done,Voice,IVR_Sandalwood,Got a IVR call so he want to see all our projects so sent both the details he will try to visit today itself,HOT,,Active
+134,30483,2026-11-08 14:36:00,Enquiry from Telephone,,virat kohli,Site Visit Done,Voice,IVR_Sandalwood,,HOT,,Active
+136,30486,2026-11-08 16:24:00,Enquiry from Telephone,Shivakumar,srinivas,Cancelled,Voice,IVR_Sandalwood,He made enquiry and he mentioned he will visit project in week end still not confirm date,LOST,,Inactive
+137,30524,2026-11-10 12:13:00,Enquiry from Telephone,Ramanathan,Tejendra M,Booked,Voice,IVR_Sandalwood,He asked me to share details on wats app and he was provide me Singapore he mentioned if he like project he will book and visit he asked me contact on wats app,HOT,,Active
+138,30528,2026-11-10 15:36:00,Enquiry from Telephone,,srinivas,Verified,Voice,IVR_Sandalwood,,HOT,,Active
 139,139,2026-11-12 11:10:00,Enquiry from Telephone,SHIVARAM S G,virat kohli,Cancelled,Voice,IVR_Sandalwood,,LOST,,Inactive
 139,30596,2026-11-12 11:10:00,Enquiry from Telephone,SHIVARAM S G,virat kohli,Cancelled,Voice,IVR_Sandalwood,,LOST,Inactive,
-140,30601,2026-11-12 13:50:00,Enquiry from Telephone,,Tejendra M,In Process,Voice,IVR_Sandalwood,He made enquiry and he was quite busy he mentioned he will contact me once he was free,WARM,Active,Active
-141,30634,2026-11-13 15:47:00,Enquiry from Telephone,Premlatha,Lohith N,In Process,Voice,IVR_Sandalwood,"Spoken ,Details Shared,she will visit office first,monday remind her",WARM,,Active
+140,30601,2026-11-12 13:50:00,Enquiry from Telephone,,Tejendra M,Cancelled,Voice,IVR_Sandalwood,He made enquiry and he was quite busy he mentioned he will contact me once he was free,LOST,Active,Inactive
+141,30634,2026-11-13 15:47:00,Enquiry from Telephone,Premlatha,Lohith N,Cancelled,Voice,IVR_Sandalwood,"Spoken ,Details Shared,she will visit office first,monday remind her",LOST,,Inactive
 142,30635,2026-11-13 16:36:00,Enquiry from Telephone,Virupaksha Ranganath,virat kohli,Verified,Voice,IVR_Sandalwood,,HOT,,Active
-143,30667,2026-11-15 17:21:00,Enquiry from Telephone,,virat kohli,Cancelled,Voice,IVR_Sandalwood,,LOST,,I
-144,30676,2026-11-16 09:52:00,Enquiry from Telephone,,Lohith N,In Process,Voice,IVR_Sandalwood,Spoken & details shared ..........said let you know regarding about project,,,
-145,30677,2026-11-16 09:52:00,Enquiry from Telephone,,Tejendra M,RNR,Voice,IVR_Sandalwood,"Dialed, but not answered",,,
-146,30682,2026-11-16 14:50:00,Enquiry from Telephone,Nagraj,Lohith N,Site Visit Done,Voice,IVR_Sandalwood,"Spoken ,Details shared & tomorow morning remind him",,,
-147,30738,2026-11-19 09:53:00,Enquiry from Telephone,Mohan,srinivas,Site Visit Planned,Voice,IVR_Sandalwood,Got a IVR call so I have given the details & he told he try to visit the project by today,,,
-148,30821,2026-11-22 15:52:00,Enquiry from Telephone,,Basavaraj,Cancelled,Voice,IVR_Sandalwood,just he made enquiry,,,
+143,30667,2026-11-15 17:21:00,Enquiry from Telephone,,virat kohli,Cancelled,Voice,IVR_Sandalwood,,LOST,,Inactive
+144,30676,2026-11-16 09:52:00,Enquiry from Telephone,,Lohith N,Cancelled,Voice,IVR_Sandalwood,Spoken & details shared ..........said let you know regarding about project,LOST,,Inactive
+145,30677,2026-11-16 09:52:00,Enquiry from Telephone,,Tejendra M,RNR,Voice,IVR_Sandalwood,"Dialed, but not answered",COLD,,
+146,30682,2026-11-16 14:50:00,Enquiry from Telephone,Nagraj,Lohith N,Site Visit Done,Voice,IVR_Sandalwood,"Spoken ,Details shared & tomorow morning remind him",HOT,,Active
+147,30738,2026-11-19 09:53:00,Enquiry from Telephone,Mohan,srinivas,Site Visit Planned,Voice,IVR_Sandalwood,Got a IVR call so I have given the details & he told he try to visit the project by today,HOT,,Active
+148,30821,2026-11-22 15:52:00,Enquiry from Telephone,,Basavaraj,Cancelled,Voice,IVR_Sandalwood,just he made enquiry,LOST,,Inactive
 1232,30713,2026-11-17 19:15:00,Enquiry from Telephone,,Tejendra M,Cancelled,Voice,IVR_Sandalwood,Agent not client,LOST,,Inactive
-1288,30770,2026-11-20 11:52:00,Enquiry from Telephone,Shashank gaurav,Lohith N,In Process,Voice,IVR_Sandalwood,said december 1st week make plan,WARM,,Active
-1291,30773,2026-11-20 13:27:00,Enquiry from Telephone,Gopal,srinivas,Verified,Voice,IVR_Sandalwood,Got  a IVR Call & he is from RR Nagar & he want to buy a 10 guntas land so taken all the details,HOT,,Active
+1288,30770,2026-11-20 11:52:00,Enquiry from Telephone,Shashank gaurav,Lohith N,Cancelled,Voice,IVR_Sandalwood,said december 1st week make plan,LOST,,Inactive
+1291,30773,2026-11-20 13:27:00,Enquiry from Telephone,Gopal,srinivas,Cancelled,Voice,IVR_Sandalwood,Got  a IVR Call & he is from RR Nagar & he want to buy a 10 guntas land so taken all the details,LOST,,Inactive
 1336,30822,2026-11-22 15:55:00,Enquiry from Telephone,,Pradeep,Cancelled,Voice,IVR_Sandalwood,,LOST,,Inactive

@@ -65,7 +65,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 64,27888,2026-07-24 11:26:00,Enquiry from Telephone,Unknown,virat kohli,Cancelled,Voice,IVR_Sandalwood,Digital marketing company lead hence closing the ticket,LOST,,Inactive
 65,27889,2026-07-24 13:54:00,insta enquiry,monu dhiryan,virat kohli,Cancelled,Facebook,,Customer is not looking for managed farmland,LOST,,Inactive
 66,27890,2026-07-24 13:55:00,insta enquiry,abhijit dubey,Chaithra V,RNR,Facebook,,"Dialed, but not answered",COLD,,
-67,27891,2026-07-24 13:56:00,insta enquiry,rajiv,virat kohli,Site Visit Done,Facebook,,Customer is planning for next month  this month he is not having any plans hence next month he will update on his decisions,HOT,,Active
+67,27891,2026-07-24 13:56:00,insta enquiry,rajiv,virat kohli,Cancelled,Facebook,,Customer is planning for next month  this month he is not having any plans hence next month he will update on his decisions,HOT,,Inactive
 68,27892,2026-07-24 14:53:00,Enquiry from Telephone,Unknown,Chaithra V,In Process,Voice,IVR_Sandalwood,Details has been shared in whatsup,WARM,,Active
 69,27893,2026-07-24 18:05:00,Enquiry from Telephone,Unknown,Chaithra V,RNR,Voice,IVR_Sandalwood,,COLD,,
 70,27894,2026-07-25 11:22:00,Enquiry from Project Popup,Yogesh r yadav,virat kohli,Cancelled,Website,WebsiteLeads,ALL DETAILS THROUGH WHTSAPP,LOST,,Inactive
@@ -101,9 +101,9 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 100,27924,2026-07-31 11:30:00,New Lead - chatbot,Satish Kumar B C,virat kohli,Cancelled,Website,WebsiteLeads,Customers said that they applied the plan on hold - if needed they will get back to us---- Hence canceling,LOST,,Inactive
 101,27925,2026-07-31 11:43:00,Enquiry from Project Popup,Yathish Kumar,Chaithra V,In Process,Website,WebsiteLeads,"Dialed, but not answered",WARM,,Active
 102,27926,2026-07-31 12:32:00,Enquiry from Project Popup,Suma,srinivas,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,,
-103,27927,2026-07-31 13:06:00,Enquiry from Telephone,kadambari,virat kohli,Site Visit Done,Voice,IVR_Sandalwood,,HOT,,Active
+103,27927,2026-07-31 13:06:00,Enquiry from Telephone,kadambari,virat kohli,Cancelled,Voice,IVR_Sandalwood,,LOST,,Inactive
 104,27928,2026-07-31 14:34:00,insta enqiry,naik anna,Admin,Cancelled,Facebook,,,LOST,,Inactive
-105,27929,2026-08-01 07:16:00,Enquiry from Project Popup,Mahendran,srinivas,Site Visit Done,Website,WebsiteLeads,The client was interested and they will visit the office by Saturday 19th September 2026,HOT,,Active
+105,27929,2026-08-01 07:16:00,Enquiry from Project Popup,Mahendran,srinivas,Cancelled,Website,WebsiteLeads,The client was interested and they will visit the office by Saturday 19th September 2026,LOST,,Inactive
 106,27931,2026-08-01 09:03:00,Enquiry from Project Popup,Prathiksha S,Chaithra V,In Process,Website,WebsiteLeads,"Dialed, but not answered",WARM,,Active
 107,27930,2026-08-01 09:03:00,Enquiry from Project Popup,Sowmya,virat kohli,Cancelled,Website,WebsiteLeads,"Dialed, but not answered",LOST,,Inactive
 108,27932,2026-08-01 09:58:00,Enquiry from Telephone,Unknown,Chaithra V,In Process,Voice,IVR_Sandalwood,Details has been shared in whatsup and customer informed i will only contact you back,WARM,,Active
@@ -114,7 +114,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 113,27937,2026-08-02 07:30:00,Enquiry from Project Popup,Vamshik Raju,srinivas,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,,
 114,27938,2026-08-02 08:02:00,Enquiry from Project Popup,Kumar,Chaithra V,In Process,Website,WebsiteLeads,Customer informed  that his relative is not feeling well he is in hospital he will be not visiting the site for next one and half week,WARM,,Active
 115,27939,2026-08-02 09:23:00,Enquiry from Project Popup,Nomit Anand Surya,virat kohli,Cancelled,Website,WebsiteLeads,i have shared the details with Nomit  he  is broker hence closing the ticket,LOST,,Inactive
-116,27940,2026-08-02 10:09:00,visit,debasis,virat kohli,Site Visit Done,Facebook,,"Dialed, but not answered",HOT,,Active
+116,27940,2026-08-02 10:09:00,visit,debasis,virat kohli,Cancelled,Facebook,,"Dialed, but not answered",LOST,,Inactive
 117,27941,2026-08-02 10:12:00,Enquiry from Project Popup,Sharath B,virat kohli,Cancelled,Website,WebsiteLeads,Client is willing US to manage his farm   if we manage his farm then he will purchase our farm plot itseems hence closing the lead,LOST,,Inactive
 118,27942,2026-08-02 12:32:00,Enquiry from Project Form,Maktum sab,virat kohli,Cancelled,Website,WebsiteLeads,Customer is not aware of managed farmland hence closing the lead,LOST,,Inactive
 119,27943,2026-08-02 16:57:00,Enquiry from Project Popup,Poonam,virat kohli,Cancelled,Website,WebsiteLeads,"Dialed, but not answered",LOST,,Inactive
@@ -373,13 +373,13 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 372,28279,2026-09-07 10:38:00,insta inquiry,Parashuram P C,srinivas,Cancelled,Facebook,,No Response,LOST,No follow-up (closed),Inactive
 373,28280,2026-09-07 14:35:00,Enquiry from Telephone,Vinay,srinivas,In Process,Voice,,His grand mother was passed away so need 1 month time,WARM,Call now (month passed),Active
 374,28281,2026-09-07 17:51:00,Enquiry from Project Popup,Roja K.B,Chaithra V,Cancelled,Website,WebsiteLeads,Client is not interested   she did not approached any websites or any other online portals   she was very much upset that how we got her number so that s why I am moving this lead to cancel,LOST,No follow-up (closed),Inactive
-375,28282,2026-09-08 06:35:00,Enquiry from Project Popup,Rajesh,srinivas,Site Visit Done,Website,WebsiteLeads,Due to some personal problem the decision on hold,HOT,Gentle check-in,Active
+375,28282,2026-09-08 06:35:00,Enquiry from Project Popup,Rajesh,srinivas,Cancelled,Website,WebsiteLeads,Due to some personal problem the decision on hold,LOST,Gentle check-in,Inactive
 376,28283,2026-09-08 10:14:00,insta inquiry,suresh kestur,srinivas,RNR,Facebook,,"Dialed, but not answered",COLD,Retry call (different time) + WhatsApp message,
 377,28284,2026-09-08 10:16:00,insta inquiry,Nri Ckr,srinivas,Cancelled,Facebook,,"Dialed, but not answered",LOST,No follow-up (closed),Inactive
 378,28285,2026-09-08 16:02:00,inquiry telephone,Hanumanth Reddy,srinivas,Cancelled,Voice,,No incoming call since 1 week,LOST,No follow-up (closed),Inactive
 379,28286,2026-09-08 18:44:00,Brochure Download,Himansu Pandey,srinivas,In Process,Website,WebsiteLeads,The client is interested   he will visit the property by next month,WARM,Call early Nov,Active
 380,28287,2026-09-09 10:18:00,insta inquiry,Subhankar Goswami,Chaithra V,In Process,Facebook,,"Dialed, but not answered",WARM,Retry call (different time) + WhatsApp message,Active
-381,28288,2026-09-09 10:19:00,insta inquiry,Sudhir Alva m,srinivas,Site Visit Planned,Facebook,SS P2 Instant Form,The client is interested in Golden Groove project so asap he will visit the property,HOT,Confirm visit date,Active
+381,28288,2026-09-09 10:19:00,insta inquiry,Sudhir Alva m,srinivas,Cancelled,Facebook,SS P2 Instant Form,The client is interested in Golden Groove project so asap he will visit the property,LOST,Confirm visit date,Inactive
 382,28289,2026-09-09 10:22:00,insta inquiry,Talawar Basavaraj,Chaithra V,Cancelled,Facebook,,He is not able to purchase now   he is looking for lease option,LOST,No follow-up (closed),Inactive
 383,28290,2026-09-09 10:23:00,insta inquiry,Salil Joseph,srinivas,Cancelled,Facebook,,Plan dropped,LOST,No follow-up (closed),Inactive
 384,28291,2026-09-09 11:29:00,Enquiry from Telephone,vinay,virat kohli,Cancelled,Voice,IVR_Sandalwood,dailed via alternate number no response,LOST,Retry call (different time) + WhatsApp message,Inactive
@@ -440,7 +440,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 439,28348,2026-09-15 11:14:00,insta inquiry,Siva Venkataraman,srinivas,Cancelled,Facebook,SS P2 Instant Form,Call went to Voice mail,LOST,No follow-up (closed),Inactive
 440,28349,2026-09-15 13:58:00,Enquiry from Telephone,Deepali,virat kohli,Cancelled,Voice,IVR_Sandalwood,promotionss,LOST,No follow-up (closed),Inactive
 441,28350,2026-09-15 14:41:00,Enquiry from Telephone,akshaya sharma,Tanveer,In Process,Voice,IVR_Sandalwood,,WARM,"Call - no note logged, qualify lead",Active
-442,28351,2026-09-15 20:17:00,Enquiry from Telephone,nagesh,virat kohli,Site Visit Done,Voice,IVR_Sandalwood,not interested,HOT,Closed - said not interested,Active
+442,28351,2026-09-15 20:17:00,Enquiry from Telephone,nagesh,virat kohli,Cancelled,Voice,IVR_Sandalwood,not interested,LOST,Closed - said not interested,Inactive
 443,28352,2026-09-16 07:35:00,Enquiry from Project Popup,Nanda Kumar,srinivas,Cancelled,Website,WebsiteLeads,No response,LOST,No follow-up (closed),Inactive
 444,28353,2026-09-16 10:59:00,insta inquiry,Girmal Kumar,srinivas,Cancelled,Facebook,,tired to call so many times not answering the call,LOST,No follow-up (closed),Inactive
 445,28354,2026-09-16 11:00:00,insta inquiry,chetan,virat kohli,Cancelled,Facebook,FB_MEFL,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
@@ -483,7 +483,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 482,28409,2026-09-21 18:53:00,Enquiry from Telephone,,virat kohli,Cancelled,Voice,IVR_Sandalwood,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
 483,28410,2026-09-21 20:43:00,Lead From Facebook RTU,Santosh rajamurthy,srinivas,Cancelled,Facebook,SS P2 Instant Form,Not Interested,LOST,No follow-up (closed),Inactive
 484,29305,2026-09-22 13:18:00,Lead From Facebook RTU,Anwer patel 1756,virat kohli,Cancelled,Facebook,SS P2 Instant Form,customer resides in gulbarga looking to invest in around gulbarga not interested in banglore side,LOST,No follow-up (closed),Inactive
-485,29306,2026-09-22 17:57:00,Enquiry from Project Popup,aradhana,srinivas,Site Visit Planned,Website,WebsiteLeads,She is not feeling well so will visit the project by next week end,HOT,Call - reschedule visit,Active
+485,29306,2026-09-22 17:57:00,Enquiry from Project Popup,aradhana,srinivas,Cancelled,Website,WebsiteLeads,She is not feeling well so will visit the project by next week end,LOST,Call - reschedule visit,Inactive
 486,29307,2026-09-22 21:15:00,Brochure Download,Mohana Kumar,srinivas,Cancelled,Website,WebsiteLeads,No Response,LOST,No follow-up (closed),Inactive
 487,29308,2026-09-22 21:28:00,Lead From Facebook RTU,Priyanka p,srinivas,Cancelled,Facebook,SS P2 Instant Form,Not Interested,LOST,No follow-up (closed),Inactive
 488,29309,2026-09-22 22:55:00,Lead From Facebook RTU,Rohit prakash,srinivas,Cancelled,Facebook,SS P2 Instant Form,No Incoming calls,LOST,No follow-up (closed),Inactive
@@ -492,7 +492,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 491,29312,2026-09-23 09:15:00,Enquiry from Telephone,Aishor,srinivas,Cancelled,Voice,IVR_Sandalwood,Not Interested,LOST,No follow-up (closed),Inactive
 492,29313,2026-09-23 14:20:00,Lead From Facebook RTU,Deepu,srinivas,Cancelled,Facebook,SS P2 Instant Form,She is busy in this month so told to call by November 1st week,LOST,Call 1st week Nov,Inactive
 493,29314,2026-09-23 19:22:00,Lead From Facebook RTU,Ritika Raj,srinivas,Cancelled,Facebook,SS P2 Instant Form,Got other property at 400Rs per sqft,LOST,No follow-up (closed),Inactive
-494,29315,2026-09-23 19:28:00,Enquiry from Telephone,karthik,Harish patil,Cancelled,Voice,IVR_Sandalwood,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
+494,29315,2026-09-23 19:28:00,Enquiry from Telephone,karthik,virat kohli,Cancelled,Voice,IVR_Sandalwood,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
 495,29316,2026-09-23 20:36:00,Brochure Download,Nagendra,srinivas,Cancelled,Website,WebsiteLeads,Not Interested,LOST,No follow-up (closed),Inactive
 496,29317,2026-09-23 22:45:00,Lead From Facebook RTU,Send details on whatsapp,srinivas,Cancelled,Facebook,SS P2 Instant Form,Switched OFf,LOST,No follow-up (closed),Inactive
 497,29318,2026-09-23 23:16:00,Lead From Facebook RTU,Dr. aishwarya suresh,srinivas,Cancelled,Facebook,SS P2 Instant Form,She is disconnecting the calls,LOST,No follow-up (closed),Inactive
@@ -519,7 +519,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 518,29483,2026-09-26 22:32:00,Lead From Facebook RTU,Sachin mc,srinivas,Cancelled,Facebook,FB_MEFL,He is not looking for any kind of farm lands to purchase,LOST,No follow-up (closed),Inactive
 519,29484,2026-09-27 06:11:00,Lead From Facebook RTU,Chethan gajam,virat kohli,Cancelled,Facebook,FB_MEFL,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
 520,29485,2026-09-27 09:09:00,Enquiry from Project Popup,Ravi Shintre,srinivas,Cancelled,Website,WebsiteLeads,Due to far away his family is not ok with it so planned to take property at his native place only,LOST,No follow-up (closed),Inactive
-521,29486,2026-09-27 10:20:00,Enquiry from Telephone,kautilya rajput,Lohith N,Site Visit Done,Voice,IVR_Sandalwood,"Dialed, but not answered",HOT,Closing call - price / booking,Active
+521,29486,2026-09-27 10:20:00,Enquiry from Telephone,kautilya rajput,Lohith N,Cancelled,Voice,IVR_Sandalwood,"Dialed, but not answered",LOST,Closing call - price / booking,Inactive
 522,29487,2026-09-27 10:23:00,Lead From Facebook RTU,Christian fletcher,srinivas,Cancelled,Facebook,FB_MEFL,Wrong Number updated,LOST,No follow-up (closed),Inactive
 523,29488,2026-09-27 10:44:00,Lead From Facebook RTU,Harishankar v,virat kohli,Cancelled,Facebook,FB_MEFL,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
 524,29489,2026-09-27 12:09:00,Lead From Facebook RTU,Kishore babu gullapalli,virat kohli,Cancelled,Facebook,FB_MEFL,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
@@ -547,7 +547,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 546,29916,2026-09-29 16:11:00,Enquiry from Project Popup,Binay Ray,srinivas,Cancelled,Website,WebsiteLeads,No Incoming calls,LOST,No follow-up (closed),Inactive
 547,29917,2026-09-29 18:26:00,Lead From Facebook RTU,???????????????????????? ????????????_____,srinivas,Cancelled,Facebook,FB_MEFL,He is not looking for any kind of farm lands to purchase,LOST,No follow-up (closed),Inactive
 548,29918,2026-09-29 19:59:00,Lead From Facebook RTU,Break art,srinivas,Cancelled,Facebook,FB_MEFL,He is not looking for any kind of farm lands to purchase,LOST,No follow-up (closed),Inactive
-549,29919,2026-09-29 21:51:00,Lead From Facebook RTU,Gurumurthy,srinivas,Site Visit Planned,Facebook,FB_MEFL,He planned to come on 25th October due to time shortage he could not able to come so he will confirm us soon,HOT,Call now,Active
+549,29919,2026-09-29 21:51:00,Lead From Facebook RTU,Gurumurthy,srinivas,Cancelled,Facebook,FB_MEFL,He planned to come on 25th October due to time shortage he could not able to come so he will confirm us soon,LOST,Call now,Inactive
 550,29920,2026-09-29 23:11:00,Lead From Facebook RTU,Santhosh ks madan,srinivas,Cancelled,Facebook,FB_MEFL,No Incoming calls,LOST,No follow-up (closed),Inactive
 551,29921,2026-09-30 08:03:00,Lead From Facebook RTU,Rajendra kittur,srinivas,RNR,Facebook,FB_MEFL,"Dialed, but not answered",COLD,Retry call (different time) + WhatsApp message,
 552,29922,2026-09-30 08:48:00,Lead From Facebook RTU,Abhishek,srinivas,RNR,Facebook,FB_MEFL,"Dialed, but not answered",COLD,Retry call (different time) + WhatsApp message,
@@ -574,7 +574,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 573,29943,2026-10-01 23:26:00,Lead From Facebook Messenger,,Tejendra M,Cancelled,Facebook,,Not looking any farmland  not enquired also,LOST,No follow-up (closed),Inactive
 574,29944,2026-10-02 00:42:00,Lead From Facebook RTU,Maruti shinde,Tejendra M,Cancelled,Facebook,FB_MEFL,Not interested disconnected call,LOST,No follow-up (closed),Inactive
 575,29945,2026-10-02 02:29:00,Enquiry from Project Popup,Ankit,Tejendra M,Cancelled,Website,WebsiteLeads,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
-576,29946,2026-10-02 10:03:00,Enquiry from Project Popup,Anush Iyer,Tejendra M,Site Visit Done,Website,WebsiteLeads,Dialed  but not answered normal call,HOT,Closing call - price / booking,Active
+576,29946,2026-10-02 10:03:00,Enquiry from Project Popup,Anush Iyer,Tejendra M,Cancelled,Website,WebsiteLeads,Dialed  but not answered normal call,LOST,Closing call - price / booking,Inactive
 577,29947,2026-10-02 10:06:00,Enquiry from Project Popup,Anuradha Iyer,Tejendra M,Cancelled,Website,WebsiteLeads,Normal call and ivr not responding more than 1 week,LOST,Retry call (different time) + WhatsApp message,Inactive
 578,29948,2026-10-02 17:02:00,Enquiry from Telephone,Mohammed Km Khan,Tejendra M,Site Visit Planned,Voice,IVR_Sandalwood,This month he was busy and committed to some meeting and he is interested in our project and i suggested him Channapattana project  he will visit in next month and he asked office location when come to his framhouse in Kumbalgodu he come to office,HOT,Call early Nov,Active
 579,29949,2026-10-02 18:10:00,Enquiry from Telephone,Pallavi kashi venkatesh,srinivas,In Process,Voice,IVR_Sandalwood,Due to far away location she will visit the project in november,WARM,Call early Nov,Active
@@ -605,7 +605,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 604,29974,2026-10-04 21:52:00,Lead From Facebook RTU,Sathisha lakshmi mugera sathisha,Lohith N,Cancelled,Facebook,FB_MEFL,not looking a property,LOST,No follow-up (closed),Inactive
 605,29975,2026-10-05 07:30:00,Lead From Facebook RTU,Tapas rakshit Rakshit,Lohith N,Cancelled,Facebook,SS P2 Instant Form,bought somewhere,LOST,No follow-up (closed),Inactive
 606,29976,2026-10-05 12:24:00,insta enq,seetha bindu amulya karti,Lohith N,Cancelled,IVR,,"Dialed, but not answered",LOST,No follow-up (closed),Inactive
-607,29977,2026-10-05 13:11:00,Enquiry from Telephone,hitha,virat kohli,Site Visit Done,Voice,IVR_Sandalwood,,HOT,Closing call - price / booking,Active
+607,29977,2026-10-05 13:11:00,Enquiry from Telephone,hitha,virat kohli,Cancelled,Voice,IVR_Sandalwood,,LOST,Closing call - price / booking,Inactive
 608,29978,2026-10-05 14:26:00,Lead From Facebook RTU,Nagendra daddi,Lohith N,Cancelled,Facebook,FB_MEFL,person belongs to belagam not looking property,LOST,No follow-up (closed),Inactive
 609,29979,2026-10-05 15:33:00,Lead From Facebook RTU,Arunkumar arunkumar,Lohith N,Cancelled,Facebook,FB_MEFL,not looking a property,LOST,No follow-up (closed),Inactive
 610,29980,2026-10-05 18:24:00,Lead From Facebook RTU,Shrishail kittur,Lohith N,Cancelled,Facebook,SS P2 Instant Form,RNR,LOST,Retry call (different time) + WhatsApp message,Inactive
@@ -637,7 +637,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 636,30008,2026-10-08 14:00:00,Lead From Facebook RTU,Beshanth,virat kohli,Cancelled,Facebook,SS P2 Instant Form,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
 637,30010,2026-10-08 15:00:00,Lead From Facebook RTU,Shekapap shekapap hr,Tejendra M,Cancelled,Facebook,FB_MEFL,Not enquired and no requirement of farmland  fake lead,LOST,No follow-up (closed),Inactive
 638,30012,2026-10-08 20:44:00,Lead From Facebook RTU,Aparna yadav,virat kohli,In Process,Facebook,SS P2 Instant Form,palnning after jan,WARM,Retry call; details already on WhatsApp,Active
-639,30013,2026-10-08 21:31:00,Lead From Facebook RTU,Lalitha suresh,virat kohli,Site Visit Planned,Facebook,SS P2 Instant Form,details shared on whatsapp,HOT,Retry call; details already on WhatsApp,Active
+639,30013,2026-10-08 21:31:00,Lead From Facebook RTU,Lalitha suresh,virat kohli,Cancelled,Facebook,SS P2 Instant Form,details shared on whatsapp,LOST,Retry call; details already on WhatsApp,Inactive
 640,30014,2026-10-09 00:14:00,Lead From Facebook RTU,Subham gupta,Tejendra M,Cancelled,Facebook,FB_MEFL,Number blocked,LOST,No follow-up (closed),Inactive
 641,30015,2026-10-09 00:38:00,Lead From Facebook RTU,Seshadri srinivasaiah,Tejendra M,In Process,Facebook,SS P2 Instant Form,He told he will out of station Friday he will be reaching Bangalore and Saturday morning he will visit our project,WARM,Call - did he visit? Reschedule,Active
 642,30016,2026-10-09 01:22:00,Lead From Facebook RTU,Raghavendra m manjunatha,Tejendra M,Cancelled,Facebook,SS P2 Instant Form,Not answering call more than 2 week even normal call also,LOST,No follow-up (closed),Inactive
@@ -654,7 +654,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 653,30028,2026-10-11 02:12:00,Lead From Facebook RTU,Santosh j a,virat kohli,Cancelled,Facebook,SS P2 Instant Form,spot visit done and shared details on project has taken 2 days time for confirmation,LOST,Closing call now,Inactive
 654,30029,2026-10-11 02:52:00,Lead From Facebook RTU,Erappa erappa,srinivas,Cancelled,Facebook,FB_MEFL,Not looking any farm lands,LOST,No follow-up (closed),Inactive
 655,30030,2026-10-11 03:15:00,Lead From Facebook RTU,Monica das,srinivas,Cancelled,Facebook,FB_MEFL,No Response,LOST,No follow-up (closed),Inactive
-656,30031,2026-10-11 10:49:00,Enquiry from Project Popup,Satish M,srinivas,Negotiation,Website,WebsiteLeads,He is asking the price for 60 lakhs so I told him to come to office so he said yes but date is not yet confirmed,HOT,Call today - fix office visit date,Active
+656,30031,2026-10-11 10:49:00,Enquiry from Project Popup,Satish M,srinivas,Cancelled,Website,WebsiteLeads,He is asking the price for 60 lakhs so I told him to come to office so he said yes but date is not yet confirmed,LOST,Call today - fix office visit date,Inactive
 657,30032,2026-10-11 10:59:00,Lead From Facebook RTU,Viji vinod,Lohith N,Cancelled,Facebook,SS P2 Instant Form,said busy of next two weeks still thinking,LOST,Call now,Inactive
 658,30033,2026-10-11 11:37:00,Lead From Facebook RTU,Sendis30,Lohith N,Cancelled,Facebook,SS P2 Instant Form,again discuss  he wants to development immediately  said will be think   come back after one month,LOST,Retry call (different time) + WhatsApp message,Inactive
 659,30034,2026-10-11 11:50:00,Enquiry from Telephone,kiran sudarshan silks,virat kohli,Cancelled,Voice,IVR_Sandalwood,spot presentation has been asked will be going on wednesday,LOST,Verify status,Inactive
@@ -672,7 +672,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 671,30046,2026-10-12 15:39:00,Lead From Facebook RTU,Pratik jain,Tejendra M,RNR,Facebook,SS P2 Instant Form,This week end he have meeting so he will let me know when he visit sie,COLD,Call now,
 672,30047,2026-10-12 15:43:00,Lead From Facebook RTU,Rinku bhomik,srinivas,RNR,Facebook,FB_MEFL,"Dialed, but not answered",COLD,Retry call (different time) + WhatsApp message,
 673,30048,2026-10-12 16:16:00,Lead From Facebook RTU,Sayed ajbj,Lohith N,Cancelled,Facebook,SS P2 Instant Form,"Dialed, but not answered",LOST,No follow-up (closed),Inactive
-674,30049,2026-10-12 17:19:00,Enquiry from Telephone,chirag,Lohith N,Site Visit Done,Voice,IVR_Sandalwood,said after devali through whatsapp,HOT,Retry call (different time) + WhatsApp message,Active
+674,30049,2026-10-12 17:19:00,Enquiry from Telephone,chirag,Lohith N,Cancelled,Voice,IVR_Sandalwood,said after devali through whatsapp,LOST,Retry call (different time) + WhatsApp message,Inactive
 675,30050,2026-10-12 17:55:00,Lead From Facebook RTU,Prakash acharya,Tejendra M,In Process,Facebook,SS P2 Instant Form,He mentioned he will contact me once he going to visit,WARM,Call now,Active
 676,30051,2026-10-12 18:20:00,Lead From Facebook RTU,Vetriselvi,Lohith N,In Process,Facebook,SS P2 Instant Form,after deevali let you know  living in hosur,WARM,Retry call (different time) + WhatsApp message,Active
 677,30052,2026-10-12 18:49:00,Lead From Facebook RTU,Raj kumar sharma,virat kohli,Cancelled,Facebook,SS P2 Instant Form,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
@@ -697,11 +697,11 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 696,30072,2026-10-13 14:32:00,Lead From Facebook RTU,Anitha,Tejendra M,Cancelled,Facebook,SS P2 Instant Form,Looking in bangalore and hanur project is to far so not interested and not even,LOST,No follow-up (closed),Inactive
 697,30073,2026-10-13 14:42:00,Lead From Facebook RTU,Pushpalatha hs,Lohith N,Cancelled,Facebook,SS P2 Instant Form,they want near myosre only,LOST,No follow-up (closed),Inactive
 698,30074,2026-10-13 14:54:00,Lead From Facebook RTU,Venkata pranav cheedella,Lohith N,Cancelled,Facebook,SS P2 Instant Form,he said hr is going for singapore this month not possible  november 1st week remind him,LOST,Call 1st week Nov,Inactive
-699,30075,2026-10-13 15:58:00,Lead From Facebook RTU,Kumaraswamy.g,Lohith N,Site Visit Planned,Facebook,SS P2 Instant Form,he is busy with child marriage  said remind on november 15th,HOT,Call 15 Nov,Active
+699,30075,2026-10-13 15:58:00,Lead From Facebook RTU,Kumaraswamy.g,Lohith N,Booked,Facebook,SS P2 Instant Form,he is busy with child marriage  said remind on november 15th,HOT,Call 15 Nov,Active
 700,30076,2026-10-13 17:47:00,Lead From Facebook RTU,Anita heggade,Tejendra M,RNR,Facebook,SS P2 Instant Form,She made enquiry and asked me share details in wats app she mentioned if required or interested she will contact me,COLD,"Passive - no push, will contact if interested",
 701,30077,2026-10-13 18:16:00,Lead From Facebook RTU,Pragati,Tejendra M,Cancelled,Facebook,SS P2 Instant Form,Not responding ivr call and normal call from 3 weeks,LOST,Retry call (different time) + WhatsApp message,Inactive
 702,30078,2026-10-13 19:38:00,Lead From Facebook RTU,Manjunath,virat kohli,Cancelled,Facebook,SS P2 Instant Form,,LOST,"Call - no note logged, qualify lead",Inactive
-703,30079,2026-10-13 20:14:00,Lead From Facebook RTU,Subrahmanya hn,virat kohli,Site Visit Planned,Facebook,SS P2 Instant Form,"Dialed, but not answered",HOT,Call - confirm visit,Active
+703,30079,2026-10-13 20:14:00,Lead From Facebook RTU,Subrahmanya hn,virat kohli,Cancelled,Facebook,SS P2 Instant Form,"Dialed, but not answered",LOST,Call - confirm visit,Inactive
 704,30080,2026-10-13 21:05:00,Lead From Facebook RTU,Ram murthy,virat kohli,Verified,Facebook,SS P2 Instant Form,"Dialed, but not answered",HOT,Retry call (different time) + WhatsApp message,Active
 705,30081,2026-10-14 00:10:00,Lead From Facebook RTU,Anand kumar h,Lohith N,Cancelled,Facebook,SS P2 Instant Form,said no need of farm land,LOST,No follow-up (closed),Inactive
 706,30082,2026-10-14 01:41:00,Lead From Facebook RTU,Bhagya,Lohith N,Cancelled,Facebook,SS P2 Instant Form,"Dialed, but not answered",LOST,No follow-up (closed),Inactive
@@ -714,7 +714,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 713,30089,2026-10-14 10:01:00,Lead From Facebook RTU,Pavan sunagar sunagar,srinivas,Site Visit Planned,Facebook,SS P2 Instant Form,Not Available this week so going for temple,HOT,Call - did he visit? Reschedule,Active
 714,30090,2026-10-14 10:03:00,Lead From Facebook RTU,Mamtha...,Lohith N,Cancelled,Facebook,SS P2 Instant Form,"Dialed, but not answered",LOST,No follow-up (closed),Inactive
 715,30091,2026-10-14 10:05:00,Lead From Facebook RTU,Chandrashekar kapse,virat kohli,Cancelled,Facebook,SS P2 Instant Form,,LOST,"Call - no note logged, qualify lead",Inactive
-716,30092,2026-10-14 11:13:00,Lead From Facebook RTU,Lalith,virat kohli,Site Visit Planned,Facebook,SS P2 Instant Form,,HOT,Call - confirm visit,Active
+716,30092,2026-10-14 11:13:00,Lead From Facebook RTU,Lalith,virat kohli,Cancelled,Facebook,SS P2 Instant Form,,LOST,Call - confirm visit,Inactive
 717,30093,2026-10-14 11:49:00,Lead From Facebook RTU,Sriranjan,virat kohli,Verified,Facebook,SS P2 Instant Form,,HOT,"Call - no note logged, qualify lead",Active
 718,30094,2026-10-14 13:10:00,Lead From Facebook RTU,Deepa bansal,Lohith N,Cancelled,Facebook,SS P2 Instant Form,"Dialed, but not answered",LOST,No follow-up (closed),Inactive
 719,30095,2026-10-14 14:21:00,Lead From Facebook RTU,Bery brunch,Lohith N,Cancelled,Facebook,SS P2 Instant Form,location prefer close to manday,LOST,Call now,Inactive
@@ -725,7 +725,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 724,30100,2026-10-14 19:10:00,Lead From Facebook RTU,Dr farhat khan,Lohith N,Cancelled,Facebook,SS P2 Instant Form,RNR,LOST,Call now,Inactive
 725,30101,2026-10-14 19:26:00,Lead From Facebook RTU,She_karnataka,virat kohli,Cancelled,Facebook,SS P2 Instant Form,busy,LOST,Retry call at a different time,Inactive
 726,30102,2026-10-14 21:14:00,Lead From Facebook RTU,Viswanath a,virat kohli,Verified,Facebook,SS P2 Instant Form,in mumbai will call next week,HOT,"Call - no note logged, qualify lead",Active
-727,30103,2026-10-14 21:31:00,Lead From Facebook RTU,Prateek h,virat kohli,Site Visit Planned,Facebook,SS P2 Instant Form,"Dialed, but not answered",HOT,Retry call (different time) + WhatsApp message,Active
+727,30103,2026-10-14 21:31:00,Lead From Facebook RTU,Prateek h,virat kohli,Cancelled,Facebook,SS P2 Instant Form,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
 728,30104,2026-10-14 23:06:00,Lead From Facebook RTU,Nijaguna malige,Tejendra M,RNR,Facebook,SS P2 Instant Form,He told in hanur he getting for less price for acers i convey him he asked me share details in wats app and he will only contact me,COLD,Retry call (different time) + WhatsApp message,
 729,30105,2026-10-14 23:15:00,Lead From Facebook RTU,Rashmi rashmi,Tejendra M,Cancelled,Facebook,SS P2 Instant Form,Looking in Mysore only and suddenly disconnected call,LOST,No follow-up (closed),Inactive
 730,30106,2026-10-14 23:24:00,Lead From Facebook RTU,Alok mondal,Tejendra M,In Process,Facebook,SS P2 Instant Form,Due work scheduled he went for gadaga so he need 1month time for visit even he was like Andhra project he will finalized that so i suggested him to visit our site before finalize,WARM,Call end Oct,Active
@@ -743,22 +743,22 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 742,30137,2026-10-15 19:59:00,Brochure Download,Manish Raghavendra B R,Tejendra M,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,Retry call (different time) + WhatsApp message,
 743,30138,2026-10-16 00:21:00,Lead From Facebook RTU,Vinutha vittal,srinivas,Cancelled,Facebook,SS P2 Instant Form,She is busy for 3 weeks so told to call after 10th November,LOST,Call after 10 Nov,Inactive
 744,30139,2026-10-16 07:32:00,Lead From Facebook RTU,Viswavardhanreddy karna,srinivas,RNR,Facebook,SS P2 Instant Form,"Dialed, but not answered",COLD,Retry call (different time) + WhatsApp message,
-745,30140,2026-10-16 09:31:00,Enquiry from Telephone,Amit,srinivas,Site Visit Done,Voice,IVR_Sandalwood,n,HOT,Closing call - price / booking,Active
+745,30140,2026-10-16 09:31:00,Enquiry from Telephone,Amit,srinivas,Cancelled,Voice,IVR_Sandalwood,n,LOST,Closing call - price / booking,Inactive
 746,30141,2026-10-16 09:51:00,Enquiry from Telephone,sunil deekshith,virat kohli,Cancelled,Voice,IVR_Sandalwood,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
 747,30142,2026-10-16 09:55:00,Enquiry from Telephone,Asha,Tejendra M,Cancelled,Voice,IVR_Sandalwood,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
-748,30143,2026-10-16 10:13:00,Enquiry from Telephone,Shankar,Lohith N,Site Visit Done,Voice,IVR_Sandalwood,"Dialed, but not answered",HOT,Retry call (different time) + WhatsApp message,Active
+748,30143,2026-10-16 10:13:00,Enquiry from Telephone,Shankar,Lohith N,Cancelled,Voice,IVR_Sandalwood,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
 749,30144,2026-10-16 10:17:00,Enquiry from Telephone,Ganesh Iyer,srinivas,Cancelled,Voice,IVR_Sandalwood,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
 750,30145,2026-10-16 10:23:00,Lead From Facebook RTU,Lahari charan,virat kohli,Cancelled,Facebook,SS P2 Instant Form,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
 751,30146,2026-10-16 10:49:00,"Sandalwood Springs Phase 2 Alagumole, Hanur",MOHAN KUMAR S,srinivas,Site Visit Planned,Website,WebsiteLeads,He is in out of station,HOT,Call - reschedule visit,Active
 752,30147,2026-10-16 13:01:00,Lead From Facebook RTU,Santosh mathur,virat kohli,Cancelled,Facebook,SS P2 Instant Form,"Dialed, but not answered",LOST,"Call - no note logged, qualify lead",Inactive
 753,30148,2026-10-16 13:15:00,Enquiry from Telephone,loresta,Lohith N,Cancelled,Voice,IVR_Sandalwood,said cancelled,LOST,No follow-up (closed),Inactive
 754,30149,2026-10-16 17:56:00,Lead From Facebook RTU,Girish,srinivas,RNR,Facebook,SS P2 Instant Form,"Dialed, but not answered",COLD,Retry call (different time) + WhatsApp message,
-755,30150,2026-10-16 19:26:00,Lead From Facebook RTU,Gururaj n patil,srinivas,Site Visit Planned,Facebook,SS P2 Instant Form,Due to emergency he is going his village so will come by next sunday,HOT,Call now,Active
+755,30150,2026-10-16 19:26:00,Lead From Facebook RTU,Gururaj n patil,srinivas,Cancelled,Facebook,SS P2 Instant Form,Due to emergency he is going his village so will come by next sunday,LOST,Call now,Inactive
 756,30151,2026-10-16 19:27:00,Enquiry from Project Popup,Susant,Lohith N,Cancelled,Website,WebsiteLeads,RNR,LOST,Retry call (different time) + WhatsApp message,Inactive
 757,30152,2026-10-16 20:31:00,Lead From Facebook RTU,Saanvi,Lohith N,Cancelled,Facebook,SS P2 Instant Form,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
 758,30153,2026-10-17 05:08:00,Lead From Facebook RTU,Srujan siripireddy,virat kohli,Cancelled,Facebook,SS P2 Instant Form,"Dialed, but not answered",LOST,No follow-up (closed),Inactive
 759,30154,2026-10-17 08:19:00,Brochure Download,Sruti Bhowmick,srinivas,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,Retry call (different time) + WhatsApp message,
-760,30155,2026-10-17 08:36:00,Lead From Facebook RTU,Suresha,srinivas,Site Visit Planned,Facebook,SS P2 Instant Form,"Dialed, but not answered",HOT,Confirm visit happened / reschedule,Active
+760,30155,2026-10-17 08:36:00,Lead From Facebook RTU,Suresha,srinivas,Verified,Facebook,SS P2 Instant Form,"Dialed, but not answered",HOT,Confirm visit happened / reschedule,Active
 761,30156,2026-10-17 11:03:00,Lead From Facebook RTU,Smita,Lohith N,Cancelled,Facebook,SS P2 Instant Form,even i tried direct call she given lame answers only,LOST,Retry call; details already on WhatsApp,Inactive
 762,30157,2026-10-17 12:52:00,Enquiry from Telephone,Ganesh,srinivas,Site Visit Planned,Voice,IVR_Sandalwood,He is stays in Shivamogga so we have to call on 7th November,HOT,Retry call (different time) + WhatsApp message,Active
 763,30158,2026-10-17 17:08:00,Enquiry from Project Popup,Prajwal,srinivas,In Process,Website,WebsiteLeads,He his busy in show room so told to call after deepawali,WARM,Call after Diwali,Active
@@ -777,30 +777,30 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 776,30171,2026-10-19 08:49:00,Enquiry from Project Popup,Ravi,srinivas,Cancelled,Website,WebsiteLeads,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
 777,30172,2026-10-19 10:54:00,Lead From Facebook RTU,Prannav w,srinivas,Verified,Facebook,SS P2 Instant Form,He will visit the project after Deepawali so asked the details via what s app,HOT,Call after Diwali,Active
 778,30173,2026-10-19 11:01:00,Lead From Facebook RTU,Anil tammannavar hubli,Tejendra M,In Process,Facebook,SS P2 Instant Form,Intrested but he telling after dewali he will going to visit site,WARM,Call after Diwali,Active
-779,30174,2026-10-19 12:03:00,Lead From Facebook RTU,Karthik bhat,Lohith N,In Process,Facebook,SS P2 Instant Form,said will confirms friday site visit,WARM,Retry call (different time) + WhatsApp message,Active
+779,30174,2026-10-19 12:03:00,Lead From Facebook RTU,Karthik bhat,Lohith N,Cancelled,Facebook,SS P2 Instant Form,again not answered multiple times,LOST,Retry call (different time) + WhatsApp message,Inactive
 780,30175,2026-10-19 12:05:00,Brochure Download,Prince Surendran,virat kohli,Cancelled,Website,WebsiteLeads,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
 781,30176,2026-10-19 12:47:00,Lead From Facebook RTU,Arun vidya rai,Lohith N,Cancelled,Facebook,SS P2 Instant Form,make remind this friday his name is tarun,LOST,Call now,Inactive
 782,30177,2026-10-19 13:18:00,Lead From Facebook RTU,An umakanth,srinivas,In Process,Facebook,SS P2 Instant Form,Shared all the details through whats app   he told if possible he will visit the project asap,WARM,Call - push visit,Active
 783,30178,2026-10-19 13:35:00,Enquiry from Telephone,Pushpak,srinivas,Site Visit Planned,Voice,IVR_Sandalwood,He is in out of station so will try to come by next week,HOT,Confirm 31 Oct visit,Active
 784,30179,2026-10-19 14:25:00,Enquiry from Telephone,,Lohith N,Cancelled,Voice,IVR_Sandalwood,checking purpose only  call from company side only,LOST,No follow-up (closed),Inactive
-785,30180,2026-10-19 14:47:00,Enquiry from Telephone,Vijay,srinivas,Site Visit Done,Voice,IVR_Sandalwood,"Dialed, but not answered",HOT,Call now,Active
+785,30180,2026-10-19 14:47:00,Enquiry from Telephone,Vijay,srinivas,Cancelled,Voice,IVR_Sandalwood,"Dialed, but not answered",LOST,Call now,Inactive
 786,30181,2026-10-19 14:47:00,Lead From Facebook RTU,Priyanka soni,srinivas,RNR,Facebook,SS P2 Instant Form,"Dialed, but not answered",COLD,Retry call (different time) + WhatsApp message,
-787,30182,2026-10-19 15:15:00,Lead From Facebook RTU,A n chandra mohan,Lohith N,In Process,Facebook,SS P2 Instant Form,spoken   details shared   his son comes from US november 4th week  remind on 4th week,WARM,Call 4th week Nov,Active
+787,30182,2026-10-19 15:15:00,Lead From Facebook RTU,A n chandra mohan,Lohith N,Cancelled,Facebook,SS P2 Instant Form,spoken   details shared   his son comes from US november 4th week  remind on 4th week,LOST,Call 4th week Nov,Inactive
 788,30183,2026-10-19 16:02:00,Lead From Facebook RTU,Bindu mehrotra | hair & skin care,Lohith N,Cancelled,Facebook,SS P2 Instant Form,she didnot discuss with their family she need one week time,LOST,Call now,Inactive
 789,30184,2026-10-19 17:00:00,Lead From Facebook RTU,Divya Yogendra,srinivas,In Process,Facebook,SS P2 Instant Form,She will try to come after 15days,WARM,Call now,Active
-790,30185,2026-10-19 21:29:00,Lead From Facebook RTU,Nanda gopal,Tejendra M,Site Visit Planned,Facebook,SS P2 Instant Form,Need sometime he will only call me back when is going to visit,HOT,Call today - confirm time,Active
+790,30185,2026-10-19 21:29:00,Lead From Facebook RTU,Nanda gopal,Tejendra M,RNR,Facebook,SS P2 Instant Form,Need sometime he will only call me back when is going to visit,COLD,Call today - confirm time,
 791,30186,2026-10-19 23:30:00,Lead From Facebook RTU,Master prabhudev s,srinivas,Cancelled,Facebook,SS P2 Instant Form,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
 792,30187,2026-10-20 08:11:00,Lead From Facebook RTU,Anisha pattanaik Sahoo,srinivas,Cancelled,Facebook,SS P2 Instant Form,No response,LOST,Call now,Inactive
 793,30188,2026-10-20 08:21:00,Lead From Facebook RTU,N.nadiya,srinivas,Cancelled,Facebook,SS P2 Instant Form,looking properties in Tamil Nadu so not interested,LOST,No follow-up (closed),Inactive
 794,30189,2026-10-20 08:43:00,Enquiry from Project Popup,Kalyan P,Lohith N,Cancelled,Website,WebsiteLeads,not looking a property,LOST,Retry call (different time) + WhatsApp message,Inactive
 795,30190,2026-10-20 10:55:00,Lead From Facebook RTU,Joyeesha goswami,srinivas,Cancelled,Facebook,SS P2 Instant Form,Plan changed so not interested,LOST,Call now,Inactive
-796,30191,2026-10-20 11:09:00,Enquiry from Telephone,syed,virat kohli,Site Visit Planned,Voice,IVR_Sandalwood,"Dialed, but not answered",HOT,Call - confirm visit,Active
+796,30191,2026-10-20 11:09:00,Enquiry from Telephone,syed,virat kohli,Cancelled,Voice,IVR_Sandalwood,"Dialed, but not answered",LOST,Call - confirm visit,Inactive
 797,30192,2026-10-20 14:54:00,Lead From Facebook RTU,Board in the city cafe,Lohith N,Cancelled,Facebook,SS P2 Instant Form,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
 798,30193,2026-10-20 15:54:00,Lead From Facebook RTU,Manjunath shellikeri,srinivas,RNR,Facebook,SS P2 Instant Form,"Dialed, but not answered",COLD,Retry call (different time) + WhatsApp message,
 799,30194,2026-10-20 19:22:00,Lead From Facebook RTU,Sindhu,virat kohli,Cancelled,Facebook,SS P2 Instant Form,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
 800,30195,2026-10-20 21:19:00,Lead From Facebook RTU,Veena jois,Lohith N,Cancelled,Facebook,SS P2 Instant Form,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
 801,30196,2026-10-20 21:47:00,Enquiry from Project Popup,Mahesha M,Tejendra M,Cancelled,Website,WebsiteLeads,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
-802,30197,2026-10-20 22:54:00,Lead From Facebook RTU,Shruthi.gupta !,srinivas,Site Visit Planned,Facebook,SS P2 Instant Form,She has taken all the details   told by next week end she will come for site visit,HOT,Confirm weekend visit,Active
+802,30197,2026-10-20 22:54:00,Lead From Facebook RTU,Shruthi.gupta !,srinivas,Cancelled,Facebook,SS P2 Instant Form,She has taken all the details   told by next week end she will come for site visit,LOST,Confirm weekend visit,Inactive
 803,30198,2026-10-20 23:22:00,Lead From Facebook RTU,Harish kn,Lohith N,Cancelled,Facebook,SS P2 Instant Form,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
 804,30199,2026-10-20 23:55:00,Lead From Facebook RTU,Ajay,Tejendra M,Cancelled,Facebook,SS P2 Instant Form,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
 805,30200,2026-10-21 03:37:00,Lead From Facebook RTU,P singh,Tejendra M,Cancelled,Facebook,SS P2 Instant Form,Not Exist,LOST,No follow-up (closed),Inactive
@@ -819,7 +819,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 818,30213,2026-10-21 20:30:00,Lead From Facebook RTU,Ravi r,srinivas,RNR,Facebook,SS P2 Instant Form,"Dialed, but not answered",COLD,Retry call (different time) + WhatsApp message,
 819,30214,2026-10-22 00:40:00,Lead From Facebook RTU,Anitha ramesh v,Tejendra M,Cancelled,Facebook,SS P2 Instant Form,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
 820,30215,2026-10-22 10:01:00,Lead From Facebook RTU,Mohammad majid alli,Lohith N,Cancelled,Facebook,SS P2 Instant Form,he said let you know the site visit on this friday,LOST,Call now,Inactive
-821,30216,2026-10-22 14:56:00,Lead From Facebook RTU,Sunil amrute,Tejendra M,In Process,Facebook,SS P2 Instant Form,He told he will call back when he needed,WARM,Call now,Active
+821,30216,2026-10-22 14:56:00,Lead From Facebook RTU,Sunil amrute,Tejendra M,RNR,Facebook,SS P2 Instant Form,He told he will call back when he needed,COLD,Call now,
 822,30217,2026-10-22 16:56:00,Brochure Download,Naveen,Tejendra M,Cancelled,Website,WebsiteLeads,"Dialed, but not answered",LOST,Retry call (different time) + WhatsApp message,Inactive
 823,30218,2026-10-22 17:55:00,Lead From Facebook RTU,Kruthika ganesh,Lohith N,Cancelled,Facebook,SS P2 Instant Form,she is always cut the call,LOST,Retry call; details already on WhatsApp,Inactive
 824,30219,2026-10-22 18:58:00,Lead From Facebook RTU,Rajeev,srinivas,Cancelled,Facebook,SS P2 Instant Form,No Incoming call,LOST,No follow-up (closed),Inactive
@@ -844,14 +844,14 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 843,30238,2026-10-24 06:55:00,Lead From Facebook RTU,Dinesh kumar,virat kohli,Cancelled,Facebook,SS P2 Instant Form,,LOST,"Call - no note logged, qualify lead",Inactive
 844,30239,2026-10-24 08:32:00,Enquiry from Project Popup,Kiran Kumar,virat kohli,Cancelled,Website,WebsiteLeads,,LOST,"Call - no note logged, qualify lead",Inactive
 845,30240,2026-10-24 10:34:00,insta inquiry,Ria D'cruz,Tejendra M,Cancelled,Facebook,SS P2 Instant Form,Dialed  but not answered,LOST,"Call - no note logged, qualify lead",Inactive
-846,30241,2026-10-24 14:05:00,Enquiry from Project Popup,Sandeep.yargal@gmail.com,Tejendra M,Site Visit Planned,Website,WebsiteLeads,He mentioned he will confirm by tomorrow evening,HOT,"Call - no note logged, qualify lead",Active
+846,30241,2026-10-24 14:05:00,Enquiry from Project Popup,Sandeep.yargal@gmail.com,Tejendra M,RNR,Website,WebsiteLeads,He mentioned he will confirm by tomorrow evening,COLD,"Call - no note logged, qualify lead",
 847,30242,2026-10-24 15:31:00,Enquiry from Telephone,Imran Mohammed,srinivas,Cancelled,Voice,IVR_Sandalwood,He will call us next week,LOST,,Inactive
 848,30243,2026-10-24 17:48:00,Enquiry from Project Popup,yesumithran asirvatham,Tejendra M,RNR,Website,WebsiteLeads,Asked me call on weekend he mentioned his requirement is changed,COLD,,
 849,30244,2026-10-24 19:37:00,Enquiry from Project Popup,Akbar Basha,virat kohli,Cancelled,Website,WebsiteLeads,"Dialed, but not answered",LOST,,Inactive
 850,30245,2026-10-24 22:20:00,Enquiry from Project Form,Ganesh Gani,Tejendra M,Cancelled,Website,WebsiteLeads,"Dialed, but not answered",LOST,,Inactive
 851,30246,2026-10-24 23:15:00,Lead From Facebook RTU,Shrikant f. k,Lohith N,RNR,Facebook,SS P2 Instant Form,"Dialed, but not answered",COLD,,
 852,30247,2026-10-25 09:07:00,Brochure Download,Gayathri Vinoth Kumar,srinivas,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,,
-853,30248,2026-10-25 10:47:00,Enquiry from Telephone,harish deshpande,virat kohli,Site Visit Planned,Voice,IVR_Sandalwood,"Dialed, but not answered",HOT,,Active
+853,30248,2026-10-25 10:47:00,Enquiry from Telephone,harish deshpande,virat kohli,Booked,Voice,IVR_Sandalwood,"Dialed, but not answered",HOT,,Active
 854,30249,2026-10-25 11:27:00,Enquiry from Project Popup,Reshma reghu,virat kohli,Cancelled,Website,WebsiteLeads,"Dialed, but not answered",LOST,,Inactive
 855,30250,2026-10-25 11:58:00,Enquiry from Project Popup,Rk nayaknayak,Tejendra M,In Process,Website,WebsiteLeads,"Dialed, but not answered",WARM,,Active
 856,30251,2026-10-25 12:58:00,Lead From Facebook RTU,Hegde,srinivas,RNR,Facebook,SS P2 Instant Form,"Dialed, but not answered",COLD,,
@@ -864,8 +864,8 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 863,30258,2026-10-25 16:41:00,Enquiry from Telephone,Anvitha,Tejendra M,In Process,Voice,IVR_Sandalwood,"Dialed, but not answered",WARM,,Active
 864,30259,2026-10-25 18:28:00,Lead From Facebook RTU,Naveen,Lohith N,RNR,Facebook,SS P2 Instant Form,"Dialed, but not answered",COLD,,
 865,30260,2026-10-25 20:01:00,Lead From Facebook RTU,Gowrow,virat kohli,In Process,Facebook,SS P2 Instant Form,"Dialed, but not answered",WARM,,Active
-866,30261,2026-10-26 00:30:00,Enquiry from Project Popup,Suraj singh,srinivas,Site Visit Planned,Website,WebsiteLeads,He is working in navy so will come for site visit by November 26th Onwards,HOT,,Active
-867,30262,2026-10-26 01:35:00,Lead From Facebook RTU,Balram parmar,Tejendra M,Site Visit Planned,Facebook,SS P2 Instant Form,"Dialed, but not answered",HOT,,Active
+866,30261,2026-10-26 00:30:00,Enquiry from Project Popup,Suraj singh,srinivas,Verified,Website,WebsiteLeads,He is working in navy so will come for site visit by November 26th Onwards,HOT,,Active
+867,30262,2026-10-26 01:35:00,Lead From Facebook RTU,Balram parmar,Tejendra M,RNR,Facebook,SS P2 Instant Form,"Dialed, but not answered",COLD,,
 868,30263,2026-10-26 07:24:00,Lead From Facebook RTU,Bindumadhav rao,virat kohli,RNR,Facebook,SS P2 Instant Form,details shared on whatsapp,COLD,,
 869,30264,2026-10-26 10:19:00,Enquiry from Telephone,Unknown,Lohith N,Cancelled,Voice,IVR_Sandalwood,he is a sandalwood care company person,LOST,,Inactive
 870,30265,2026-10-26 11:09:00,Enquiry from Project Popup,naveen kumar,Tejendra M,In Process,Website,WebsiteLeads,"Dialed, but not answered",WARM,,Active
@@ -884,7 +884,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 883,30278,2026-10-27 23:51:00,Enquiry from Project Popup,Aslam Nawab,virat kohli,Cancelled,Website,WebsiteLeads,"Dialed, but not answered",LOST,,Inactive
 884,30279,2026-10-28 00:30:00,Lead From Facebook RTU,Santosh,virat kohli,Cancelled,Facebook,SS P2 Instant Form,,LOST,,Inactive
 885,30280,2026-10-28 08:47:00,Lead From Facebook RTU,Abbishek rajhashekar,virat kohli,RNR,Facebook,SS P2 Instant Form,"Dialed, but not answered",COLD,,
-886,30281,2026-10-28 10:56:00,Lead From Facebook RTU,Sowmya sp,srinivas,Site Visit Planned,Facebook,SS P2 Instant Form,"Dialed, but not answered",HOT,,Active
+886,30281,2026-10-28 10:56:00,Lead From Facebook RTU,Sowmya sp,srinivas,Booked,Facebook,SS P2 Instant Form,"Dialed, but not answered",HOT,,Active
 887,30283,2026-10-28 12:23:00,Lead From Facebook RTU,Vikram rao,srinivas,RNR,Facebook,SS P2 Instant Form,"Dialed, but not answered",COLD,,
 888,30288,2026-10-28 16:26:00,Lead From Facebook RTU,Hemant narayan,srinivas,In Process,Facebook,SS P2 Instant Form,"Dialed, but not answered",WARM,,Active
 889,30291,2026-10-28 20:14:00,Lead From Facebook RTU,Marutipatil patil,Tejendra M,Cancelled,Facebook,SS P2 Instant Form,He told he not enquired he mentioned there child click on site so not made enquiry,LOST,,Inactive
@@ -898,7 +898,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 898,30282,2026-10-28 11:18:00,sheer,Banu Prakash,srinivas,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,,
 899,30284,2026-10-28 12:27:00,Enquiry from Project Form,Salim Salim,srinivas,Cancelled,Website,WebsiteLeads,He is not looking any farm lands,LOST,,Inactive
 900,30286,2026-10-28 13:39:00,Enquiry from Project Popup,Yash,srinivas,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,,
-901,30289,2026-10-28 17:08:00,Brochure Download,Vinay Kumar S,srinivas,Site Visit Done,Website,WebsiteLeads,Client is visiting the project today,HOT,,Active
+901,30289,2026-10-28 17:08:00,Brochure Download,Vinay Kumar S,srinivas,Cancelled,Website,WebsiteLeads,Client is visiting the project today,LOST,,Inactive
 902,30290,2026-10-28 17:39:00,Brochure Download,Harsh,Lohith N,Cancelled,Website,WebsiteLeads,he made casual enquiry i did direct call,LOST,,Inactive
 903,30293,2026-10-28 21:10:00,Enquiry from Project Popup,Santosha Cheelapoora,Tejendra M,In Process,Website,WebsiteLeads,"Dialed, but not answered",WARM,,Active
 904,30294,2026-10-28 21:52:00,Enquiry from Project Popup,Nagarathna C Nagu,Lohith N,Cancelled,Website,WebsiteLeads,"Dialed, but not answered",LOST,,Inactive
@@ -908,13 +908,13 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 908,30307,2026-10-29 20:50:00,Brochure Download,Surjith kamath,srinivas,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,,
 909,30308,2026-10-29 21:45:00,Brochure Download,Kartik,Lohith N,In Process,Website,WebsiteLeads,"Dialed, but not answered",WARM,,Active
 910,30309,2026-10-29 23:26:00,Lead From Facebook RTU,Rehaman man,Lohith N,Cancelled,Facebook,SS P2 Instant Form,looking site at tumkur,LOST,,Inactive
-911,30310,2026-10-30 00:22:00,Enquiry,Vinay Prasad,Lohith N,Site Visit Done,Website,WebsiteLeads,didnot pic by system call so done by direct call,HOT,,Active
+911,30310,2026-10-30 00:22:00,Enquiry,Vinay Prasad,Lohith N,Cancelled,Website,WebsiteLeads,didnot pic by system call so done by direct call,LOST,,Inactive
 912,30311,2026-10-30 02:21:00,Lead From Facebook RTU,Jayaram m,Tejendra M,Cancelled,Facebook,SS P2 Instant Form,"Dialed, but not answered",LOST,,Inactive
 913,30312,2026-10-30 05:32:00,Lead From Facebook RTU,Saima,Tejendra M,Cancelled,Facebook,SS P2 Instant Form,"Dialed, but not answered",LOST,,Inactive
 914,30313,2026-10-30 10:53:00,Lead From Facebook RTU,Sriramulu n,Tejendra M,Cancelled,Facebook,SS P2 Instant Form,"Dialed, but not answered",LOST,,Inactive
 915,30314,2026-10-30 11:10:00,Brochure Download,Sachidananda,Tejendra M,RNR,Website,WebsiteLeads,He was exploring more project even we suggested golden groves project and share details in wats app,COLD,,
 916,30315,2026-10-30 12:55:00,Lead From Facebook RTU,Srividya srinivasan,virat kohli,Cancelled,Facebook,SS P2 Instant Form,"Dialed, but not answered",LOST,,Inactive
-917,30316,2026-10-30 13:26:00,New Lead - chatbot,Basavaraj,srinivas,Site Visit Done,Website,WebsiteLeads,He is interested so taken all the details   told he will let us know about the decision,HOT,,Active
+917,30316,2026-10-30 13:26:00,New Lead - chatbot,Basavaraj,srinivas,Cancelled,Website,WebsiteLeads,He is interested so taken all the details   told he will let us know about the decision,LOST,,Inactive
 918,30317,2026-10-30 13:51:00,Lead From Facebook RTU,T.narayana swamy,Lohith N,In Process,Facebook,SS P2 Instant Form,said next week to remind him,WARM,,Active
 919,30319,2026-10-30 14:27:00,Enquiry from Project Popup,Mahesha babu,Tejendra M,In Process,Website,WebsiteLeads,"Dialed, but not answered",WARM,,Active
 920,30320,2026-10-30 14:34:00,Lead From Facebook RTU,Bhagya,srinivas,Cancelled,Facebook,SS P2 Instant Form,"Dialed, but not answered",LOST,,Inactive
@@ -936,7 +936,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 936,30337,2026-10-31 15:56:00,Enquiry from Project Popup,N Anbalagan,Lohith N,Cancelled,Website,WebsiteLeads,he wants near bangalore only shared mango grove detaills  said remind on 11th,LOST,,Inactive
 937,30339,2026-10-31 17:40:00,New Lead - chatbot,Jang Bahadur,Tejendra M,In Process,Website,WebsiteLeads,He looking within 60to 70 km and his budget is less and i suggested sandalwood spring he asked me share details in wats app once he revewied he will contact me,WARM,,Active
 938,30340,2026-10-31 20:53:00,Enquiry from Project Popup,Rajesh,virat kohli,Cancelled,Website,WebsiteLeads,"Dialed, but not answered",LOST,,Inactive
-939,30341,2026-10-31 22:27:00,Enquiry from Project Popup,Manoj singh,virat kohli,In Process,Website,WebsiteLeads,not interested in SWS due to distance concerns pushing for mango grove,WARM,,Active
+939,30341,2026-10-31 22:27:00,Enquiry from Project Popup,Manoj singh,virat kohli,Cancelled,Website,WebsiteLeads,not interested in SWS due to distance concerns pushing for mango grove,LOST,,Inactive
 940,30342,2026-10-31 23:52:00,Brochure Download,Prakhar Sinha,virat kohli,Cancelled,Website,WebsiteLeads,"Dialed, but not answered",LOST,,Inactive
 941,30343,2026-11-01 03:06:00,Enquiry from Project Popup,Ashwini,virat kohli,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,,
 942,30344,2026-11-01 06:54:00,Lead From Facebook RTU,B nagaraj,virat kohli,RNR,Facebook,SS P2 Instant Form,"Dialed, but not answered",COLD,,
@@ -984,7 +984,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 984,30387,2026-11-04 05:19:00,Lead From Facebook RTU,Lakhan mahto,virat kohli,RNR,Facebook,SS P2 Instant Form,"Dialed, but not answered",COLD,,
 985,30388,2026-11-04 06:42:00,Brochure Download,Mohammed Bilal,srinivas,In Process,Website,WebsiteLeads,He taken all the details & told will get back to us soon,WARM,,Active
 986,30389,2026-11-04 07:47:00,Enquiry from Telephone,,srinivas,Cancelled,Voice,IVR_Sandalwood,"Dialed, but not answered",LOST,,Inactive
-987,30390,2026-11-04 07:52:00,Enquiry from Project Popup,Ramesh Kumar,virat kohli,In Process,Website,WebsiteLeads,"Dialed, but not answered",WARM,,Active
+987,30390,2026-11-04 07:52:00,Enquiry from Project Popup,Ramesh Kumar,virat kohli,Cancelled,Website,WebsiteLeads,"Dialed, but not answered",LOST,,Inactive
 988,30391,2026-11-04 08:12:00,Lead From Facebook RTU,Avinash,virat kohli,RNR,Facebook,SS P2 Instant Form,"Dialed, but not answered",COLD,,
 989,30392,2026-11-04 08:15:00,Enquiry from Telephone,Ankur Shrivastava,virat kohli,Cancelled,Voice,IVR_Sandalwood,,LOST,,Inactive
 990,30393,2026-11-04 08:54:00,Brochure Download,Raj,virat kohli,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,,
@@ -1026,7 +1026,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1017,30421,2026-11-05 16:01:00,Lead From Facebook RTU,Richa r,virat kohli,RNR,Facebook,SS P2 Instant Form,"Dialed, but not answered",COLD,,
 1018,30422,2026-11-05 17:55:00,Brochure Download,Sampath. V Veerappa,Tejendra M,Cancelled,Website,WebsiteLeads,He mentioned that right now he was in meeting he told he will contact me,LOST,,Inactive
 1019,30423,2026-11-05 18:55:00,Lead From Facebook RTU,jr.joynal,Admin,Cancelled,Facebook,SS P2 Instant Form,Attachment,LOST,,Inactive
-1020,30433,2026-11-06 07:51:00,Lead From Facebook RTU,Shyla a,srinivas,Site Visit Planned,Facebook,SS P2 Instant Form,She is interetsed in mango groove so she will visit the project after Diwali,HOT,,Active
+1020,30433,2026-11-06 07:51:00,Lead From Facebook RTU,Shyla a,srinivas,Cancelled,Facebook,SS P2 Instant Form,She is interetsed in mango groove so she will visit the project after Diwali,LOST,,Inactive
 1021,30434,2026-11-06 08:28:00,Brochure Download,Harish,Lohith N,Cancelled,Website,WebsiteLeads,Simply made a enquiry,LOST,,Inactive
 1022,30435,2026-11-06 09:28:00,Lead From Facebook RTU,Paayel | travel | food | experiences | good vibes,virat kohli,Cancelled,Facebook,SS P2 Instant Form,details shared on whatsapp,LOST,,Inactive
 1023,30436,2026-11-06 09:29:00,New Lead - chatbot,Ranganatha Yadav,srinivas,Cancelled,Website,WebsiteLeads,He is from madavara so he taken all the details & told he will visit the project asap,LOST,,Inactive
@@ -1034,22 +1034,22 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1025,30438,2026-11-06 09:35:00,Lead From Facebook RTU,Sivakumar murugesan,Lohith N,Cancelled,Facebook,SS P2 Instant Form,looking in hosur,LOST,,Inactive
 1026,30439,2026-11-06 10:07:00,Lead From Facebook RTU,Sanjay krishna,Lohith N,Cancelled,Facebook,SS P2 Instant Form,looking at madhugiri only,LOST,,Inactive
 1027,30440,2026-11-06 11:02:00,Enquiry from Project Popup,Sangamesh,virat kohli,Cancelled,Website,WebsiteLeads,HE IS FROM YADGIRI JUST ENQUIRED  NOT PLANNING TO PURCHASE,LOST,,Inactive
-1028,30441,2026-11-06 11:22:00,Lead From Facebook RTU,Mohanrao bettadahalli,Lohith N,In Process,Facebook,SS P2 Instant Form,"Dialed, but not answered",WARM,,Active
+1028,30441,2026-11-06 11:22:00,Lead From Facebook RTU,Mohanrao bettadahalli,Lohith N,RNR,Facebook,SS P2 Instant Form,"Dialed, but not answered",WARM,,Active
 1029,30442,2026-11-06 11:32:00,Lead From Facebook RTU,Krishna gopal binyala,Tejendra M,Cancelled,Facebook,SS P2 Instant Form,"Dialed, but not answered",LOST,,Inactive
 1030,30443,2026-11-06 12:10:00,Lead From Facebook RTU,Vineet sharma,virat kohli,Cancelled,Facebook,SS P2 Instant Form,,LOST,,Inactive
 1031,30444,2026-11-06 15:22:00,Lead From Facebook RTU,Mohammed anees,virat kohli,Cancelled,Facebook,SS P2 Instant Form,,LOST,,Inactive
 1032,30445,2026-11-06 15:29:00,Enquiry from Project Popup,Abdul matheen,Tejendra M,In Process,Website,WebsiteLeads,He asked me share details in wats app and he will planning to visit on next week,WARM,,Active
 1033,30446,2026-11-06 16:30:00,Enquiry from Project Popup,Santosh,Tejendra M,In Process,Website,WebsiteLeads,"Dialed, but not answered",WARM,,Active
 1034,30447,2026-11-06 17:05:00,Lead From Facebook RTU,Vasudev m.v M.V,srinivas,In Process,Facebook,SS P2 Instant Form,He taken all the details & told he will get back to us asap,WARM,,Active
-1035,30448,2026-11-06 20:44:00,Enquiry from Project Popup,A. Chaithanya Bharathi,Tejendra M,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,,
+1035,30448,2026-11-06 20:44:00,Enquiry from Project Popup,A. Chaithanya Bharathi,Tejendra M,Cancelled,Website,WebsiteLeads,"Dialed, but not answered",LOST,,Inactive
 1036,30449,2026-11-06 21:02:00,Lead From Facebook RTU,Ganganna nanjundaiah,srinivas,RNR,Facebook,SS P2 Instant Form,"Dialed, but not answered",COLD,,
 1037,30450,2026-11-06 21:05:00,Brochure Download,Rajkumar D,Lohith N,Cancelled,Website,WebsiteLeads,he is looking at tumkur,LOST,,Inactive
-1038,30451,2026-11-06 21:27:00,Lead From Facebook RTU,Tejas,Tejendra M,Negotiation,Facebook,SS P2 Instant Form,"Dialed, but not answered",HOT,,Active
-1039,30452,2026-11-06 21:29:00,Farmland,Phanibhushan,srinivas,Site Visit Planned,Website,WebsiteLeads,He is interested & told to visit the property,HOT,,Active
+1038,30451,2026-11-06 21:27:00,Lead From Facebook RTU,Tejas,Tejendra M,Cancelled,Facebook,SS P2 Instant Form,"Dialed, but not answered",LOST,,Inactive
+1039,30452,2026-11-06 21:29:00,Farmland,Phanibhushan,srinivas,Site Visit Done,Website,WebsiteLeads,He is interested & told to visit the property,HOT,,Active
 1040,30453,2026-11-06 21:36:00,Enquiry from Project Popup,Nagesh,Lohith N,RNR,Website,WebsiteLeads,"Spoken ,he is looking to bangalore near only,mango grove detail shared,after deevali givres the feed back",COLD,,
 1041,30454,2026-11-06 22:29:00,Brochure Download,NINGE GOWDA,Tejendra M,Verified,Website,WebsiteLeads,He mentioned he was not available on this week so he has planned to visit on next week and he asked me share details in wats app and he asked me call 14 nov,HOT,,Active
 1042,30455,2026-11-06 23:49:00,Lead From Facebook RTU,Sush m r,srinivas,In Process,Facebook,SS P2 Instant Form,"Dialed, but not answered",WARM,,Active
-1043,30456,2026-11-07 07:59:00,Brochure Download,Akash,Lohith N,In Process,Website,WebsiteLeads,"he looking near at mysore,details shared,give the feed back  within 3 days",WARM,,Active
+1043,30456,2026-11-07 07:59:00,Brochure Download,Akash,Lohith N,Cancelled,Website,WebsiteLeads,"he looking near at mysore,details shared,give the feed back  within 3 days",LOST,,Inactive
 1044,30457,2026-11-07 09:50:00,Lead From Facebook RTU,Umameghachowdary_2023,virat kohli,RNR,Facebook,SS P2 Instant Form,,COLD,,
 1045,30458,2026-11-07 10:08:00,Lead From Facebook RTU,Prabhamani prabha,virat kohli,Cancelled,Facebook,SS P2 Instant Form,,LOST,,Inactive
 1046,30459,2026-11-07 10:10:00,Enquiry from Telephone,,virat kohli,Cancelled,Voice,IVR_Sandalwood,,LOST,,Inactive
@@ -1057,7 +1057,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1048,30461,2026-11-07 11:05:00,Enquiry from Project Popup,Gyanappa Naganagouder,Lohith N,Cancelled,Website,WebsiteLeads,Fake enquiry,LOST,,Inactive
 1049,30462,2026-11-07 11:49:00,Lead From Facebook RTU,Shwetha shwetha,srinivas,Cancelled,Facebook,SS P2 Instant Form,Client is not interested to buy any farmlands,LOST,,Inactive
 1050,30463,2026-11-07 14:50:00,Lead From Facebook RTU,Cherry,srinivas,Cancelled,Facebook,SS P2 Instant Form,Not Looking any farm lands,LOST,,Inactive
-1051,30464,2026-11-07 17:08:00,Lead From Facebook RTU,S wasim azher,Lohith N,In Process,Facebook,SS P2 Instant Form,"Dialed, but not answered",WARM,,Active
+1051,30464,2026-11-07 17:08:00,Lead From Facebook RTU,S wasim azher,Lohith N,RNR,Facebook,SS P2 Instant Form,"Dialed, but not answered",WARM,,Active
 1052,30465,2026-11-07 17:41:00,Enquiry from Project Popup,Bharat Singh Rawat,srinivas,Cancelled,Website,WebsiteLeads,Plan dropped so not going to purchase any lands,LOST,,Inactive
 1053,30466,2026-11-07 18:35:00,Lead From Facebook RTU,Ali,Lohith N,Cancelled,Facebook,SS P2 Instant Form,"Dialed, but not answered",LOST,,Inactive
 1054,30467,2026-11-07 20:56:00,Enquiry from Project Popup,SRINIVAS YADAV,virat kohli,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,,
@@ -1096,7 +1096,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1087,30503,2026-11-09 18:17:00,Brochure Download,Ajaykumar,virat kohli,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,,
 1088,30504,2026-11-09 19:15:00,Brochure Download,Nilendu Kashyap,virat kohli,Cancelled,Website,WebsiteLeads,,LOST,,Inactive
 1089,30505,2026-11-09 21:27:00,Enquiry from Project Popup,Dharmesh,virat kohli,RNR,Website,WebsiteLeads,,COLD,,
-1090,30506,2026-11-09 22:17:00,Lead From Facebook RTU,Suma holalkere prahladarao,Tejendra M,RNR,Facebook,SS P2 Instant Form,"Dialed, but not answered",COLD,,
+1090,30506,2026-11-09 22:17:00,Lead From Facebook RTU,Suma holalkere prahladarao,Tejendra M,In Process,Facebook,SS P2 Instant Form,"Dialed, but not answered",WARM,,Active
 1091,30507,2026-11-09 23:09:00,Lead From Facebook RTU,Chikkamuniyappa m,Tejendra M,RNR,Facebook,SS P2 Instant Form,"Dialed, but not answered normal call",COLD,,
 1092,30508,2026-11-09 23:09:00,Enquiry from Project Popup,Santanu Dutta,virat kohli,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,,
 1093,30509,2026-11-10 00:05:00,Lead From Facebook RTU,Gururaj g,virat kohli,RNR,Facebook,SS P2 Instant Form,"Dialed, but not answered",COLD,,
@@ -1131,7 +1131,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1122,30580,2026-11-11 12:03:00,Enquiry from Project Popup,Harish Kumar K,Tejendra M,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,,
 1123,30581,2026-11-11 13:26:00,Enquiry from Project Popup,Sunitha,Tejendra M,RNR,Website,WebsiteLeads,She spoken in wats app she  asked me share details once she was free she will contact me,COLD,,
 1124,30582,2026-11-11 15:44:00,Brochure Download,Riyas Ahammed C,virat kohli,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,,
-1125,30583,2026-11-11 17:55:00,Lead From Facebook RTU,?????,virat kohli,In Process,Facebook,SS P2 Instant Form,,WARM,,Active
+1125,30583,2026-11-11 17:55:00,Lead From Facebook RTU,?????,virat kohli,Cancelled,Facebook,SS P2 Instant Form,,LOST,,Inactive
 1126,30584,2026-11-11 22:55:00,Enquiry from Project Popup,Chaitanya,Lohith N,RNR,Website,WebsiteLeads,"details shared,said he only call back",COLD,Active,
 1127,30585,2026-11-11 23:45:00,Brochure Download,Shafi,srinivas,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,,
 1128,30586,2026-11-11 23:47:00,Enquiry from Project Popup,Sanjay,virat kohli,In Process,Website,WebsiteLeads,,WARM,Active,Active
@@ -1177,7 +1177,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1152,29771,2026-09-28 12:05:00,Update Subject,Vatan Bansal,srinivas,RNR,Facebook,,"Dialed, but not answered",COLD,Retry call (different time) + WhatsApp message,
 1152,30612,2026-11-12 19:19:00,Enquiry from Project Popup,Jyothi,virat kohli,In Process,Website,WebsiteLeads,,WARM,Active,Active
 1153,29776,2026-09-28 12:05:00,Update Subject,Vishal Chaturvedi,srinivas,RNR,Facebook,,"Dialed, but not answered",COLD,Retry call (different time) + WhatsApp message,
-1153,30613,2026-11-12 19:55:00,New Lead - chatbot,Vasudev MV,virat kohli,In Process,Website,WebsiteLeads,"Dialed, but not answered",WARM,Active,Active
+1153,30613,2026-11-12 19:55:00,New Lead - chatbot,Vasudev MV,virat kohli,Cancelled,Website,WebsiteLeads,"Dialed, but not answered",LOST,Active,Inactive
 1154,29782,2026-09-28 12:05:00,Update Subject,Kumar Swamy Gowda,srinivas,RNR,Facebook,,"Dialed, but not answered",COLD,Retry call (different time) + WhatsApp message,
 1154,30614,2026-11-12 21:28:00,Enquiry from Project Popup,Dinesh Nauar,virat kohli,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,,
 1155,29786,2026-09-28 12:05:00,Update Subject,Kamaljeet Kaur,srinivas,RNR,Facebook,,,COLD,"Call - no note logged, qualify lead",
@@ -1200,7 +1200,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1163,29798,2026-09-28 12:05:00,Update Subject,Fathima,srinivas,RNR,Facebook,,,COLD,"Call - no note logged, qualify lead",
 1163,30624,2026-11-13 09:10:00,Lead From Facebook RTU,Roopashree yp,Lohith N,Cancelled,Facebook,SS P2 Instant Form,RNR & Detals shared,LOST,,Inactive
 1164,29799,2026-09-28 12:05:00,Update Subject,Harish Hs,srinivas,RNR,Facebook,,"Dialed, but not answered",COLD,Retry call (different time) + WhatsApp message,
-1164,30625,2026-11-13 09:38:00,Enquiry from Project Popup,purushotham narayana swamy,Lohith N,In Process,Website,WebsiteLeads,"pitching golden grove,hanur is too far,next week give the feed back",WARM,Active,Active
+1164,30625,2026-11-13 09:38:00,Enquiry from Project Popup,purushotham narayana swamy,Lohith N,RNR,Website,WebsiteLeads,"pitching golden grove,hanur is too far,next week give the feed back",WARM,Active,Active
 1165,29800,2026-09-28 12:05:00,Update Subject,pradeep singh,srinivas,RNR,Facebook,,"Dialed, but not answered",COLD,Retry call (different time) + WhatsApp message,
 1165,30626,2026-11-13 10:37:00,Lead From Facebook RTU,Ashu hassan,Lohith N,RNR,Facebook,SS P2 Instant Form,RNR & Details shared,COLD,,
 1166,29804,2026-09-28 12:05:00,Update Subject,Sandhya Nagaraj,srinivas,RNR,Facebook,,"Dialed, but not answered",COLD,Retry call (different time) + WhatsApp message,
@@ -1214,7 +1214,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1170,29817,2026-09-28 12:05:00,Update Subject,Savitha Ramaraju,Tejendra M,RNR,Facebook,,"Dialed, but not answered",COLD,Retry call (different time) + WhatsApp message,
 1170,30631,2026-11-13 13:38:00,Lead From Facebook RTU,Trishul,Tejendra M,In Process,Facebook,SS P2 Instant Form,"Dialed, but not answered",WARM,Active,Active
 1171,29821,2026-09-28 12:05:00,Update Subject,Gerard Caltin,Tejendra M,RNR,Facebook,,"Dialed, but not answered",COLD,Retry call (different time) + WhatsApp message,
-1171,30632,2026-11-13 14:41:00,Lead From Facebook RTU,Nayanalatha gopikrishna,virat kohli,In Process,Facebook,SS P2 Instant Form,,WARM,Active,Active
+1171,30632,2026-11-13 14:41:00,Lead From Facebook RTU,Nayanalatha gopikrishna,virat kohli,Cancelled,Facebook,SS P2 Instant Form,,LOST,Active,Inactive
 1172,29830,2026-09-28 12:05:00,Update Subject,Darshan B S,Tejendra M,RNR,Facebook,,"Dialed, but not answered",COLD,Retry call (different time) + WhatsApp message,
 1172,30633,2026-11-13 15:25:00,Lead From Facebook RTU,Rakesh doddamani,srinivas,Verified,Facebook,SS P2 Instant Form,Got a IVR call and he has taken all the details and told he will get back to us shortly,HOT,Active,Active
 1173,29833,2026-09-28 12:05:00,Update Subject,Sandeep Gowda,Tejendra M,RNR,Facebook,,"Dialed, but not answered",COLD,Retry call (different time) + WhatsApp message,
@@ -1254,7 +1254,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1190,29738,2026-09-28 12:05:00,Update Subject,Rajan Kumar Manglani,srinivas,Cancelled,Facebook,,Not interested,COLD,No follow-up (closed),
 1190,30652,2026-11-14 22:19:00,Enquiry from Project Popup,Keerthi U S,Tejendra M,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,,
 1191,29742,2026-09-28 12:05:00,Update Subject,Aamir Jamal,Harish patil,Cancelled,Facebook,,not interested,COLD,No follow-up (closed),
-1191,30653,2026-11-15 00:01:00,Enquiry from Project Popup,Sarada,virat kohli,In Process,Website,WebsiteLeads,,WARM,,Active
+1191,30653,2026-11-15 00:01:00,Enquiry from Project Popup,Sarada,virat kohli,Cancelled,Website,WebsiteLeads,,LOST,,Inactive
 1192,29747,2026-09-28 12:05:00,Update Subject,Siddharth B S,Harish patil,Cancelled,Facebook,,not looking for kinda investment,COLD,No follow-up (closed),
 1192,30654,2026-11-15 02:27:00,New Lead - chatbot,Vinayak,srinivas,Verified,Website,WebsiteLeads,The client want to see both the projects so shared the details & he will try to visit the project this week end,HOT,,Active
 1193,29753,2026-09-28 12:05:00,Update Subject,Sateesh Babu,Harish patil,Cancelled,Facebook,,not looking for kinda investment,COLD,No follow-up (closed),
@@ -1266,7 +1266,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1196,29763,2026-09-28 12:05:00,Update Subject,Akbar Khan,srinivas,Cancelled,Facebook,,He is not looking for any kind of farm lands to purchase,COLD,No follow-up (closed),
 1196,30658,2026-11-15 09:07:00,Brochure Download,Saathvik Topuri,virat kohli,Cancelled,Website,WebsiteLeads,,LOST,,Inactive
 1197,29764,2026-09-28 12:05:00,Update Subject,Abinash Sahoo,srinivas,Cancelled,Facebook,,Not Interested,COLD,No follow-up (closed),
-1197,30659,2026-11-15 09:42:00,Enquiry from Project Popup,Chidi D,Tejendra M,Site Visit Planned,Website,WebsiteLeads,He planning to visit on next week he asked me share details in wats app and he asked me call on 20 nov,HOT,,Active
+1197,30659,2026-11-15 09:42:00,Enquiry from Project Popup,Chidi D,Tejendra M,RNR,Website,WebsiteLeads,He planning to visit on next week he asked me share details in wats app and he asked me call on 20 nov,COLD,,
 1198,29765,2026-09-28 12:05:00,Update Subject,Naveen P Gowda,srinivas,Cancelled,Facebook,,Told not interested,COLD,No follow-up (closed),
 1198,30660,2026-11-15 11:50:00,Brochure Download,Sreenivasulu Boligarla,virat kohli,In Process,Website,WebsiteLeads,,WARM,,Active
 1199,29766,2026-09-28 12:05:00,Update Subject,Arun Gowda,srinivas,Cancelled,Facebook,,Already purchased a Farm land,COLD,No follow-up (closed),
@@ -1286,7 +1286,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1206,29775,2026-09-28 12:05:00,Update Subject,Sanjay Prasad,srinivas,Cancelled,Facebook,,He is not looking for any kind of farm lands to purchase,COLD,No follow-up (closed),
 1206,30669,2026-11-15 22:07:00,Lead From Facebook RTU,Shantveer p serikar,virat kohli,RNR,Facebook,SS P2 Instant Form,"Dialed, but not answered",COLD,,
 1207,29777,2026-09-28 12:05:00,Update Subject,Ashwin Kumar,srinivas,Cancelled,Facebook,,Number is switched off,COLD,No follow-up (closed),
-1207,30670,2026-11-16 00:12:00,Lead From Facebook RTU,Vinayak,Lohith N,In Process,Facebook,SS P2 Instant Form,Spoken & Shared details ..........give feed back on friday regarding site visit,WARM,,Active
+1207,30670,2026-11-16 00:12:00,Lead From Facebook RTU,Vinayak,Lohith N,Cancelled,Facebook,SS P2 Instant Form,Spoken & Shared details ..........give feed back on friday regarding site visit,LOST,,Inactive
 1208,29778,2026-09-28 12:05:00,Update Subject,Nagendra Sudhakar,srinivas,Cancelled,Facebook,,No Incoming calls,COLD,No follow-up (closed),
 1208,30671,2026-11-16 06:38:00,Enquiry from Project Popup,Tejas,Lohith N,Cancelled,Website,WebsiteLeads,wrong enquiry,LOST,,Inactive
 1209,29779,2026-09-28 12:05:00,Update Subject,NRITYA SANJIVINI,srinivas,Cancelled,Facebook,,He is not looking for any kind of farm lands to purchase,COLD,No follow-up (closed),
@@ -1308,7 +1308,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1217,29794,2026-09-28 12:05:00,Update Subject,Sudheer Kumar,srinivas,Cancelled,Facebook,,He is not looking for any kind of farm lands to purchase,COLD,No follow-up (closed),
 1217,30698,2026-11-16 15:17:00,Lead From Facebook RTU,Suresh kumar paswan,srinivas,Cancelled,Facebook,SS P2 Instant Form,Not Looking any farm lands,LOST,,Inactive
 1218,29801,2026-09-28 12:05:00,Update Subject,Shobha Naren,srinivas,Cancelled,Facebook,,She is not looking for any kind of farm lands to purchase,COLD,No follow-up (closed),
-1218,30699,2026-11-16 15:52:00,Brochure Download,Praveen Kumar G,Lohith N,In Process,Website,WebsiteLeads,"Spoken  , Details shared......friday gives feed back about site visit",WARM,,Active
+1218,30699,2026-11-16 15:52:00,Brochure Download,Praveen Kumar G,Lohith N,Cancelled,Website,WebsiteLeads,"Spoken  , Details shared......friday gives feed back about site visit",LOST,,Inactive
 1219,29802,2026-09-28 12:05:00,Update Subject,Niyaz Ahmad,srinivas,Cancelled,Facebook,,No Proper response,COLD,No follow-up (closed),
 1219,30700,2026-11-16 16:23:00,Enquiry from Project Popup,Priyanka N,virat kohli,In Process,Website,WebsiteLeads,,WARM,,Active
 1220,29803,2026-09-28 12:05:00,Update Subject,Chaitanya Grace,srinivas,Cancelled,Facebook,,she is not looking for any kind of farm lands to purchase,COLD,No follow-up (closed),
@@ -1354,7 +1354,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1240,29835,2026-09-28 12:05:00,Update Subject,Rupesh Rupi's,Tejendra M,Cancelled,Facebook,,customer is not interested,COLD,No follow-up (closed),
 1240,30721,2026-11-18 13:07:00,Lead From Facebook RTU,Sravani chanu,Tejendra M,RNR,Facebook,SS P2 Instant Form,"Dialed, but not answered",COLD,,
 1241,29836,2026-09-28 12:05:00,Update Subject,Karan Singh,Tejendra M,Cancelled,Facebook,,Not answered ivr call and normal call from week,COLD,No follow-up (closed),
-1241,30722,2026-11-18 13:55:00,Lead From Facebook RTU,Avinash vh,Tejendra M,RNR,Facebook,SS P2 Instant Form,,COLD,,
+1241,30722,2026-11-18 13:55:00,Lead From Facebook RTU,Avinash vh,Manjunath,In Process,Facebook,SS P2 Instant Form,,COLD,,
 1242,29837,2026-09-28 12:05:00,Update Subject,,Tejendra M,Cancelled,Facebook,,Customer blocked number even tried in IVR and Normal call also,COLD,No follow-up (closed),
 1242,30723,2026-11-18 16:03:00,Lead From Facebook RTU,Shivakumar dm,Tejendra M,RNR,Facebook,,"Dialed, but not answered",COLD,,
 1243,29838,2026-09-28 12:05:00,Update Subject,Kannam Venkata Saranya,Tejendra M,Cancelled,Facebook,,Not interested and  disconnect call,COLD,No follow-up (closed),
@@ -1388,7 +1388,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1257,29854,2026-09-28 12:05:00,Update Subject,Divyanshu Jaiswal,Tejendra M,Cancelled,Facebook,,Customer have plot of 6 gunta in Sakleshpura once sold they he will purschase and he have some other plan and not interested in Framland,COLD,No follow-up (closed),
 1257,30739,2026-11-19 09:58:00,Lead From Facebook RTU,Viki pandey,Lohith N,RNR,Facebook,SS P2 Instant Form,RNR & Details shared,COLD,,
 1258,29855,2026-09-28 12:05:00,Update Subject,Nethravathi Shivamurthy,Tejendra M,Cancelled,Facebook,,Not answering call in ivr and normal call,COLD,No follow-up (closed),
-1258,30740,2026-11-19 10:32:00,Lead From Facebook RTU,Priyanka sajjan,Tejendra M,In Process,Facebook,SS P2 Instant Form,She mentioned she was located i Raichur his sister was in Whitefield so she asked  me share details of all project if she like she will plan to visit,WARM,,Active
+1258,30740,2026-11-19 10:32:00,Lead From Facebook RTU,Priyanka sajjan,Tejendra M,Cancelled,Facebook,SS P2 Instant Form,She mentioned she was located i Raichur his sister was in Whitefield so she asked  me share details of all project if she like she will plan to visit,LOST,,Inactive
 1259,29856,2026-09-28 12:05:00,Update Subject,Vijilesh,Tejendra M,Cancelled,Facebook,,customer not interested,COLD,No follow-up (closed),
 1259,30741,2026-11-19 11:50:00,Enquiry from Project Popup,Anusree A,Lohith N,Cancelled,Website,WebsiteLeads,"Dialed, but not answered",LOST,,Inactive
 1260,29857,2026-09-28 12:05:00,Update Subject,Prasanna Gopal,Tejendra M,Cancelled,Facebook,,Customer not interested,COLD,No follow-up (closed),
@@ -1410,13 +1410,13 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1268,29865,2026-09-28 12:05:00,Update Subject,Rekha Kamat,Lohith N,Cancelled,Facebook,,"Dialed, but not answered",COLD,No follow-up (closed),
 1268,30750,2026-11-19 16:25:00,Lead From Facebook RTU,Suguna raghavan,Tejendra M,RNR,Facebook,FB_SS P2 Instant Form,"Dialed, but not answered normal call",COLD,,
 1269,29866,2026-09-28 12:05:00,Update Subject,Arvind Chanchal,Lohith N,Cancelled,Facebook,,not intrested,COLD,No follow-up (closed),
-1269,30751,2026-11-19 16:46:00,Lead From Facebook RTU,M c malini,Pradeep,In Process,Facebook,FB_SS P2 Instant Form,"Malini not responding the call, rescheduled followup call 11.10 am",WARM,,Active
+1269,30751,2026-11-19 16:46:00,Lead From Facebook RTU,M c malini,Pradeep,RNR,Facebook,FB_SS P2 Instant Form,"Malini not responding the call, rescheduled followup call 11.10 am",COLD,,
 1270,29867,2026-09-28 12:05:00,Update Subject,Sudhanshu Mishra,Lohith N,Cancelled,Facebook,,number not exist,COLD,No follow-up (closed),
 1270,30752,2026-11-19 17:18:00,Lead From Facebook RTU,Sachin,Tejendra M,In Process,Facebook,FB_SS P2 Instant Form,He asked me share details i wats app he mentioned he will check and contact me,WARM,,Active
 1271,29868,2026-09-28 12:05:00,Update Subject,Raj,Lohith N,Cancelled,Facebook,,not looking a property,COLD,No follow-up (closed),
 1271,30753,2026-11-19 18:37:00,New Lead - chatbot,Aruna,srinivas,Site Visit Planned,Website,WebsiteLeads,"Dialed, but not answered",HOT,,Active
 1272,29869,2026-09-28 12:05:00,Update Subject,Suhasini Jagadeesh,Lohith N,Cancelled,Facebook,,not looking a property,COLD,No follow-up (closed),
-1272,30754,2026-11-19 18:50:00,Lead From Facebook RTU,Vincent alwin,virat kohli,In Process,Facebook,FB_SS P2 Instant Form,,WARM,,Active
+1272,30754,2026-11-19 18:50:00,Lead From Facebook RTU,Vincent alwin,virat kohli,Cancelled,Facebook,FB_SS P2 Instant Form,,LOST,,Inactive
 1273,29870,2026-09-28 12:05:00,Update Subject,Satish Dass,Lohith N,Cancelled,Facebook,,number not exist,COLD,No follow-up (closed),
 1273,30755,2026-11-19 19:10:00,Lead From Facebook RTU,Rufus bounoparte,Tejendra M,Cancelled,Facebook,FB_SS P2 Instant Form,"Dialed, but not answered",LOST,,Inactive
 1274,29871,2026-09-28 12:05:00,Update Subject,Rakshith A V,Lohith N,Cancelled,Facebook,,not looking a property,COLD,No follow-up (closed),
@@ -1426,11 +1426,11 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1276,29873,2026-09-28 12:05:00,Update Subject,Raj Kumar,Lohith N,Cancelled,Facebook,,not looking a property,COLD,No follow-up (closed),
 1276,30758,2026-11-19 21:51:00,Lead From Facebook RTU,Sushmitha,srinivas,Verified,Facebook,FB_SS P2 Instant Form,"Dialed, but not answered",HOT,,Active
 1277,29874,2026-09-28 12:05:00,Update Subject,Praveen Chopra,Lohith N,Cancelled,Facebook,,not intrested,COLD,No follow-up (closed),
-1277,30759,2026-11-19 22:00:00,Lead From Facebook RTU,Çhãrãñ gøwda,Lohith N,RNR,Facebook,FB_SS P2 Instant Form,RNR & Details shared,COLD,,
+1277,30759,2026-11-19 22:00:00,Lead From Facebook RTU,Çhãrãñ gøwda,Lohith N,In Process,Facebook,FB_SS P2 Instant Form,RNR & Details shared,WARM,,Active
 1278,29875,2026-09-28 12:05:00,Update Subject,Mayur Tiwari,Lohith N,Cancelled,Facebook,,"Dialed, but not answered",COLD,No follow-up (closed),
 1278,30760,2026-11-20 05:24:00,Enquiry from Project Popup,Palaiah c,Tejendra M,In Process,Website,WebsiteLeads,He mentioned he was busy right now he asked me share details in wats app once he was free he contact me,WARM,,Active
 1279,29876,2026-09-28 12:05:00,Update Subject,Koushik Roy,Lohith N,Cancelled,Facebook,,not looking a property,COLD,No follow-up (closed),
-1279,30761,2026-11-20 07:18:00,Lead From Facebook RTU,Ravi menon,Lohith N,In Process,Facebook,FB_SS P2 Instant Form,,WARM,,Active
+1279,30761,2026-11-20 07:18:00,Lead From Facebook RTU,Ravi menon,Lohith N,Cancelled,Facebook,FB_SS P2 Instant Form,,LOST,,Inactive
 1280,29877,2026-09-28 12:05:00,Update Subject,RAVI DAMA,Lohith N,Cancelled,Facebook,,"Dialed, but not answered",COLD,No follow-up (closed),
 1280,30762,2026-11-20 07:18:00,Lead From Facebook RTU,Ankitha,srinivas,Verified,Facebook,FB_SS P2 Instant Form,"Dialed, but not answered",HOT,,Active
 1281,29879,2026-09-28 12:05:00,Update Subject,Sanjay Mahadevan,Lohith N,Cancelled,Facebook,,not looking a property,COLD,No follow-up (closed),
@@ -1440,7 +1440,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1283,29881,2026-09-28 12:05:00,Update Subject,Madhu,Lohith N,Cancelled,Facebook,,"Dialed, but not answered",COLD,No follow-up (closed),
 1283,30765,2026-11-20 09:22:00,Lead From Facebook RTU,M.asifulla,Tejendra M,RNR,Facebook,FB_SS P2 Instant Form,"Dialed, but not answered",COLD,,
 1284,29882,2026-09-28 12:05:00,Update Subject,Ankul Batra,Lohith N,Cancelled,Facebook,,not intrested,COLD,No follow-up (closed),
-1284,30766,2026-11-20 09:26:00,Brochure Download,Akitha Venkatesh,srinivas,In Process,Website,WebsiteLeads,She has told that she want some time to take decision,WARM,,Active
+1284,30766,2026-11-20 09:26:00,Brochure Download,Akitha Venkatesh,srinivas,Cancelled,Website,WebsiteLeads,She has told that she want some time to take decision,LOST,,Inactive
 1285,29883,2026-09-28 12:05:00,Update Subject,SV Mahesh,Lohith N,Cancelled,Facebook,,looking residential in nelamangala,COLD,No follow-up (closed),
 1285,30767,2026-11-20 09:33:00,Enquiry from Project Popup,Shankarappa A,Lohith N,Cancelled,Website,WebsiteLeads,looking towards kolar only,LOST,,Inactive
 1286,29884,2026-09-28 12:05:00,Update Subject,Amit Porwal,Lohith N,Cancelled,Facebook,,marketing person,COLD,No follow-up (closed),
@@ -1448,7 +1448,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1287,29885,2026-09-28 12:05:00,Update Subject,Vrinda Bhat,Lohith N,Cancelled,Facebook,,time pass,COLD,No follow-up (closed),
 1287,30769,2026-11-20 11:10:00,Lead From Facebook RTU,Sophia,srinivas,In Process,Facebook,FB_SS P2 Instant Form,She has taken all the details & she told she will get back to us shortly,WARM,,Active
 1288,29886,2026-09-28 12:05:00,Update Subject,Avinash Gaurishankar,Lohith N,Cancelled,Facebook,,not looking a property,COLD,No follow-up (closed),
-1288,30770,2026-11-20 11:52:00,Enquiry from Telephone,Shashank gaurav,Lohith N,In Process,Voice,IVR_Sandalwood,said december 1st week make plan,WARM,,Active
+1288,30770,2026-11-20 11:52:00,Enquiry from Telephone,Shashank gaurav,Lohith N,Cancelled,Voice,IVR_Sandalwood,said december 1st week make plan,LOST,,Inactive
 1289,29887,2026-09-28 12:05:00,Update Subject,Amaresh Prasad Nayak,Lohith N,Cancelled,Facebook,,not intrested,COLD,No follow-up (closed),
 1289,30771,2026-11-20 12:35:00,Lead From Facebook RTU,Navaneetha krishnan s,Tejendra M,In Process,Facebook,FB_SS P2 Instant Form,He mentioned that he will discuss with his family and get back to us he asked me share details on wats app he will check and update me,WARM,,Active
 1290,29888,2026-09-28 12:05:00,Update Subject,Vikas Here,Lohith N,Cancelled,Facebook,,looking very near at ramnagar,COLD,No follow-up (closed),
@@ -1484,13 +1484,13 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1305,29904,2026-09-28 12:05:00,Update Subject,Devendrappa G Gududappa,Lohith N,Cancelled,Facebook,,"Dialed, but not answered",COLD,No follow-up (closed),
 1305,30787,2026-11-21 09:16:00,Lead From Facebook RTU,Padmaraj vijaykumar,virat kohli,RNR,Facebook,FB_SS P2 Instant Form,"Dialed, but not answered",COLD,,
 1306,29905,2026-09-28 12:05:00,Update Subject,Raju T N,Lohith N,Cancelled,Facebook,,"Dialed, but not answered",COLD,No follow-up (closed),
-1306,30788,2026-11-21 09:21:00,Lead From Facebook RTU,Padmanabha prakash,Tejendra M,RNR,Facebook,FB_SS P2 Instant Form,,COLD,,
+1306,30788,2026-11-21 09:21:00,Lead From Facebook RTU,Padmanabha prakash,Tejendra M,In Process,Facebook,FB_SS P2 Instant Form,,WARM,,Active
 1307,29906,2026-09-28 12:05:00,Update Subject,Pradeep Bigmart,Lohith N,Cancelled,Facebook,,not looking a property,COLD,No follow-up (closed),
 1307,30789,2026-11-21 09:37:00,Lead From Facebook RTU,Ravi,virat kohli,RNR,Facebook,FB_SS P2 Instant Form,"Dialed, but not answered",COLD,,
 1308,29907,2026-09-28 12:05:00,Update Subject,Asokan,Lohith N,Cancelled,Facebook,,"Dialed, but not answered",COLD,No follow-up (closed),
 1308,30790,2026-11-21 11:17:00,Lead From Facebook RTU,Vijay,virat kohli,RNR,Facebook,FB_SS P2 Instant Form,,COLD,,
 1309,29908,2026-09-28 12:05:00,Update Subject,Anurag Thakur,Lohith N,Cancelled,Facebook,,RNR,COLD,No follow-up (closed),
-1309,30791,2026-11-21 11:25:00,Lead From Facebook RTU,Jagadish byalakere rudraiah,virat kohli,In Process,Facebook,FB_SS P2 Instant Form,,WARM,,Active
+1309,30791,2026-11-21 11:25:00,Lead From Facebook RTU,Jagadish byalakere rudraiah,virat kohli,Cancelled,Facebook,FB_SS P2 Instant Form,,LOST,,Inactive
 1310,29909,2026-09-28 12:05:00,Update Subject,Karthik G,Lohith N,Cancelled,Facebook,,"Dialed, but not answered",COLD,No follow-up (closed),
 1310,30794,2026-11-21 12:32:00,Lead From Facebook RTU,Sarvendra singh,Tejendra M,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,He mentioned  right now he was in office meeting he asked me share details in wats app once he reviewed he will contact me,WARM,,Active
 1311,30123,2026-10-15 13:10:00,Update Subject,Suresh Kumbar,virat kohli,Cancelled,Facebook,,looking to invest after 4months not now,COLD,Revisit after ~4 months (Feb 2027),
@@ -1506,7 +1506,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1316,30130,2026-10-15 13:10:00,Update Subject,????????????????????.????????????????????????,virat kohli,Cancelled,Facebook,,not interested,COLD,No follow-up (closed),
 1316,30801,2026-11-21 16:25:00,Lead From Facebook RTU,Dattatreya,virat kohli,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
 1317,28146,2026-08-24 12:23:00,,,Chaithra V,Site Visit Done,Facebook,,23 8 2026 HE VIST PROJCT,HOT,,
-1317,30802,2026-11-21 16:26:00,Enquiry from Project Popup,Amith Deshpande,Lohith N,In Process,Website,WebsiteLeads,he will availble december 1st week,WARM,,Active
+1317,30802,2026-11-21 16:26:00,Enquiry from Project Popup,Amith Deshpande,Lohith N,RNR,Website,WebsiteLeads,he will availble december 1st week,WARM,,Active
 1318,28134,2026-08-24 11:55:00,,,virat kohli,Booked,Facebook,,"Dialed, but not answered",HOT,,
 1318,30803,2026-11-21 16:57:00,Enquiry from Project Popup,Biswajit Acharjee,Pradeep,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,,
 1319,28107,2026-08-24 11:55:00,,,Tanveer,In Process,Facebook,,number  out of order,COLD,,
@@ -1516,11 +1516,11 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1321,28125,2026-08-24 11:55:00,,,srinivas,In Process,Facebook,,"Dialed, but not answered",COLD,,
 1321,30806,2026-11-21 17:40:00,Enquiry from Telephone,,virat kohli,Site Visit Planned,Voice,IVR_Sandalwood,,HOT,,Active
 1322,28140,2026-08-24 11:55:00,,,srinivas,In Process,Facebook,,He is busy so told to call after November 5th,WARM,,
-1322,30807,2026-11-21 18:57:00,Enquiry from Project Popup,Kiran R,Lohith N,In Process,Website,WebsiteLeads,he is busy right now,WARM,,Active
+1322,30807,2026-11-21 18:57:00,Enquiry from Project Popup,Kiran R,Lohith N,RNR,Website,WebsiteLeads,he is busy right now,WARM,,Active
 1323,27733,2026-07-08 12:16:00,,,Chaithra V,RNR,Facebook,,SWITCHED OFF,COLD,,
 1323,30808,2026-11-21 23:49:00,Sale,S Ramesh Babu,Lohith N,Cancelled,Website,WebsiteLeads,he is a real estate consultant,LOST,,Inactive
 1324,27698,2026-07-08 12:16:00,,,Chaithra V,RNR,Facebook,,"Dialed, but not answered",COLD,,
-1324,30809,2026-11-21 23:58:00,Lead From Facebook RTU,Sumit sabal,Tejendra M,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
+1324,30809,2026-11-21 23:58:00,Lead From Facebook RTU,Sumit sabal,Tejendra M,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",WARM,,Active
 1325,27709,2026-07-08 12:16:00,,,Chaithra V,RNR,Facebook,,"Dialed, but not answered",COLD,,
 1325,30810,2026-11-22 00:24:00,Lead From Facebook RTU,Ananth hamigii,Lohith N,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,"budget of 20 lakh ,saying hanur is too far..........within 3 days gives the feed back",LOST,,Inactive
 1326,27710,2026-07-08 12:16:00,,,Chaithra V,RNR,Facebook,,,COLD,,
@@ -1534,11 +1534,11 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1330,27732,2026-07-08 12:16:00,,,Chaithra V,RNR,Facebook,,"Dialed, but not answered",COLD,,
 1330,30815,2026-11-22 08:58:00,Lead From Facebook RTU,DrTaj Firdousi,Lohith N,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,he wants immediate returns....,LOST,,Inactive
 1331,27736,2026-07-08 12:16:00,,,Chaithra V,RNR,Facebook,,,COLD,,
-1331,30816,2026-11-22 10:19:00,Lead From Facebook RTU,Harish gowda,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"spoken,details shared....he is living in kollegal ,he only comes to site visit",WARM,,Active
+1331,30816,2026-11-22 10:19:00,Lead From Facebook RTU,Harish gowda,Lohith N,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,"spoken,details shared....he is living in kollegal ,he only comes to site visit",LOST,,Inactive
 1332,28108,2026-08-24 11:55:00,,,srinivas,RNR,Facebook,,"Dialed, but not answered",COLD,,
 1332,30817,2026-11-22 11:00:00,Lead From Facebook RTU,Ravi.n,Tejendra M,Verified,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",HOT,,Active
 1333,28110,2026-08-24 11:55:00,,,srinivas,RNR,Facebook,,busy,COLD,,
-1333,30818,2026-11-22 11:49:00,Enquiry from Project Popup,Jayasimha,virat kohli,In Process,Website,WebsiteLeads,,WARM,,Active
+1333,30818,2026-11-22 11:49:00,Enquiry from Project Popup,Jayasimha,virat kohli,Cancelled,Website,WebsiteLeads,,LOST,,Inactive
 1334,28112,2026-08-24 11:55:00,,,srinivas,RNR,Facebook,,"Dialed, but not answered",COLD,,
 1334,30819,2026-11-22 14:44:00,Lead From Facebook RTU,Ss,Tejendra M,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,He mentioned right now he was busy work he asked me call on evening,WARM,,Active
 1335,28119,2026-08-24 11:55:00,,,virat kohli,RNR,Facebook,,"Dialed, but not answered",COLD,,
@@ -1558,7 +1558,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1342,29805,2026-09-28 12:05:00,Update Subject,Manesh Kallil,srinivas,In Process,Facebook,,He will contact us when he required after couple of months,WARM,Passive - call only after couple of months,
 1342,30828,2026-11-22 18:09:00,Lead From Facebook RTU,? ? ? ? ? ? bharath,srinivas,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,Actually he is looking for south Bangalore side so any way he told to share the details,WARM,,Active
 1343,29846,2026-09-28 12:05:00,Update Subject,Shilpa K V,Tejendra M,In Process,Facebook,,She is send details to his husband once he checked she will only contact me she telling if required she call dont want call her again and again,WARM,"Do not chase - husband to decide, she will call",
-1343,30829,2026-11-22 18:51:00,Lead From Facebook RTU,Kushal k a,virat kohli,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,,WARM,,Active
+1343,30829,2026-11-22 18:51:00,Lead From Facebook RTU,Kushal k a,virat kohli,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,,LOST,,Inactive
 1344,29878,2026-09-28 12:05:00,Update Subject,Guru Baran,Lohith N,RNR,Facebook,,RNR,COLD,Call 1st week Nov,
 1344,30830,2026-11-22 19:15:00,Lead From Facebook RTU,Bettegouda,srinivas,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
 1345,30117,2026-10-15 13:10:00,Update Subject,Manish Akshay N,virat kohli,In Process,Facebook,,"Dialed, but not answered",COLD,Retry call (different time) + WhatsApp message,
@@ -1576,18 +1576,18 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1351,30121,2026-10-15 13:10:00,Update Subject,Gvbk,virat kohli,RNR,Facebook,,"Dialed, but not answered",COLD,Retry call (different time) + WhatsApp message,
 1351,30837,2026-11-22 23:53:00,Lead From Facebook RTU,Chakra,Pradeep,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,Mr.Chakra informed to call after 6pm.,WARM,,Active
 1352,30122,2026-10-15 13:10:00,Update Subject,Yathish,virat kohli,RNR,Facebook,,"Dialed, but not answered",COLD,Retry call (different time) + WhatsApp message,
-1352,30838,2026-11-23 00:53:00,Lead From Facebook RTU,Shreyas jagannath,Pradeep,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",WARM,,Active
+1352,30838,2026-11-23 00:53:00,Lead From Facebook RTU,Shreyas jagannath,Pradeep,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",LOST,,Inactive
 1353,30127,2026-10-15 13:10:00,Update Subject,Jayanth Jayanth,virat kohli,RNR,Facebook,,"Dialed, but not answered",COLD,Retry call (different time) + WhatsApp message,
 1353,30839,2026-11-23 05:58:00,Lead From Facebook RTU,Abhi,Pradeep,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,,WARM,,Active
 1354,30131,2026-10-15 13:10:00,Update Subject,MARANDI Rimlal,virat kohli,Cancelled,Facebook,,not interested,COLD,No follow-up (closed),
 1354,30840,2026-11-23 06:53:00,Lead From Facebook RTU,?? sooru vishwanath,srinivas,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,He told to share the details & then he will get back to us,WARM,,Active
-1355,30841,2026-11-23 07:07:00,Lead From Facebook RTU,Dr. riya singh chauhan,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,RNR & Details shared,WARM,,Active
-1356,30842,2026-11-23 07:33:00,Lead From Facebook RTU,Vijay,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Details shared,he said he only call to us",WARM,,Active
+1355,30841,2026-11-23 07:07:00,Lead From Facebook RTU,Dr. riya singh chauhan,Lohith N,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,RNR & Details shared,WARM,,Active
+1356,30842,2026-11-23 07:33:00,Lead From Facebook RTU,Vijay,Lohith N,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,"Details shared,he said he only call to us",LOST,,Inactive
 1357,30843,2026-11-23 08:54:00,Lead From Facebook RTU,Amarsh gupta,Lohith N,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,RNR & Details shared,LOST,,Inactive
 1358,30844,2026-11-23 09:04:00,Lead From Facebook RTU,Sam,srinivas,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,He told to send us the details and then he will get back to us,WARM,,Active
-1359,30845,2026-11-23 09:28:00,Lead From Facebook RTU,Revathi prasad,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",WARM,,Active
+1359,30845,2026-11-23 09:28:00,Lead From Facebook RTU,Revathi prasad,Lohith N,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",LOST,,Inactive
 1360,30846,2026-11-23 09:50:00,Lead From Facebook RTU,Gauri,Tejendra M,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,She asked me share details in wats app to discuss with family and  she mentioned if family member are ok with this she will visit to site,WARM,,Active
-1361,30848,2026-11-23 11:21:00,Lead From Facebook RTU,Harshith r,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"he is looking towards north ,details shared ,gives feed back on project",WARM,,Active
+1361,30848,2026-11-23 11:21:00,Lead From Facebook RTU,Harshith r,Lohith N,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,"he is looking towards north ,details shared ,gives feed back on project",LOST,,Inactive
 1362,30849,2026-11-23 11:42:00,Lead From Facebook RTU,Anil sinha,srinivas,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,,COLD,,
 1363,30850,2026-11-23 12:12:00,Lead From Facebook RTU,Sudhakar,Tejendra M,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,He not looking at hanur he want in Tumkur so i suggested to golden grove he asked me share details in wats app once he reviewed he will update me,WARM,,Active
 1364,30852,2026-11-23 12:36:00,Lead From Facebook RTU,Prasad,Lohith N,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
@@ -1601,14 +1601,14 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1372,30946,2026-11-24 08:35:00,Lead From Facebook RTU,Girish sreenivasaiah,Tejendra M,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
 1373,30947,2026-11-24 09:38:00,Enquiry from Project Popup,hari prakash M,Lohith N,In Process,Website,WebsiteLeads,spoken & details shared...................friday gives feed back on site visit,WARM,,Active
 1374,30948,2026-11-24 11:13:00,Enquiry from Project Popup,Suhaas N,Tejendra M,In Process,Website,WebsiteLeads,He mentioned he will planning to visit on jan mid week so he asked me share details in wats app once he going to visit he will contact me,WARM,,Active
-1375,30949,2026-11-24 11:23:00,Brochure Download,ARJUNAN NARAYANAN ACHARY,Lohith N,In Process,Website,WebsiteLeads,"details shared,he will give feed back on SS Project",WARM,,Active
+1375,30949,2026-11-24 11:23:00,Brochure Download,ARJUNAN NARAYANAN ACHARY,Lohith N,RNR,Website,WebsiteLeads,"details shared,he will give feed back on SS Project",WARM,,Active
 1376,30950,2026-11-24 11:24:00,Enquiry from Project Popup,Koramara Akshatha,Tejendra M,Cancelled,Website,WebsiteLeads,Junk lead she mentioned she not enquired any farmlands,LOST,,Inactive
 1377,30951,2026-11-24 12:21:00,Brochure Download,Mahesh H,Tejendra M,In Process,Website,WebsiteLeads,He mentioned he will discuss later i shared details in wats app,WARM,,Active
 1378,30953,2026-11-24 13:13:00,Enquiry from Project Popup,Anil,Tejendra M,RNR,Website,WebsiteLeads,,COLD,,
 1379,30954,2026-11-24 13:41:00,Enquiry from Project Popup,Jeevan M,Tejendra M,In Process,Website,WebsiteLeads,,WARM,,Active
 1380,30955,2026-11-24 14:47:00,Enquiry from Project Popup,shamsundar bannurkar,Pradeep,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,,
 1381,30956,2026-11-24 15:35:00,Enquiry from Project Popup,Athreyan Seshadri,Tejendra M,In Process,Website,WebsiteLeads,He is planning to visit site on jan so he asked me share details in wats app once he planning to visit he will contact me,WARM,,Active
-1382,30957,2026-11-24 15:41:00,insta inquiry,Nagarathna M,Tejendra M,In Process,Facebook,,He asked me contact on another number this his wife number,WARM,,Active
+1382,30957,2026-11-24 15:41:00,insta inquiry,Nagarathna M,Tejendra M,RNR,Facebook,,He asked me contact on another number this his wife number,COLD,,
 1383,30958,2026-11-24 15:42:00,Lead From Facebook RTU,Sandeep c sandeep c,Lohith N,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,simply made enquiry,LOST,,Inactive
 1384,30959,2026-11-24 15:57:00,Enquiry from Telephone,,Basavaraj,Verified,Voice,IVR_Sandalwood,,HOT,,Active
 1385,30960,2026-11-24 15:59:00,New Lead - chatbot,DR Arjun Prasad,Tejendra M,Verified,Website,WebsiteLeads,He mentioned he was looking in around within 100 km he informed me that he will discuss with his daughter and he will visit in next week suggested mango grove and golden grove,HOT,,Active
@@ -1619,7 +1619,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1390,30966,2026-11-24 18:47:00,Enquiry from Project Popup,Arpit Bhargava,srinivas,Verified,Website,WebsiteLeads,He has taken all the details & told he will visit the project asap,HOT,,Active
 1391,30967,2026-11-24 18:49:00,Enquiry from Project Popup,M C Srivastava,Pradeep,In Process,Website,WebsiteLeads,Spoke with the customer regarding their enquiry for Sandalwood Springs managed farmlands near Anur  Customer asked about distance from the airport  an exact distance was not provided  Based on their location in Gottigarai  advised an approximate drive time of 2 5 hours  Quoted    199 sq  ft   approximately    86 lakh acre   Explained that the farmland is fully managed  with zero maintenance charges for up to 20 years  and planned sandalwood  Taiwan guava  and Kesar mango cultivation  Customer asked about development and felt    86 lakh acre was too expensive  Customer said they would get back to us  no follow-up date was agreed,WARM,,Active
 1392,30968,2026-11-24 18:57:00,Lead From Facebook RTU,Manjunath uddar,Pradeep,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",WARM,,Active
-1393,30969,2026-11-24 19:07:00,Brochure Download,Nikhil Charan,Pradeep,Verified,Website,WebsiteLeads,Customer is interested in farmland for both investment and weekend use  Discussed a 100-acre pre-launch project quoted at    575 sq  ft   with approximately 80  of work completed  and Sandalwood Springs  a 300-acre project with Phase 1 completed and Phase 2 underway  Presented the    199 sq  ft  option for investment  highlighting potential passive income and sandalwood revenue  Customer asked about minimum plot size and distance from Bangalore  Minimum size was stated as 10 890 sq  ft   project locations and distances require clarification due to conflicting information shared during the call  Customer   s budget was not confirmed  Requested a WhatsApp number to share project details               Transcript                   Sir  what is the purpose of your farmland  Is it for investment or is it for the weekend  Mainly for both purposes  We have two projects  One in Bangalore  which is 75 kms away  and another in Kannakapuram  We have a project there  It is in pre-launch  It is 100 acres in total  It is already 10 years old  We are offering a pre-launch price of Rs  575  We have already completed 80  of the work  The next Rs  199 per sq ft  will come towards MML Samarajnagar road  It is purely for investment  You will get regular income through passive income  You will also get revenue through sandalwood  Sandalwood costs Rs  199 per sq ft  What is the minimum land size to buy  Minimum is Rs  10 890 per sq ft  How many kms is that from Bangalore  It is 150 kms from Bangalore  It is 75 kms from Bangalore  Phase 1 is already completed  We have started phase 2  It is 300 acres in total  The project name is Sandalwood Springs  It is near Kanakpur  It is 20 kms from Samarajnagar  Do you have any other details  It is income wise and revenue wise  What is your budget  It is Rs  199 per sq ft  Do you have a Whatsapp number  I will share the details,HOT,,Active
+1393,30969,2026-11-24 19:07:00,Brochure Download,Nikhil Charan,Pradeep,Cancelled,Website,WebsiteLeads,Customer is interested in farmland for both investment and weekend use  Discussed a 100-acre pre-launch project quoted at    575 sq  ft   with approximately 80  of work completed  and Sandalwood Springs  a 300-acre project with Phase 1 completed and Phase 2 underway  Presented the    199 sq  ft  option for investment  highlighting potential passive income and sandalwood revenue  Customer asked about minimum plot size and distance from Bangalore  Minimum size was stated as 10 890 sq  ft   project locations and distances require clarification due to conflicting information shared during the call  Customer   s budget was not confirmed  Requested a WhatsApp number to share project details               Transcript                   Sir  what is the purpose of your farmland  Is it for investment or is it for the weekend  Mainly for both purposes  We have two projects  One in Bangalore  which is 75 kms away  and another in Kannakapuram  We have a project there  It is in pre-launch  It is 100 acres in total  It is already 10 years old  We are offering a pre-launch price of Rs  575  We have already completed 80  of the work  The next Rs  199 per sq ft  will come towards MML Samarajnagar road  It is purely for investment  You will get regular income through passive income  You will also get revenue through sandalwood  Sandalwood costs Rs  199 per sq ft  What is the minimum land size to buy  Minimum is Rs  10 890 per sq ft  How many kms is that from Bangalore  It is 150 kms from Bangalore  It is 75 kms from Bangalore  Phase 1 is already completed  We have started phase 2  It is 300 acres in total  The project name is Sandalwood Springs  It is near Kanakpur  It is 20 kms from Samarajnagar  Do you have any other details  It is income wise and revenue wise  What is your budget  It is Rs  199 per sq ft  Do you have a Whatsapp number  I will share the details,LOST,,Inactive
 1394,30970,2026-11-24 19:31:00,Enquiry from Project Popup,Kusuma M,Tejendra M,In Process,Website,WebsiteLeads,,WARM,,Active
 1395,30971,2026-11-24 20:55:00,Enquiry from Project Popup,MOHD SHAHID,srinivas,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,,
 1396,30972,2026-11-24 21:04:00,Lead From Facebook RTU,Suri suresh,Tejendra M,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,,COLD,,
@@ -1634,39 +1634,39 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1405,30981,2026-11-25 10:23:00,Lead From Facebook RTU,Sushil pandita,Basavaraj,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",LOST,,Inactive
 1406,30982,2026-11-25 11:55:00,Enquiry from Telephone,,Pradeep,Cancelled,Voice,IVR_Sandalwood,He is marketing partner from City lights magazine,LOST,,Inactive
 1407,30983,2026-11-25 12:00:00,Lead From Facebook RTU,Subha,srinivas,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,She told she is busy call us later,WARM,,Active
-1408,30984,2026-11-25 12:18:00,Lead From Facebook RTU,Neil rajan,Pradeep,Verified,Facebook,FB_SS P2 Instant Form-21-11-202,"Spoke with Ms. Neel Rajan about Madaran Managed Farmlands’ Sandalwood Springs project. Explained that the 300-acre project is approximately 84 km from Mysore toward Chamarajanagar and 150 km from Bangalore. Plot options start at ¼ acre (10,890 sq. ft.), quoted at approximately ₹21.6 lakh; one acre was quoted at ₹86 lakh, with a rate of ₹198/sq. ft. Discussed clubhouse, goshala, property fencing, and 20 years of free maintenance. Shared that Phase 2 is underway, plantations are established, and yields are expected from the third year.    Customer asked about ownership, property classification, office location, site visits, transport arrangements, and nearby water bodies/flood risk. Informed her that the owner is Chandrappa, the property is general-category, and our office is in Kengeri Satellite Town, Bangalore. Discussed cab arrangements for a site visit, subject to pickup location and scheduling. Addressed her concern about possible flooding from the nearby Bandali dam and mentioned a river approximately 10 km away.    Customer requested project details and the location via WhatsApp on the same number. Will send the requested information. No site visit date confirmed.",HOT,,Active
+1408,30984,2026-11-25 12:18:00,Lead From Facebook RTU,Neil rajan,Pradeep,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,"Spoke with Ms. Neel Rajan about Madaran Managed Farmlands’ Sandalwood Springs project. Explained that the 300-acre project is approximately 84 km from Mysore toward Chamarajanagar and 150 km from Bangalore. Plot options start at ¼ acre (10,890 sq. ft.), quoted at approximately ₹21.6 lakh; one acre was quoted at ₹86 lakh, with a rate of ₹198/sq. ft. Discussed clubhouse, goshala, property fencing, and 20 years of free maintenance. Shared that Phase 2 is underway, plantations are established, and yields are expected from the third year.    Customer asked about ownership, property classification, office location, site visits, transport arrangements, and nearby water bodies/flood risk. Informed her that the owner is Chandrappa, the property is general-category, and our office is in Kengeri Satellite Town, Bangalore. Discussed cab arrangements for a site visit, subject to pickup location and scheduling. Addressed her concern about possible flooding from the nearby Bandali dam and mentioned a river approximately 10 km away.    Customer requested project details and the location via WhatsApp on the same number. Will send the requested information. No site visit date confirmed.",LOST,,Inactive
 1409,30985,2026-11-25 13:13:00,Enquiry from Project Popup,prasanna,srinivas,Verified,Website,WebsiteLeads,He has taken the details & told need some time,HOT,,Active
 1410,30986,2026-11-25 13:47:00,Lead From Facebook RTU,S m mahadevu,srinivas,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,He told to share the details & then he will confirm to us,WARM,,Active
 1411,30987,2026-11-25 13:54:00,Enquiry from Project Popup,B. MANJUNATH,Tejendra M,In Process,Website,WebsiteLeads,,WARM,,Active
-1412,30988,2026-11-25 14:10:00,Enquiry from Project Popup,Abhimanyu Kumar,srinivas,In Process,Website,WebsiteLeads,He has taken the details & told will get back to you soon,WARM,,Active
+1412,30988,2026-11-25 14:10:00,Enquiry from Project Popup,Abhimanyu Kumar,srinivas,Cancelled,Website,WebsiteLeads,He has taken the details & told will get back to you soon,LOST,,Inactive
 1413,30989,2026-11-25 14:10:00,Lead From Facebook RTU,Vijay,Pradeep,Site Visit Done,Facebook,FB_SS P2 Instant Form-21-11-202,"Spoke with the customer regarding their enquiry for Mother Earth Managed Farmlands’ Sandalwood Springs project. Quoted ₹199/sq. ft., with a minimum plot size of ¼ acre (10,890 sq. ft.), costing approximately ₹21.7 lakh, plus 7% registration charges. Confirmed Karnataka registration, flat terrain, Phase 1 completion and ongoing Phase 2 sales.    Explained planned amenities, including a goat camp, clubhouse, cottages and perimeter/electric fencing. Discussed sandalwood, Taiwan guava and Kesar mango plantations, with projected fruit plantation income from year 3 and longer-term sandalwood returns. Explained zero maintenance charges, with owner/company profit sharing of 70:30 for sandalwood and 60:40 for other plantations.    Discussed the payment option of 50% upfront with a registered sale agreement and the remaining 50% through flexible EMI; a 12-month option was quoted for ¼ acre. Customer also asked about access via Kanakapura/Maddur and Tamil Nadu, including proximity to Hogenakkal.    Customer requested project and location details on WhatsApp and will discuss with family before confirming next steps. Agreed to share the details. No site visit scheduled.",HOT,,Active
 1414,30990,2026-11-25 14:28:00,Enquiry from Project Popup,kiran k,Tejendra M,RNR,Website,WebsiteLeads,,COLD,,
-1415,30991,2026-11-25 15:03:00,Enquiry from Project Popup,Jasaswini Mohanty,Pradeep,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,,
-1416,30992,2026-11-25 15:33:00,Lead From Facebook RTU,Bikash kumar,srinivas,Site Visit Planned,Facebook,FB_SS P2 Instant Form-21-11-202,He taken all the details told will visit the project by Sunday,HOT,,Active
+1415,30991,2026-11-25 15:03:00,Enquiry from Project Popup,Jasaswini Mohanty,Pradeep,Verified,Website,WebsiteLeads,"Dialed, but not answered",HOT,,Active
+1416,30992,2026-11-25 15:33:00,Lead From Facebook RTU,Bikash kumar,srinivas,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,He taken all the details told will visit the project by Sunday,LOST,,Inactive
 1417,30993,2026-11-25 16:59:00,Enquiry from Telephone,,Lohith N,Cancelled,Voice,IVR_Sandalwood,"Dialed, but not answered",LOST,,Inactive
-1418,30994,2026-11-25 17:18:00,Lead From Facebook RTU,Hamsa hasini,Tejendra M,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,,WARM,,Active
+1418,30994,2026-11-25 17:18:00,Lead From Facebook RTU,Hamsa hasini,Tejendra M,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,,COLD,,
 1419,30995,2026-11-25 18:03:00,Brochure Download,Vinod Kumar V B,Pradeep,In Process,Website,WebsiteLeads,"Reached out in Non IVR call. he is busy in office, informed to callback tomorrow At 11am",WARM,,Active
-1420,30996,2026-11-25 18:25:00,Enquiry from Project Popup,Vallabha,Lohith N,In Process,Website,WebsiteLeads,"Spoken , Details shared............within 3 days gives feed back on SS project",WARM,,Active
+1420,30996,2026-11-25 18:25:00,Enquiry from Project Popup,Vallabha,Lohith N,Cancelled,Website,WebsiteLeads,"Spoken , Details shared............within 3 days gives feed back on SS project",LOST,,Inactive
 1421,30997,2026-11-25 18:26:00,Enquiry from Telephone,Shreyas,Tejendra M,In Process,Voice,IVR_Sandalwood,He made call to collect information he mentioned he will planning to visit once he was coming for visit he will contact me,WARM,,Active
 1422,30998,2026-11-25 18:28:00,Lead From Facebook RTU,Ajay kumar Ájáy,Pradeep,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,Disconnecting the call. Dropped text in whatsapp,COLD,,
 1423,30999,2026-11-25 20:13:00,Lead From Facebook RTU,Manjunath shetty,srinivas,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,He is busy & he told to share the details & then he will get back to us soon,WARM,,Active
 1424,31000,2026-11-25 23:58:00,Lead From Facebook RTU,Shankar,Tejendra M,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,He mentioned hanur is to far he looking around in 70 km so he asked me share details of golden grove once he review he will contact me,WARM,,Active
 1425,31001,2026-11-25 00:04:00,Lead From Facebook RTU,Girish kumar,Tejendra M,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,,WARM,,Active
 1426,31002,2026-11-26 00:57:00,Lead From Facebook RTU,Mahesh malloli,Basavaraj,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
-1427,31003,2026-11-26 05:56:00,Lead From Facebook RTU,Joseph. s,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,Spoken..........said let you know,WARM,,Active
-1428,31004,2026-11-26 07:55:00,Lead From Facebook RTU,Sahana,Pradeep,Verified,Facebook,FB_SS P2 Instant Form-21-11-202,"Received a call from Ms. Sahana, who is staying in Horamavu. She is interested in Sandalwood Springs and is looking for farmland mainly for agricultural farming purposes. Shared the project details with her via WhatsApp. She is planning to visit the site next month.",HOT,,Active
+1427,31003,2026-11-26 05:56:00,Lead From Facebook RTU,Joseph. s,Lohith N,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,Spoken..........said let you know,WARM,,Active
+1428,31004,2026-11-26 07:55:00,Lead From Facebook RTU,Sahana,Pradeep,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,"Received a call from Ms. Sahana, who is staying in Horamavu. She is interested in Sandalwood Springs and is looking for farmland mainly for agricultural farming purposes. Shared the project details with her via WhatsApp. She is planning to visit the site next month.",LOST,,Inactive
 1429,31005,2026-11-26 09:49:00,Enquiry from Project Popup,Varadarajan G,Basavaraj,Verified,Website,WebsiteLeads,With in 2 weeks hez going to visit property,HOT,,Active
 1430,31006,2026-11-26 10:43:00,Lead From Facebook RTU,Jaya,srinivas,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,He will call back to us soon,WARM,,Active
 1431,31022,2026-11-26 11:55:00,Lead From Facebook RTU,Vishal prasad,Tejendra M,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",WARM,,Active
-1432,31023,2026-11-26 13:32:00,Lead From Facebook RTU,Rekha,Tejendra M,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",WARM,,Active
+1432,31023,2026-11-26 13:32:00,Lead From Facebook RTU,Rekha,Tejendra M,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",LOST,,Inactive
 1433,31024,2026-11-26 14:07:00,Lead From Facebook RTU,Rama ka,Basavaraj,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",LOST,,Inactive
-1434,31025,2026-11-26 14:49:00,Lead From Facebook RTU,Sarita menon,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Spoken ,Details shared..............within 3 days give feed back on SS project",WARM,,Active
+1434,31025,2026-11-26 14:49:00,Lead From Facebook RTU,Sarita menon,Lohith N,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Spoken ,Details shared..............within 3 days give feed back on SS project",WARM,,Active
 1435,31026,2026-11-26 15:13:00,Lead From Facebook RTU,Shrikant,Pradeep,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,"Contacted Mr.Shrikant he is residing in hubbali and he majorly looking for Dharward and hubbali side,",LOST,,Inactive
 1436,31027,2026-11-26 15:28:00,Enquiry from Project Popup,Mehak,Basavaraj,Cancelled,Website,WebsiteLeads,Cancel not interested,LOST,,Inactive
 1437,31028,2026-11-26 16:16:00,Lead From Facebook RTU,Anand kumar,srinivas,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,No Incoming calls,LOST,,Inactive
-1438,31029,2026-11-26 16:21:00,Enquiry from Project Form,Sampath,Lohith N,RNR,Website,WebsiteLeads,RNR & Details shared,COLD,,
+1438,31029,2026-11-26 16:21:00,Enquiry from Project Form,Sampath,Lohith N,Cancelled,Website,WebsiteLeads,RNR & Details shared,LOST,,Inactive
 1439,31030,2026-11-26 18:29:00,Lead From Facebook RTU,Nagarathna m,Tejendra M,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
-1440,31031,2026-11-26 20:59:00,Lead From Facebook RTU,Mohan appu,Tejendra M,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,,WARM,,Active
+1440,31031,2026-11-26 20:59:00,Lead From Facebook RTU,Mohan appu,Tejendra M,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,,COLD,,
 1441,31032,2026-11-26 21:58:00,Lead From Facebook RTU,Chitra sundar,Basavaraj,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
 1442,31033,2026-11-27 03:16:00,Lead From Facebook RTU,Murali shankar,Lohith N,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,"he is looking bangalore near within 100km only,although living in KR Puram",LOST,,Inactive
 1443,31034,2026-11-27 06:59:00,Lead From Facebook RTU,Sweta thakuria  | model | techie | dancer,Pradeep,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,Not responding to the call.,COLD,,
@@ -1686,8 +1686,8 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1457,31049,2026-11-28 04:18:00,Lead From Facebook RTU,Pavan v,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",WARM,,Active
 1458,31050,2026-11-28 07:01:00,Lead From Facebook RTU,K k gupta,Pradeep,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,RNR,COLD,,
 1459,31051,2026-11-28 08:26:00,Lead From Facebook RTU,Karthik,srinivas,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,Not interested looking land in North Bangalore side,LOST,,Inactive
-1460,31052,2026-11-28 11:12:00,Lead From Facebook RTU,Chandra rk,Tejendra M,Site Visit Planned,Facebook,FB_SS P2 Instant Form-21-11-202,He mentioned he will visiting golden grove by Thursday 10 :30am he asked me shared details and location,HOT,,Active
-1461,31053,2026-11-28 11:19:00,Lead From Facebook RTU,Rajani kunder | soulful,Basavaraj,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,,WARM,,Active
+1460,31052,2026-11-28 11:12:00,Lead From Facebook RTU,Chandra rk,Tejendra M,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,He mentioned he will visiting golden grove by Thursday 10 :30am he asked me shared details and location,COLD,,
+1461,31053,2026-11-28 11:19:00,Lead From Facebook RTU,Rajani kunder | soulful,Basavaraj,Verified,Facebook,FB_SS P2 Instant Form-21-11-202,,HOT,,Active
 1462,31054,2026-11-28 11:26:00,Enquiry from Project Popup,Krupa,virat kohli,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,,
 1463,31055,2026-11-28 11:45:00,Lead From Facebook RTU,Shashidhar s,Lohith N,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,"he wants to looking at attibele,anekal & hosur region only",LOST,,Inactive
 1464,31056,2026-11-28 12:36:00,Lead From Facebook RTU,Raj shekar,Pradeep,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,RNR not responding to call,COLD,,
@@ -1701,14 +1701,14 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1472,31064,2026-11-28 15:08:00,Lead From Facebook RTU,Range gowda,Pradeep,Negotiation,Facebook,FB_SS P2 Instant Form-21-11-202,,,,
 1473,31065,2026-11-28 15:23:00,Enquiry from Project Popup,Chandra Sekhar Mogilisetti,Lohith N,In Process,Website,WebsiteLeads,December 15th back come to bang,WARM,,Active
 1474,31066,2026-11-28 16:04:00,Lead From Facebook RTU,Rajeshprasad salagame,srinivas,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,His budget is less but he will see the details then confirm back to us soon,WARM,,Active
-1475,31067,2026-11-28 16:08:00,Enquiry from Project Popup,Jerome Christopher,Pradeep,Negotiation,Website,WebsiteLeads,,,,
+1475,31067,2026-11-28 16:08:00,Enquiry from Project Popup,Jerome Christopher,Pradeep,Verified,Website,WebsiteLeads,,HOT,,Active
 1476,31068,2026-11-28 17:13:00,Lead From Facebook RTU,Sreedhar murthy,Tejendra M,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
 1477,31069,2026-11-28 17:27:00,Enquiry from Project Popup,RAJATH srikara business centre,virat kohli,Cancelled,Website,WebsiteLeads,"Dialed, but not answered",LOST,,Inactive
 1478,31070,2026-11-28 17:37:00,Lead From Facebook RTU,Ananda m ani,Basavaraj,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
 1479,31071,2026-11-28 18:39:00,Enquiry from Project Popup,Harsh Kalosia,virat kohli,Cancelled,Website,WebsiteLeads,"Dialed, but not answered",LOST,,Inactive
-1480,31072,2026-11-28 18:56:00,Lead From Facebook RTU,Naomika poritosh Naomi...,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,said she only get back us ..........details shared,WARM,,Active
+1480,31072,2026-11-28 18:56:00,Lead From Facebook RTU,Naomika poritosh Naomi...,Lohith N,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,said she only get back us ..........details shared,WARM,,Active
 1481,31073,2026-11-28 19:23:00,Enquiry from Project Popup,vikrama raj,Basavaraj,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,,
-1482,31074,2026-11-28 20:36:00,Enquiry from Project Popup,Rajesh,Lohith N,In Process,Website,WebsiteLeads,Spoken & details shared.............he need 3months time,WARM,,Active
+1482,31074,2026-11-28 20:36:00,Enquiry from Project Popup,Rajesh,Lohith N,Cancelled,Website,WebsiteLeads,Spoken & details shared.............he need 3months time,LOST,,Inactive
 1483,31075,2026-11-28 20:47:00,Lead From Facebook RTU,Manju kshatriya,Pradeep,Negotiation,Facebook,FB_SS P2 Instant Form-21-11-202,,,,
 1484,31076,2026-11-28 21:44:00,Lead From Facebook RTU,paramesh B G,Lohith N,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
 1485,31077,2026-11-28 22:35:00,Lead From Facebook RTU,Puneet prabhu,srinivas,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,He is busy & he told he will call back to us later,WARM,,Active
@@ -1721,10 +1721,10 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1492,31084,2026-11-29 11:48:00,Lead From Facebook RTU,Balram,srinivas,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,He is busy so taken all the details & told he will get back to us asap,WARM,,Active
 1493,31085,2026-11-29 12:09:00,Lead From Facebook RTU,Siddhartha pande,Tejendra M,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,,COLD,,
 1494,31086,2026-11-29 12:35:00,Lead From Facebook RTU,S manjunatha,Basavaraj,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,call not responsed,COLD,,
-1495,31087,2026-11-29 12:59:00,Lead From Facebook RTU,Anurag saxena,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,spoken....this friday gives feed back on site visit,WARM,,Active
+1495,31087,2026-11-29 12:59:00,Lead From Facebook RTU,Anurag saxena,Lohith N,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,spoken....this friday gives feed back on site visit,LOST,,Inactive
 1496,31088,2026-11-29 14:52:00,Lead From Facebook RTU,Vinayak pai,Pradeep,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,"Spoke with Mr. Vinayaka Pai, based out of Yelahanka, regarding Sandalwood Springs Phase 2. While he is exploring investment opportunities, he did not show interest in this project and is not looking to proceed further. Marking the lead as not interested; no immediate follow-up required unless he reaches out for other options.",LOST,,Inactive
 1497,31089,2026-11-29 14:59:00,Lead From Facebook RTU,Pallavi s pallu,srinivas,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
-1498,31090,2026-11-29 15:10:00,Enquiry from Telephone,Chethan kumar,Lohith N,In Process,Voice,IVR_Sandalwood,"Spoken,detail shared .....said december 4th week will free..........by direct call",WARM,,Active
+1498,31090,2026-11-29 15:10:00,Enquiry from Telephone,Chethan kumar,Lohith N,RNR,Voice,IVR_Sandalwood,"Spoken,detail shared .....said december 4th week will free..........by direct call",WARM,,Active
 1499,31091,2026-11-29 16:43:00,Lead From Facebook RTU,Om akki,Tejendra M,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
 1500,31092,2026-11-29 16:49:00,Lead From Facebook RTU,Ravisrinivas srini,Basavaraj,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",LOST,,Inactive
 1501,31093,2026-11-29 18:17:00,Lead From Facebook RTU,Sankar bhowmik,Lohith N,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
@@ -1733,16 +1733,16 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1504,31096,2026-11-29 19:34:00,Lead From Facebook RTU,Suresh mruthyunjaya,Tejendra M,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,He mentioned he has planning to visit project and he asked me share details once he coming for visit he will  inform one day before,LOST,,Inactive
 1505,31097,2026-11-29 19:48:00,Lead From Facebook RTU,Gayatri jayshankar,Basavaraj,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",WARM,,Active
 1506,31098,2026-11-29 20:53:00,Lead From Facebook RTU,Vijay kumar,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Spoken , details shared........by direct call ......he will update on friday on site visit",WARM,,Active
-1507,31099,2026-11-29 21:18:00,Lead From Facebook RTU,Ravi kumar,Pradeep,Verified,Facebook,FB_SS P2 Instant Form-21-11-202,"Spoke with Mr. Ravikumar, who is looking for an investment opportunity along with a weekend home. Explained both Golden Grove and Sandalwood Springs projects. He is currently residing in Hoskote and was informed that the project details would be shared with him via WhatsApp for his reference.",HOT,,Active
+1507,31099,2026-11-29 21:18:00,Lead From Facebook RTU,Ravi kumar,Pradeep,Site Visit Planned,Facebook,FB_SS P2 Instant Form-21-11-202,"Spoke with Mr. Ravikumar, who is looking for an investment opportunity along with a weekend home. Explained both Golden Grove and Sandalwood Springs projects. He is currently residing in Hoskote and was informed that the project details would be shared with him via WhatsApp for his reference.",HOT,,Active
 1508,31100,2026-11-29 22:30:00,Lead From Facebook RTU,Jagan,srinivas,Verified,Facebook,FB_SS P2 Instant Form-21-11-202,Looking the land for his friend so they will confirm asap,HOT,,Active
 1509,31101,2026-11-29 23:31:00,Lead From Facebook RTU,Raghu kumar,Tejendra M,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
 1510,31102,2026-11-30 01:37:00,Lead From Facebook RTU,Raja venkatesh t,Basavaraj,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,Need to follow up,WARM,,Active
-1511,31103,2026-11-30 07:43:00,Lead From Facebook RTU,Varun mady,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Spoken , details shared.......has budget of 50 lak.....december 9th will become free .....in meanwhile wants watch the property by video call......if remind for video call ....update on watsapp or mgz",WARM,,Active
+1511,31103,2026-11-30 07:43:00,Lead From Facebook RTU,Varun mady,Lohith N,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Spoken , details shared.......has budget of 50 lak.....december 9th will become free .....in meanwhile wants watch the property by video call......if remind for video call ....update on watsapp or mgz",WARM,,Active
 1512,31104,2026-11-30 07:44:00,Lead From Facebook RTU,Paresh shah,Pradeep,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
 1513,31105,2026-11-30 08:19:00,Lead From Facebook RTU,Rishab,srinivas,Verified,Facebook,FB_SS P2 Instant Form-21-11-202,He is from RR nagar & he will see the & get back to us soon,HOT,,Active
 1514,31106,2026-11-30 08:41:00,Lead From Facebook RTU,Shashi kumar nayak,Tejendra M,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
 1515,31107,2026-11-30 08:56:00,Lead From Facebook RTU,Pavan,Basavaraj,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,,COLD,,
-1516,31108,2026-11-30 09:13:00,Lead From Facebook RTU,Bharath,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"he wants to discuss in their office,thursday 1-pm remind him by direct call",WARM,,Active
+1516,31108,2026-11-30 09:13:00,Lead From Facebook RTU,Bharath,Lohith N,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,"he wants to discuss in their office,thursday 1-pm remind him by direct call",LOST,,Inactive
 1517,31109,2026-11-30 09:57:00,Lead From Facebook RTU,Harish naik d c,Pradeep,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,He is not buyer local broker from Bellari,LOST,,Inactive
 1518,31110,2026-11-30 10:54:00,Enquiry from Telephone,,Pradeep,RNR,Voice,IVR_Sandalwood,Not responding to the call. tried multiple times. RNR,COLD,,
 1519,31111,2026-11-30 11:27:00,Lead From Facebook RTU,Vikas,srinivas,Verified,Facebook,FB_SS P2 Instant Form-21-11-202,He is from Mysore so he taken all the details & told by this weekend he will confirm back to us,HOT,,Active
@@ -1753,8 +1753,8 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1524,31116,2026-11-30 15:00:00,Enquiry from Telephone,KUMAR,virat kohli,Site Visit Planned,Voice,IVR_Sandalwood,,HOT,,Active
 1525,31117,2026-11-30 15:08:00,Lead From Facebook RTU,Dhanapal dhanu,Basavaraj,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,,WARM,,Active
 1526,31118,2026-11-30 15:40:00,Lead From Facebook RTU,Soundarya ashwath,srinivas,Verified,Facebook,FB_SS P2 Instant Form-21-11-202,She has taken the details via whats app & told she will get back to us,HOT,,Active
-1527,31119,2026-11-30 17:14:00,Lead From Facebook RTU,Rajeev m,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,Spoken & details shared......feed back give on ss on thursday,WARM,,Active
-1528,31120,2026-11-30 18:56:00,Lead From Facebook RTU,Ramya k r /Husband,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"she given husband no 9986233111............details shared ,RNR",WARM,,Active
+1527,31119,2026-11-30 17:14:00,Lead From Facebook RTU,Rajeev m,Lohith N,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,Spoken & details shared......feed back give on ss on thursday,WARM,,Active
+1528,31120,2026-11-30 18:56:00,Lead From Facebook RTU,Ramya k r /Husband,Lohith N,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,"she given husband no 9986233111............details shared ,RNR",LOST,,Inactive
 1529,31122,2026-11-30 19:59:00,Lead From Facebook RTU,Manu kumar Kumar K L,Pradeep,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,"He is not a buyer, he is localite of Alugumale village.",LOST,,Inactive
 1530,31123,2026-11-30 22:01:00,Lead From Facebook RTU,Dilip pani,Tejendra M,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,He is looking in Odisha or Bhubaneshwar not in Karnataka,LOST,,Inactive
 1531,31124,2026-11-30 22:09:00,Lead From Facebook RTU,Veerappa.dg.,Tejendra M,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
@@ -1772,7 +1772,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1543,31136,2026-12-02 15:14:00,Lead From Facebook RTU,Manjula ravishankar,srinivas,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
 1544,31137,2026-12-02 15:39:00,Enquiry from Project Form,Ramayanam Venkataramana Rao,srinivas,In Process,Website,WebsiteLeads,He is from Mysore & he told will try to visit the project asap,WARM,,Active
 1545,31138,2026-12-02 17:00:00,Lead From Facebook RTU,Praveen praveen,Basavaraj,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
-1546,31139,2026-12-02 17:26:00,Enquiry from Project Popup,Naheem Pasha,Tejendra M,Site Visit Planned,Website,WebsiteLeads,"Dialed, but not answered",HOT,,Active
+1546,31139,2026-12-02 17:26:00,Enquiry from Project Popup,Naheem Pasha,Tejendra M,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,,
 1547,31140,2026-12-02 18:22:00,Lead From Facebook RTU,Ashva pati tripathi,srinivas,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
 1548,31141,2026-12-02 18:26:00,Lead From Facebook RTU,Satish veeru,Basavaraj,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,call not connected,COLD,,
 1549,31142,2026-12-02 18:41:00,Lead From Facebook RTU,Abi lash,Lohith N,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
@@ -1792,7 +1792,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1563,31156,2026-12-03 06:01:00,Lead From Facebook RTU,Durga,Basavaraj,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
 1564,31157,2026-12-03 07:05:00,Lead From Facebook RTU,Pavanindira,Lohith N,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,looking near to sarjapur & hosur,LOST,,Inactive
 1565,31158,2026-12-03 07:23:00,Lead From Facebook RTU,Rajesh chawda,Pradeep,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Contacted Mr. Rajesh, who resides in Central Bengaluru and is looking for farmland within a distance of 60–70 km. Shared the details of the Golden Grove project and explained the project highlights. He is fully occupied throughout December and is planning to visit the project during the second week of January 2027. Follow-up to be scheduled accordingly.",WARM,,Active
-1566,31159,2026-12-03 07:26:00,Lead From Facebook RTU,Nitinraj naik,virat kohli,Initial,Facebook,FB_SS P2 Instant Form-21-11-202,,,,
+1566,31159,2026-12-03 07:26:00,Lead From Facebook RTU,Nitinraj naik,Manjunath,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,,,,
 1567,31160,2026-12-03 08:02:00,Lead From Facebook RTU,Tara,Tejendra M,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,Texted in wats app she mentioned right now she busy she asked me call later,WARM,,Active
 1568,31161,2026-12-03 08:26:00,Lead From Facebook RTU,Nithya.c,virat kohli,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
 1569,31162,2026-12-03 09:33:00,Enquiry from Project Popup,Mahalakshmi,Lohith N,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,,
@@ -1814,7 +1814,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1585,31178,2026-12-03 22:46:00,Lead From Facebook RTU,Jayamma morkund Jayamma,srinivas,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,She is from kenegeri & she told will get back asap,WARM,,Active
 1586,31179,2026-12-03 23:32:00,Lead From Facebook RTU,Dinesh kumar k,Tejendra M,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
 1587,31180,2026-12-04 00:21:00,Lead From Facebook RTU,Pushpa,Manjunath,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",,,
-1588,31181,2026-12-04 02:46:00,Lead From Facebook RTU,Abilash k v K V,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,Spoken & details shared...........sunday give the feed back,WARM,,Active
+1588,31181,2026-12-04 02:46:00,Lead From Facebook RTU,Abilash k v K V,Lohith N,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,Spoken & details shared...........sunday give the feed back,WARM,,Active
 1589,31182,2026-12-04 06:01:00,Enquiry from Project Popup,Tiger M E,Tejendra M,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,,
 1590,31183,2026-12-04 06:41:00,Lead From Facebook RTU,Radhasyam padhy,Pradeep,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Mr. Radheshyam is currently residing in Bellandur and is looking for an investment opportunity. Shared the project details and explained the managed farmland concept, investment benefits, potential returns on investment, and long-term appreciation prospects. Further follow-up is required to understand his interest and plan a site visit.",WARM,,Active
 1591,31184,2026-12-04 06:43:00,Lead From Facebook RTU,Vineet,srinivas,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
@@ -1877,12 +1877,12 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1648,31241,2026-12-05 21:59:00,Brochure Download,srinivasu tv,virat kohli,RNR,Website,WebsiteLeads,,COLD,,
 1649,31242,2026-12-05 22:07:00,Lead From Facebook RTU,Anand narayana rao,Tejendra M,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,,COLD,,
 1650,31243,2026-12-05 22:24:00,Lead From Facebook RTU,Karunakarna karna,Basavaraj,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,,COLD,,
-1651,31244,2026-12-05 22:36:00,Lead From Facebook RTU,Bhogesh chandrasha jamadar,Lohith N,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
+1651,31244,2026-12-05 22:36:00,Lead From Facebook RTU,Bhogesh chandrasha jamadar,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",WARM,,Active
 1653,31245,2026-12-05 22:47:00,Lead From Facebook RTU,Shantappa khajuri,Pradeep,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,Disconnecting the call. not responding RNR.,COLD,,
 1654,31246,2026-12-06 06:01:00,Lead From Facebook RTU,???????????????????????????? ????????????????????,virat kohli,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
 1655,31247,2026-12-06 09:00:00,Lead From Facebook RTU,Rama prasad kumbaluru,Tejendra M,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,,COLD,,
 1656,31248,2026-12-06 09:06:00,Lead From Facebook RTU,Sudhanva bhat,Basavaraj,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,client interested need to follow up,WARM,,Active
-1657,31249,2026-12-06 09:09:00,Lead From Facebook RTU,Sandeep,Lohith N,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
+1657,31249,2026-12-06 09:09:00,Lead From Facebook RTU,Sandeep,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",WARM,,Active
 1658,31250,2026-12-06 09:35:00,Lead From Facebook RTU,Rama chandra,Pradeep,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
 1659,31251,2026-12-06 09:35:00,Lead From Facebook RTU,Shailendra mohan,virat kohli,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
 1660,31252,2026-12-06 09:52:00,Lead From Facebook RTU,Dakshraj goyal,Tejendra M,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
@@ -1907,13 +1907,13 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1679,31271,2026-12-07 00:03:00,Lead From Facebook RTU,Satya,virat kohli,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
 1680,31272,2026-12-07 00:07:00,Lead From Facebook RTU,Vikram singh rathore,Tejendra M,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,He asked me share details and location and he  will plan according to visit project and he asked me cab facilities i suggested him self drive he mention will contact me before one day coming to visit,WARM,,Active
 1681,31273,2026-12-07 00:33:00,Lead From Facebook RTU,Sirish thadris,Basavaraj,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,9-12-26 follow up,WARM,,Active
-1682,31274,2026-12-07 00:33:00,Lead From Facebook RTU,Mohammad sharif,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",WARM,,Active
+1682,31274,2026-12-07 00:33:00,Lead From Facebook RTU,Mohammad sharif,Lohith N,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",LOST,,Inactive
 1683,31275,2026-12-07 02:48:00,Lead From Facebook RTU,Anula patil,Lohith N,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,RNR & Details shared,COLD,,
 1684,31276,2026-12-07 05:53:00,Lead From Facebook RTU,Shripad rai,virat kohli,Verified,Facebook,FB_SS P2 Instant Form-21-11-202,,HOT,,Active
 1685,31277,2026-12-07 09:04:00,Enquiry from Project Popup,Mohammed Aseer,Lohith N,In Process,Website,WebsiteLeads,Spoken & details shared....feed back of ss project within 2-3 days...........by direct call,WARM,,Active
 1686,31278,2026-12-07 10:33:00,Lead From Facebook RTU,Aarya,Tejendra M,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
 1687,31279,2026-12-07 11:29:00,Enquiry from Project Popup,Anuradha,Lohith N,In Process,Website,WebsiteLeads,Spoken & details shared.......within thursday or friday give feed back on ss project,WARM,,Active
-1688,31280,2026-12-07 11:38:00,Enquiry from Project Popup,Jagadish Gupta,Tejendra M,In Process,Website,WebsiteLeads,He mentioned he was looking around 75 km so i suggested him for Mango grove he asked me share details once check he will contact me,WARM,,Active
+1688,31280,2026-12-07 11:38:00,Enquiry from Project Popup,Jagadish Gupta,Tejendra M,Site Visit Planned,Website,WebsiteLeads,He mentioned he was looking around 75 km so i suggested him for Mango grove he asked me share details once check he will contact me,HOT,,Active
 1689,31281,2026-12-07 11:46:00,reffernce,devan  darjee,virat kohli,RNR,Voice,,"Dialed, but not answered",COLD,,
 1690,31283,2026-12-07 12:11:00,Lead From Facebook RTU,Taj khan,virat kohli,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,client lives in dharwad north karnataka,LOST,,Inactive
 1691,31284,2026-12-07 12:21:00,Lead From Facebook RTU,Narrasimhaiah,Lohith N,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,looking at tumkur only,LOST,,Inactive
@@ -1933,7 +1933,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1705,31298,2026-12-07 21:09:00,Enquiry from Project Popup,Raghu,Pradeep,Cancelled,Website,WebsiteLeads,Fake enquiry,LOST,,Inactive
 1706,31299,2026-12-07 21:43:00,Lead From Facebook RTU,Jagannathan govindaraj,Pradeep,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,Mr. Jagananth: Enquired just to gather project details. No specific buying interest confirmed at present.,LOST,,Inactive
 1707,31300,2026-12-07 21:58:00,Brochure Download,ravi aswathappa,Pradeep,Cancelled,Website,WebsiteLeads,"Mr. Ravi Ashwathappa: Contacted regarding the project enquiry. He is just a window shopper and had placed the enquiry out of curiosity. Currently, he has no serious interest in purchasing farmland.",LOST,,Inactive
-1708,31301,2026-12-07 22:00:00,Lead From Facebook RTU,Rajalakshmi raju,Pradeep,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
+1708,31301,2026-12-07 22:00:00,Lead From Facebook RTU,Rajalakshmi raju,Pradeep,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",WARM,,Active
 1709,31302,2026-12-07 23:56:00,Lead From Facebook RTU,Ravi balaji,Tejendra M,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,He asked me to share details in wats app once he reviewed he will contact me,WARM,,Active
 1710,31303,2026-12-08 00:13:00,Lead From Facebook RTU,Srikanth m s,virat kohli,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
 1711,31304,2026-12-08 03:31:00,Lead From Facebook RTU,Ahmer khan,Basavaraj,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",WARM,,Active
@@ -1942,7 +1942,7 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1714,31307,2026-12-08 08:24:00,New Lead - chatbot,Praveen Hiremath,Tejendra M,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,,
 1715,31308,2026-12-08 09:00:00,Lead From Facebook RTU,Darshan kumar,Pradeep,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,RNR not responding the call.,COLD,,
 1716,31309,2026-12-08 11:20:00,Lead From Facebook RTU,Krishna raju,Tejendra M,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
-1717,31310,2026-12-08 11:37:00,Enquiry from Project Popup,Sudhir,Basavaraj,Initial,Website,WebsiteLeads,"Dialed, but not answered",,,
+1717,31310,2026-12-08 11:37:00,Enquiry from Project Popup,Sudhir,Basavaraj,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,,
 1718,31311,2026-12-08 11:53:00,New Lead - chatbot,Mohammed matheen,Pradeep,In Process,Website,WebsiteLeads,,WARM,,Active
 1719,31312,2026-12-08 12:11:00,Lead From Facebook RTU,Raghavendra hegde,virat kohli,Verified,Facebook,FB_SS P2 Instant Form-21-11-202,,HOT,,Active
 1720,31313,2026-12-08 13:26:00,Enquiry from Project Popup,Manjunath Kashyap,Lohith N,RNR,Website,WebsiteLeads,he is a marketing person,COLD,,
@@ -1954,24 +1954,124 @@ sl_no,lead,created_date,subject,customer_name,user,status,channel,sub_channel,la
 1726,31319,2026-12-08 19:40:00,Lead From Facebook RTU,Harry frank,manjunath,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
 1727,31320,2026-12-08 20:55:00,Enquiry from Project Popup,Prem Singh,manjunath,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,,
 1728,31321,2026-12-08 21:47:00,Lead From Facebook RTU,S lakshman prasad,Lohith N,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,RNR & Details shared,COLD,,
-1729,31322,2026-12-08 22:15:00,Lead From Facebook RTU,Manjula k,manjunath,Initial,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",,,
+1729,31322,2026-12-08 22:15:00,Lead From Facebook RTU,Manjula k,manjunath,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
 1730,31323,2026-12-08 22:30:00,Enquiry from Project Popup,Chaitra,Lohith N,Cancelled,Website,WebsiteLeads,she is a student,LOST,,Inactive
 1731,31324,2026-12-08 23:15:00,Enquiry from Project Popup,Rajashekar Somasundaram,manjunath,In Process,Website,WebsiteLeads,sent details by wats app will update us soon,WARM,,Active
 1732,31325,2026-12-08 23:37:00,Enquiry from Project Popup,Mahesh Kumar B P,manjunath,In Process,Website,WebsiteLeads,Details sent via wats app mothers native place is hannuru bandahalli will get back soon,WARM,,Active
 1733,31326,2026-12-09 11:29:00,Lead From Facebook RTU,Srivathsa kuruvanka,manjunath,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,RNR & Details shared,COLD,,
-1734,31327,2026-12-08 11:41:00,Lead From Facebook RTU,Ravikumar,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Spoken ,details shared.........give the feed back on ss project",WARM,,Active
-1735,31329,2026-12-08 13:21:00,Lead From Facebook RTU,Prithvesh singh raghav,manjunath,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
-1736,31330,2026-12-08 13:33:00,Lead From Facebook RTU,Ashok kumar Kumar,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Spoken , details shared ,...............this saturday or sunday might have visit ..........spoken through kumar sir phone",WARM,,Active
-1737,31331,2026-12-08 13:52:00,Lead From Facebook RTU,Ramesh bhat,manjunath,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,RNR & Details shared,COLD,,
-1738,31332,2026-12-08 13:52:00,Lead From Facebook RTU,Chethan gowda,Lohith N,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,low budget of 10 lak,LOST,,Inactive
-1739,31333,2026-12-08 14:21:00,Lead From Facebook RTU,Malli,manjunath,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
-1740,31335,2026-12-08 14:45:00,Lead From Facebook RTU,Jagadeesh veerla,Lohith N,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
-1741,31336,2026-12-08 15:05:00,Lead From Facebook RTU,Raghavvendra c v,manjunath,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"details taken by us and they need clarity about maintenance as per agreement weather you people will change the terms and policies, and he will only call back",WARM,,Active
-1742,31337,2026-12-08 15:34:00,Brochure Download,erg,manjunath,Initial,Website,WebsiteLeads,"Dialed, but not answered",,,
-1743,31338,2026-12-08 15:59:00,Lead From Facebook RTU,Sunil kumar,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,Spoken & details shared ..........will discuss with family monday or wednesday give feed back on ss project,WARM,,Active
-1744,31339,2026-12-08 17:12:00,Lead From Facebook RTU,Varadaraju renukananda,manjunath,Verified,Facebook,FB_SS P2 Instant Form-21-11-202,deatails shared saturday have to cal,HOT,,Active
-1745,31340,2026-12-08 17:31:00,Lead From Facebook RTU,Raghunanda.g.b.c@gmail.com,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Spoken,details shared..........janury 10th remind",WARM,,Active
-1746,31341,2026-12-08 17:50:00,Lead From Facebook RTU,Raghavendra h g.,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Spoken, details shared ...........gives feed back on ss project",WARM,,Active
-1747,31342,2026-12-08 20:05:00,Lead From Facebook RTU,Abhishek samal,Lohith N,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,RNR & Details shared,COLD,,
-1748,31343,2026-12-08 22:04:00,Lead From Facebook RTU,Abhishek narayan,manjunath,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
-1749,31344,2026-12-08 23:15:00,Lead From Facebook RTU,Deepakraj y m,virat kohli,Initial,Facebook,FB_SS P2 Instant Form-21-11-202,,,,
+1734,31327,2026-12-09 11:41:00,Lead From Facebook RTU,Ravikumar,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Spoken ,details shared.........give the feed back on ss project",WARM,,Active
+1735,31329,2026-12-09 13:21:00,Lead From Facebook RTU,Prithvesh singh raghav,manjunath,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
+1736,31330,2026-12-09 13:33:00,Lead From Facebook RTU,Ashok kumar Kumar,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Spoken , details shared ,...............this saturday or sunday might have visit ..........spoken through kumar sir phone",WARM,,Active
+1737,31331,2026-12-09 13:52:00,Lead From Facebook RTU,Ramesh bhat,manjunath,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,RNR & Details shared,COLD,,
+1738,31332,2026-12-09 13:52:00,Lead From Facebook RTU,Chethan gowda,Lohith N,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,low budget of 10 lak,LOST,,Inactive
+1739,31333,2026-12-09 14:21:00,Lead From Facebook RTU,Malli,manjunath,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
+1740,31335,2026-12-09 14:45:00,Lead From Facebook RTU,Jagadeesh veerla,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",WARM,,Active
+1741,31336,2026-12-09 15:05:00,Lead From Facebook RTU,Raghavvendra c v,manjunath,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"details taken by us and they need clarity about maintenance as per agreement weather you people will change the terms and policies, and he will only call back",WARM,,Active
+1742,31337,2026-12-09 15:34:00,Brochure Download,erg,manjunath,RNR,Website,WebsiteLeads,"Dialed, but not answered",COLD,,
+1743,31338,2026-12-09 15:59:00,Lead From Facebook RTU,Sunil kumar,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,Spoken & details shared ..........will discuss with family monday or wednesday give feed back on ss project,WARM,,Active
+1744,31339,2026-12-09 17:12:00,Lead From Facebook RTU,Varadaraju renukananda,manjunath,Verified,Facebook,FB_SS P2 Instant Form-21-11-202,deatails shared saturday have to cal,HOT,,Active
+1745,31340,2026-12-09 17:31:00,Lead From Facebook RTU,Raghunanda.g.b.c@gmail.com,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Spoken,details shared..........janury 10th remind",WARM,,Active
+1746,31341,2026-12-09 17:50:00,Lead From Facebook RTU,Raghavendra h g.,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Spoken, details shared ...........gives feed back on ss project",WARM,,Active
+1747,31342,2026-12-09 20:05:00,Lead From Facebook RTU,Abhishek samal,Lohith N,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,RNR & Details shared,COLD,,
+1748,31343,2026-12-09 22:04:00,Lead From Facebook RTU,Abhishek narayan,manjunath,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
+1749,31344,2026-12-09 23:15:00,Lead From Facebook RTU,Deepakraj y m,virat kohli,Initial,Facebook,FB_SS P2 Instant Form-21-11-202,,,,
+1750,31345,2026-12-10 06:30:00,Lead From Facebook RTU,Vinayak vedalaveni,Pradeep,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,RNR he is a Broker from Kalburgi he has enquired to get the details of project.,LOST,,Inactive
+1751,31346,2026-12-10 07:53:00,Lead From Facebook RTU,Nandini deepak,Lohith N,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
+1752,31347,2026-12-10 08:39:00,Lead From Facebook RTU,Proj_poo,virat kohli,Initial,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",,,
+1753,31348,2026-12-10 10:57:00,Lead From Facebook RTU,Sumanth boppana,manjunath,Verified,Facebook,FB_SS P2 Instant Form-21-11-202,Details shared will get us back,HOT,,Active
+1754,31349,2026-12-10 11:27:00,Lead From Facebook RTU,Shakeer ahmed,Pradeep,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,"Looking near chikkaballapur side, not interested in SS project.",LOST,,Inactive
+1755,31350,2026-12-10 12:28:00,Lead From Facebook RTU,Narasimhamurthy k,Tejendra M,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
+1756,31351,2026-12-10 12:49:00,Insta enquiry,Thrineya Sahithya,manjunath,In Process,Voice,,He is a customer brother and asking comission for marketing also some minister P A,WARM,,Active
+1757,31352,2026-12-10 13:16:00,Lead From Facebook RTU,Vijay kumar,virat kohli,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,looking in northern part of banglore not intersted in southern side,LOST,,Inactive
+1758,31353,2026-12-10 13:41:00,Lead From Facebook RTU,V b groups enterprise pro: vageesh hombalimath,Pradeep,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,He is not looking for project. he just saw the fb ad by mistake he placed the enquiry,LOST,,Inactive
+1759,31354,2026-12-10 13:53:00,Lead From Facebook RTU,Derek akash dominic,Lohith N,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,"he is a marketing gay ,just made enquiry",LOST,,Inactive
+1760,31355,2026-12-10 14:29:00,Lead From Facebook RTU,Sathya,manjunath,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
+1761,31357,2026-12-10 18:41:00,Lead From Facebook RTU,Anush cs,Pradeep,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,,WARM,,Active
+1762,31359,2026-12-10 20:53:00,Lead From Facebook RTU,Pramod murthy,Tejendra M,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,He asked me share details in wats app once he was free he will check and update me,WARM,,Active
+1763,31360,2026-12-10 21:30:00,Lead From Facebook RTU,Deepak gurjar h v,virat kohli,Initial,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",,,
+1764,31361,2026-12-10 22:09:00,Lead From Facebook RTU,Sreedhar mv,Lohith N,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
+1765,31362,2026-12-11 00:17:00,Lead From Facebook RTU,Prasada rao chittimalla,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,Spoken & details shared...........this saturday evening give the feed on site visit,WARM,,Active
+1766,31363,2026-12-11 07:09:00,Lead From Facebook RTU,Shanmuga,manjunath,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",WARM,,Active
+1767,31364,2026-12-11 07:13:00,Lead From Facebook RTU,R.sandeep goel,Pradeep,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Shared the details, he don't have any plans of buying, after seeing fb ad",WARM,,Active
+1768,31365,2026-12-11 07:40:00,Lead From Facebook RTU,Ummadi umamaheswari,manjunath,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,They are not interested in that locality they are looking over devanahalli so i am cancelling the lead,LOST,,Inactive
+1769,31366,2026-12-11 08:47:00,Lead From Facebook RTU,Pallavi bhimalli,Tejendra M,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,She asked me share details in wats app and she informed me that she will planning to visit on next week,WARM,,Active
+1770,31367,2026-12-11 09:26:00,Lead From Facebook RTU,Rishab,virat kohli,Initial,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",,,
+1771,31368,2026-12-11 09:46:00,Lead From Facebook RTU,Rajendra rajendra,Lohith N,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,he is looking in mysore only by direct call,LOST,,Inactive
+1772,31372,2026-12-11 12:03:00,Lead From Facebook RTU,Barkath khan,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"spoken , shared GG & SS .....Monday after noon or evening ....give feed back on investment by direct call",WARM,,Active
+1773,31373,2026-12-11 14:54:00,Lead From Facebook RTU,Tanay sunil,manjunath,Site Visit Done,Facebook,FB_SS P2 Instant Form-21-11-202,today also they have some personal work so he is planning to come tomorrow,HOT,,Active
+1774,31374,2026-12-11 16:36:00,Lead From Facebook RTU,Raksha,Pradeep,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,connected to Raksha shared the details of the Sandalwood springs project. in 83101 WhatsApp,WARM,,Active
+1775,31375,2026-12-11 16:58:00,Lead From Facebook RTU,Sheik hussain,Tejendra M,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
+1776,31376,2026-12-11 19:43:00,Lead From Facebook RTU,Srinivas j,virat kohli,Initial,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",,,
+1777,31377,2026-12-11 20:11:00,Lead From Facebook RTU,Parashurama parashurama,manjunath,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,This week he had to come due to some personal reason postponed to next week,WARM,,Active
+1778,31378,2026-12-11 20:28:00,Lead From Facebook RTU,Anjan murthy,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,Spoken & details shared...........today evening give the feed back on site visit,WARM,,Active
+1779,31379,2026-12-11 22:09:00,Lead From Facebook RTU,Deepthi kiran rao,manjunath,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",WARM,,Active
+1780,31380,2026-12-11 22:27:00,Lead From Facebook RTU,Abhijit reddy,Pradeep,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
+1781,31381,2026-12-11 22:58:00,Lead From Facebook RTU,Rakhi jha,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Spoken ,shared ...........this friday 6-6:30 pm remind her feedback on ss project",WARM,,Active
+1782,31382,2026-12-11 23:56:00,Lead From Facebook RTU,Durga prasad k,virat kohli,Initial,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",,,
+1783,31383,2026-12-12 00:05:00,Lead From Facebook RTU,Inzi nandial,manjunath,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
+1784,31384,2026-12-12 00:30:00,Lead From Facebook RTU,Praveen kumar m,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Spoken ,details shared....he just analize farmland concept..........within week give feed back on ss investment",WARM,,Active
+1785,31385,2026-12-12 03:22:00,Lead From Facebook RTU,Subhash k a,manjunath,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
+1786,31386,2026-12-12 08:01:00,Lead From Facebook RTU,Shammud-e-falak,Pradeep,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,she enquired by mistake.,LOST,,Inactive
+1787,31387,2026-12-12 08:08:00,Lead From Facebook RTU,Geeta chintamani,Lohith N,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,"she is in hubli,want farm land in hubli",LOST,,Inactive
+1788,31388,2026-12-12 09:22:00,Lead From Facebook RTU,Akshay hiremath,manjunath,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
+1789,31389,2026-12-12 09:54:00,Lead From Facebook RTU,Prakruthi gowda,Lohith N,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,she is perticularly looking at shiraa,LOST,,Inactive
+1790,31390,2026-12-12 13:27:00,Lead From Facebook RTU,Sandhya t s,manjunath,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,not interested now will see on some time,LOST,,Inactive
+1791,31391,2026-12-12 14:56:00,Lead From Facebook RTU,Venki ravi,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,by direct call,WARM,,Active
+1792,31392,2026-12-12 15:52:00,Lead From Facebook RTU,Debanandan tripathy,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"spoken , details shared.....give feed back on ss project..need to discuss with family............within 5-7 days .........by direct call",WARM,,Active
+1793,31393,2026-12-12 16:40:00,Lead From Facebook RTU,Vinayak soni,manjunath,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,He will visit our office in this week wen he get free,WARM,,Active
+1794,31394,2026-12-12 16:49:00,insta inquiry,POONACHA CHENANDA,Lohith N,RNR,Website,,"Dialed, but not answered",COLD,,
+1795,31395,2026-12-12 16:51:00,insta inquiry,Shivarajakumar H P,manjunath,RNR,Website,,"Dialed, but not answered",COLD,,
+1796,31396,2026-12-12 17:18:00,Lead From Facebook RTU,Royal xavier,Pradeep,Site Visit Planned,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",HOT,,Active
+1797,31397,2026-12-12 17:22:00,insta inquiry,Manjunath,manjunath,RNR,Facebook,,,COLD,,
+1798,31398,2026-12-12 17:23:00,insta inquiry,B V Krishna Kumar,Lohith N,In Process,Facebook,,he is looking at chikkaballapura...........shared MG & GG........Check the feed back,WARM,,Active
+1799,31399,2026-12-12 17:26:00,insta inquiry,Jayaprakash Alampalli,manjunath,In Process,Facebook,,Upto  friday he is having office saturday he will confirm the visits,WARM,,Active
+1800,31400,2026-12-12 17:27:00,insta inquiry,Rakesh,Lohith N,Cancelled,Facebook,,time pass,LOST,,Inactive
+1801,31401,2026-12-12 17:39:00,Lead From Facebook RTU,Mk pathak,Lohith N,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
+1802,31402,2026-12-12 17:48:00,Lead From Facebook RTU,Vishnu raj,manjunath,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,Not tmw I’ll connect with u   customer said,WARM,,Active
+1803,31403,2026-12-12 18:08:00,Lead From Facebook RTU,Neha singh,Pradeep,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,shared the details of the project.,WARM,,Active
+1804,31404,2026-12-12 18:26:00,Enquiry from Project Popup,Sunil Kumar,manjunath,In Process,Website,,Details taken asking price  negotiation more,WARM,,Active
+1805,31405,2026-12-12 18:28:00,Enquiry from Project Popup,Narayanan Balaji,Lohith N,In Process,Facebook,,"spoken , details shared....he looking for somebody half or one acre in ..........within week give feed back ss project",WARM,,Active
+1806,31406,2026-12-12 18:29:00,Brochure Download,Prasad,manjunath,In Process,Facebook,,spoked again he is telling little far from his place but trying to convencing him need to follow up on thursday 17th dec,WARM,,Active
+1807,31407,2026-12-12 18:31:00,Lead From Facebook RTU,Amit Sadafule,manjunath,Cancelled,Facebook,,They are not interested,LOST,,Inactive
+1808,31408,2026-12-12 18:37:00,Lead From Facebook RTU,Janani,Tejendra M,Booked,Voice,,She asked me details in wats app and she going to viist by jan mid week,,,
+1809,31409,2026-12-12 18:39:00,Lead From Facebook RTU,Pradeep kumar G,manjunath,RNR,Facebook,,"Dialed, but not answered",COLD,,
+1810,31410,2026-12-12 18:41:00,Enquiry from Project Popup,Louis Ritchie,Tejendra M,Initial,Website,,this is teja client,,,
+1811,31411,2026-12-12 18:44:00,Lead From Facebook RTU,9986404154,Lohith N,In Process,Facebook,,"spoken , within one week give feed back on ss project ask through call or whatsapp",WARM,,Active
+1812,31412,2026-12-12 18:53:00,Lead From Facebook RTU,Shree lakshmi,Lohith N,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,within a week,LOST,,Inactive
+1813,31413,2026-12-12 21:11:00,Lead From Facebook RTU,Priyanka praful,manjunath,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,not interested now,LOST,,Inactive
+1814,31414,2026-12-12 21:50:00,Lead From Facebook RTU,?sharath,Pradeep,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,Looking near ballari side.,LOST,,Inactive
+1815,31415,2026-12-12 21:50:00,Lead From Facebook RTU,"K, s, gowda",Tejendra M,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
+1816,31417,2026-12-13 09:51:00,Lead From Facebook RTU,Vishwanath patil,manjunath,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",WARM,,Active
+1817,31418,2026-12-13 09:58:00,Lead From Facebook RTU,Sanjay ds,Pradeep,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,MR.Sanjay is residing in Jalahalli infomed to share the details in whatsapp. having own business he is looking for investment purpose.,WARM,,Active
+1818,31419,2026-12-13 11:24:00,Lead From Facebook RTU,Bhaskar channaiah,Tejendra M,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
+1819,31420,2026-12-13 12:06:00,Lead From Facebook RTU,Vijay raghupati,manjunath,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,He is from sirsi he will come to office on january  and details shared,WARM,,Active
+1820,31421,2026-12-13 12:32:00,Lead From Facebook RTU,Azhar khan,Pradeep,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,not interested,LOST,,Inactive
+1821,31422,2026-12-13 15:59:00,Lead From Facebook RTU,Naveen kota,Tejendra M,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
+1822,31423,2026-12-13 17:16:00,Lead From Facebook RTU,Patil b mahantgouda,manjunath,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",WARM,,Active
+1823,31424,2026-12-13 17:40:00,Lead From Facebook RTU,Hindu p,Pradeep,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",WARM,,Active
+1824,31425,2026-12-13 18:11:00,Lead From Facebook RTU,Manjunath,virat kohli,Verified,Facebook,FB_SS P2 Instant Form-21-11-202,,HOT,,Active
+1825,31426,2026-12-13 18:20:00,Lead From Facebook RTU,Subha lakshmi,manjunath,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,She is in travelling cal her later,COLD,,
+1826,31427,2026-12-13 18:48:00,Lead From Facebook RTU,Sagar gowda,Pradeep,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,He is busy in pop meeting for next 3 days. informed to call back.,WARM,,Active
+1827,31428,2026-12-13 20:06:00,Lead From Facebook RTU,Hari,virat kohli,Initial,Facebook,FB_SS P2 Instant Form-21-11-202,busy,,,
+1828,31429,2026-12-13 20:11:00,Lead From Facebook RTU,Harish kumar b,manjunath,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,He is in office now should cal in the evening after 4:30 pm,WARM,,Active
+1829,31430,2026-12-13 21:49:00,Lead From Facebook RTU,Dani,Pradeep,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,He is looking near devanahalli area. not interested in Sandalwood springs.,LOST,,Inactive
+1830,31431,2026-12-13 22:18:00,Lead From Facebook RTU,Karthiraj gb,virat kohli,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,busy,WARM,,Active
+1831,31432,2026-12-13 23:34:00,Lead From Facebook RTU,Lohith,manjunath,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",WARM,,Active
+1832,31433,2026-12-14 07:37:00,Lead From Facebook RTU,Harish hindu samrat,Pradeep,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Contacted Mr. Harish, who resides in Gottigere and runs a weaving business on Bannerghatta Main Road. he plans for site visit in this week or next week.",WARM,,Active
+1833,31434,2026-12-14 09:19:00,Lead From Facebook RTU,Feroze ibrahim,virat kohli,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,details shared on whatsapp,WARM,,Active
+1834,31441,2026-12-14 11:53:00,Lead From Facebook RTU,Aneesh N,Pradeep,Site Visit Planned,Facebook,,,HOT,,Active
+1835,31442,2026-12-14 12:13:00,Brochure Download,Mohammed Atheefulla,Tejendra M,RNR,Facebook,,"Dialed, but not answered",COLD,,
+1836,31444,2026-12-14 12:19:00,Brochure Download,Kumar,Tejendra M,RNR,Facebook,,Switch Off,COLD,,
+1837,31445,2026-12-14 12:23:00,Enquiry from Project Popup,kamesh,manjunath,RNR,Facebook,,"Dialed, but not answered",COLD,,
+1838,31446,2026-12-14 12:25:00,Brochure Download,Appasaheb N,Lohith N,RNR,Website,,"Dialed, but not answered",COLD,,
+1839,31448,2026-12-14 12:57:00,Enquiry from Project Popup,Sheethal,Lohith N,In Process,Facebook,,this friday or saturday gives feed back on investment,WARM,,Active
+1840,31449,2026-12-14 12:58:00,Enquiry from Project Popup,Amit Kumar Patra,Lohith N,In Process,Facebook,,"Dialed, but not answered",WARM,,Active
+1841,31454,2026-12-14 18:03:00,Lead From Facebook RTU,Parimala,Pradeep,Cancelled,Facebook,FB_SS P2 Instant Form-21-11-202,"She wants near devanahalli, not interested in hanur south blru",LOST,,Inactive
+1842,31455,2026-12-14 18:35:00,Lead From Facebook RTU,Ushanagendra,Tejendra M,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
+1843,31456,2026-12-14 18:45:00,Lead From Facebook RTU,D e e p a k,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"Spoken , details shared............within 3-4 days give feed back on ss project",WARM,,Active
+1844,31458,2026-12-14 20:17:00,Lead From Facebook RTU,Nagaraju,Lohith N,In Process,Facebook,FB_SS P2 Instant Form-21-11-202,"he wants bangalore near ,shared MG within 10 days ,give me feed back on investment",WARM,,Active
+1845,31459,2026-12-14 20:30:00,Brochure Download,BASAVA PRASAD B S,Lohith N,RNR,Website,WebsiteLeads,rnr,COLD,,
+1846,31460,2026-12-14 21:36:00,Lead From Facebook RTU,Shilpa anant,Lohith N,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
+1847,31461,2026-12-14 23:03:00,Lead From Facebook RTU,Pavan jain,Lohith N,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,RNR,COLD,,
+1848,31462,2026-12-14 23:28:00,Enquiry from Project Popup,Mansoor Ahmed,Lohith N,In Process,Website,WebsiteLeads,"Spoken , shared ....he is job in hyderbad ...residency RT Nagar ..........decemeber 4th week remind him ...by direct call",WARM,,Active
+1849,31463,2026-12-14 23:32:00,Lead From Facebook RTU,Shivaraju,Lohith N,RNR,Facebook,FB_SS P2 Instant Form-21-11-202,"Dialed, but not answered",COLD,,
